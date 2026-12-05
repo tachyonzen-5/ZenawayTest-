@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZENA WAY · Online Test Hub</title>
+<meta name="description" content="ZENA WAY Online Test Hub — BPSC, UPPCS व UPSC के लिए प्रतियोगिता दर्पण करेंट अफेयर्स और NCERT विज्ञान के द्विभाषी MCQ टेस्ट।">
+<meta name="theme-color" content="#d62839">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23d62839'/><text x='32' y='45' font-size='38' font-family='Arial Black,Arial' font-weight='900' text-anchor='middle' fill='white'>Z</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/style.css">
+</head>
+<body data-l="both">
+<header class="top"><div class="wrap">
+<button class="brand" id="home" aria-label="ZENA WAY home"><b>ZENA <span>WAY</span></b></button>
+<div class="seg" role="group" aria-label="Language"><button data-lang="hi">हिं</button><button data-lang="en">EN</button><button data-lang="both" aria-pressed="true">हिं+EN</button></div>
+<button class="round" id="theme" aria-label="Theme">◐</button>
+</div></header>
+
+<main class="wrap">
+<!-- HOME VIEW -->
+<section id="vHome">
+<div class="hero">
+<div>
+<div class="pills"><span class="pill" id="heroCountPill">… TOPICS · … MCQs</span><span class="pill ink">BPSC · UPPCS · UPSC</span></div>
+<h1 class="disp" style="margin-top:16px"><span class="hi">ZENA WAY टेस्ट हब।<br><em>अब ऑनलाइन।</em></span><span class="en">ZENA WAY Test Hub.<br><em>Now Online.</em></span></h1>
+<p class="lead" style="margin:14px 0 22px"><span class="hi">प्रतियोगिता दर्पण करेंट अफेयर्स तथा NCERT विज्ञान — नेगेटिव मार्किंग (−⅓), टाइमर व पूरी व्याख्या। नए टॉपिक अपने-आप यहाँ जुड़ते रहते हैं, कोई फ़ाइल डाउनलोड करने की ज़रूरत नहीं।</span><span class="en">Pratiyogita Darpan current affairs and NCERT Science — negative marking (−⅓), timer and full explanations. New topics appear here automatically, no file downloads needed.</span></p>
+<div class="row">
+  <button class="btn main" id="openHistBtn"><span class="hi">📁 मेरे सेव किए रिज़ल्ट</span><span class="en">📁 My Saved Results</span></button>
+  <span class="live"><i></i><span class="hi">लाइव अपडेट</span><span class="en">LIVE UPDATES</span></span>
+</div>
+</div>
+</div>
+<div class="prog">
+<div class="stat"><b id="sDone">0</b><span class="inl"><span class="hi">टेस्ट पूरे</span><span class="en">tests done</span></span></div>
+<div class="stat"><b id="sBest">—</b><span class="inl"><span class="hi">सर्वश्रेष्ठ %</span><span class="en">best %</span></span></div>
+<div class="stat"><b id="sTot">0</b><span class="inl"><span class="hi">कुल प्रश्न हल</span><span class="en">questions solved</span></span></div>
+</div>
+<h2 class="disp"><span class="hi">उपलब्ध टेस्ट (विषय चुनें)</span><span class="en">Available Tests (Select Topic)</span></h2>
+<div class="search"><input id="q" type="search" placeholder="टॉपिक खोजें… / Search topics…" aria-label="Search topics"></div>
+<div id="days"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
+<footer><span class="hi">ZENA WAY · प्रतियोगिता दर्पण · NCERT विज्ञान (कक्षा 6–12)</span><span class="en">ZENA WAY · Pratiyogita Darpan · NCERT Science (Classes 6–12)</span> · <a class="adminlink" href="./admin.html">Admin</a></footer>
+</section>
+
+<!-- SETUP VIEW -->
+<section id="vSetup" hidden>
+<div class="panel">
+<span class="ptag" id="suTag"></span>
+<h2 class="disp bi" id="suTitle"></h2>
+<p class="sub" id="suMeta"></p>
+<button class="mode" data-mode="practice" aria-pressed="false"><b class="inl"><span class="hi">अभ्यास मोड</span><span class="en">Practice mode</span></b><span><span class="hi">हर प्रश्न के बाद तुरंत उत्तर और व्याख्या।</span><span class="en">Instant answer and explanation after every question.</span></span></button>
+<button class="mode" data-mode="exam" aria-pressed="true"><b class="inl" id="exBtnTitle"></b><span id="exDesc"></span></button>
+<div class="fields">
+<label><span class="inl"><span class="hi">आपका नाम</span><span class="en">Your name</span> <span class="req">*</span></span><input id="fName" maxlength="30" autocomplete="name" placeholder="जैसे: Ravi Kumar"></label>
+<label><span class="inl"><span class="hi">ज़िला</span><span class="en">District</span></span><input id="fDist" maxlength="30" list="dists" autocomplete="off" placeholder="Patna"></label>
+</div>
+<p class="err" id="nameErr" hidden>कृपया अपना नाम लिखें — Please enter your name.</p>
+<datalist id="dists"><option value="Patna"></option><option value="Gaya"></option><option value="Muzaffarpur"></option><option value="Bhagalpur"></option><option value="Darbhanga"></option><option value="Nalanda"></option><option value="Purnia"></option><option value="Saran"></option><option value="Lucknow"></option><option value="Varanasi"></option><option value="Prayagraj"></option></datalist>
+<label class="chk"><input type="checkbox" id="shuf"><span class="hi">प्रश्नों का क्रम बदलें</span><span class="en">Shuffle question order</span></label>
+<div class="row">
+<button class="btn main" id="go"><span class="hi">शुरू करें →</span><span class="en">Let’s go →</span></button>
+<button class="btn" data-home><span class="hi">वापस</span><span class="en">Back</span></button>
+</div>
+<p class="rule"><b class="inl"><span class="hi">अंक</span><span class="en">Marking</span>:</b> <span class="hi">सही +1 · गलत −⅓ · विकल्प E (प्रयास नहीं किया गया) 0 · खाली छोड़ने पर −⅓</span><span class="en">correct +1 · wrong −⅓ · option E (not attempted) 0 · blank −⅓</span></p>
+</div>
+</section>
+
+<!-- PLAY VIEW -->
+<section id="vPlay" hidden>
+<div class="pbar"><span class="count" id="pCount"></span><span class="timer" id="pTimer"></span></div>
+<div class="track"><i id="pTrack"></i></div>
+<div id="pCard"></div>
+<div class="nav">
+<button class="btn" id="pBack">← <span class="hi">पीछे</span><span class="en">Back</span></button>
+<button class="btn" id="pSkip">⏭ <span class="hi">छोड़ें (E)</span><span class="en">Skip (mark E)</span></button>
+<button class="btn main" id="pNext"></button>
+</div>
+<div class="pal" id="pPal"></div>
+</section>
+
+<!-- RESULT VIEW -->
+<section id="vResult" hidden>
+<div class="panel">
+<span class="ptag" id="rTag"></span>
+<p class="who" id="rWho"></p>
+<div class="score" id="rScore"></div>
+<p id="rMsg" style="margin:8px 0 0;font-weight:700"></p>
+<p class="muted" id="rSync" style="margin:4px 0 0"></p>
+<div class="rgrid" id="rGrid"></div>
+<div class="row no-print">
+<button class="btn okbtn" id="rSave"><span class="hi">💾 रिज़ल्ट व व्याख्या सेव करें</span><span class="en">💾 Save Result &amp; Explanation</span></button>
+<button class="btn main" id="rPdf"><span class="hi">📄 PDF सेव / प्रिंट करें</span><span class="en">📄 Save PDF / Print</span></button>
+<button class="btn" id="rCopy"><span class="hi">रिज़ल्ट कॉपी</span><span class="en">Copy result</span></button>
+<button class="btn" id="rAgain"><span class="hi">फिर से दें</span><span class="en">Retake</span></button>
+<button class="btn" data-home><span class="hi">होम</span><span class="en">Home</span></button>
+<label class="chk" style="margin:0"><input type="checkbox" id="onlyWrong"><span class="hi">सिर्फ़ गलत / छोड़े</span><span class="en">Only wrong / skipped</span></label>
+</div>
+<div id="rList" style="margin-top:12px"></div>
+</div>
+</section>
+
+<!-- HISTORY VIEW -->
+<section id="vHistory" hidden>
+<div class="panel">
+<div class="no-print">
+  <span class="ptag">SAVED HISTORY</span>
+  <h2 class="disp"><span class="hi">सेव किए गए रिज़ल्ट व व्याख्या</span><span class="en">Saved Results &amp; Explanations</span></h2>
+  <p class="sub"><span class="hi">ये रिज़ल्ट इसी डिवाइस/ब्राउज़र में सेव हैं।</span><span class="en">These results are saved on this device / browser.</span></p>
+  <div class="row" style="margin-bottom:18px">
+    <button class="btn" data-home>← <span class="hi">होम पर वापस</span><span class="en">Back to Home</span></button>
+    <button class="btn main" onclick="window.print()"><span class="hi">📄 इस पेज का PDF सेव करें</span><span class="en">📄 Save Page as PDF</span></button>
+  </div>
+</div>
+<div id="hList"></div>
+</div>
+</section>
+</main>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="./assets/common.js"></script>
+<script src="./assets/app.js"></script>
+</body>
+</html>
