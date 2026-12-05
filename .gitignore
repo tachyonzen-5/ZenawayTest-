@@ -1,4 +1,0 @@
-node_modules
-.netlify/*
-!.netlify/results.md
-.netlify-cache
