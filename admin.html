@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ZENA WAY · Admin</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231a1514'/><text x='32' y='45' font-size='38' font-family='Arial Black,Arial' font-weight='900' text-anchor='middle' fill='%23d62839'>Z</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/style.css">
+<style>.wrap{max-width:1040px}</style>
+</head>
+<body data-l="both">
+<header class="top"><div class="wrap">
+<a class="brand" href="./index.html" aria-label="ZENA WAY home"><b>ZENA <span>WAY</span></b> <span class="ptag" style="font-size:11px">ADMIN</span></a>
+<div class="seg" role="group" aria-label="Language"><button data-lang="hi">हिं</button><button data-lang="en">EN</button><button data-lang="both" aria-pressed="true">हिं+EN</button></div>
+<button class="round" id="theme" aria-label="Theme">◐</button>
+</div></header>
+
+<main class="wrap">
+
+<!-- LOGIN -->
+<section id="vLogin">
+<div class="panel" style="max-width:440px;margin:60px auto">
+  <span class="ptag">ADMIN ACCESS</span>
+  <h2 class="disp" style="font-size:30px"><span class="hi">एडमिन PIN दर्ज करें</span><span class="en">Enter Admin PIN</span></h2>
+  <p class="sub"><span class="hi">लीडरबोर्ड देखने और टॉपिक जोड़ने के लिए अपना गुप्त PIN डालें।</span><span class="en">Enter your secret PIN to view the leaderboard and manage topics.</span></p>
+  <form id="loginForm">
+    <div class="fields one"><input id="pinInput" type="password" inputmode="numeric" autocomplete="current-password" maxlength="40" placeholder="Default PIN: 1234" aria-label="Admin PIN"></div>
+    <p class="err" id="loginErr" hidden></p>
+    <div class="row" style="margin-top:14px">
+      <button class="btn main" type="submit"><span class="hi">अनलॉक करें →</span><span class="en">Unlock →</span></button>
+      <a class="btn" href="./index.html"><span class="hi">होम</span><span class="en">Home</span></a>
+    </div>
+  </form>
+</div>
+</section>
+
+<!-- DASHBOARD -->
+<section id="vDash" hidden>
+<div class="row" style="margin-top:24px;justify-content:space-between">
+  <div>
+    <span class="ptag">ADMIN MODE · PRIVATE</span>
+    <h1 class="disp" style="font-size:clamp(32px,6vw,46px);margin-top:8px"><span class="hi">एडमिन <em>डैशबोर्ड</em></span><span class="en">Admin <em>Dashboard</em></span></h1>
+  </div>
+  <button class="btn sm" id="logoutBtn">🔒 <span class="hi">लॉक करें</span><span class="en">Lock</span></button>
+</div>
+<div class="tabs" role="tablist">
+  <button role="tab" data-tab="lb" aria-selected="true">🏆 <span class="hi">लीडरबोर्ड</span><span class="en">Leaderboard</span></button>
+  <button role="tab" data-tab="topics" aria-selected="false">📚 <span class="hi">टॉपिक्स</span><span class="en">Topics</span></button>
+  <button role="tab" data-tab="editor" aria-selected="false">➕ <span class="hi">नया टॉपिक</span><span class="en">Add Topic</span></button>
+  <button role="tab" data-tab="backup" aria-selected="false">💾 <span class="hi">बैकअप</span><span class="en">Backup</span></button>
+</div>
+
+<!-- LEADERBOARD TAB -->
+<div id="tab-lb" class="panel" style="margin-top:12px">
+  <div class="filters">
+    <label><span class="hi">टॉपिक</span><span class="en">Topic</span><select id="lbTopic"><option value="">सभी टॉपिक / All topics</option></select></label>
+    <label><span class="hi">मोड</span><span class="en">Mode</span><select id="lbMode"><option value="">सभी / All</option><option value="exam" selected>परीक्षा / Exam</option><option value="practice">अभ्यास / Practice</option></select></label>
+    <label><span class="hi">नाम खोजें</span><span class="en">Search name</span><input id="lbSearch" type="search" placeholder="Name / District"></label>
+  </div>
+  <div class="row" style="margin-top:12px">
+    <label class="chk" style="margin:0"><input type="checkbox" id="lbBest" checked><span class="hi">हर छात्र का सर्वश्रेष्ठ स्कोर ही दिखाएँ</span><span class="en">Best attempt per student only</span></label>
+    <span style="margin-inline-start:auto" class="row">
+      <button class="btn sm" id="lbRefresh">↻ <span class="hi">रिफ्रेश</span><span class="en">Refresh</span></button>
+      <button class="btn sm" id="lbCsv">⬇️ CSV</button>
+    </span>
+  </div>
+  <div class="kpis">
+    <div class="stat"><b id="kAttempts">—</b><span class="inl"><span class="hi">कुल प्रयास</span><span class="en">attempts</span></span></div>
+    <div class="stat"><b id="kStudents">—</b><span class="inl"><span class="hi">छात्र</span><span class="en">students</span></span></div>
+    <div class="stat"><b id="kAvg">—</b><span class="inl"><span class="hi">औसत %</span><span class="en">average %</span></span></div>
+    <div class="stat"><b id="kTop">—</b><span class="inl"><span class="hi">सर्वोच्च %</span><span class="en">top %</span></span></div>
+  </div>
+  <div class="tbl-wrap">
+    <table class="lb">
+      <thead><tr>
+        <th>#</th><th data-sort="name">Name</th><th data-sort="district">District</th><th data-sort="topicTitle" class="colTopic">Topic</th>
+        <th data-sort="score">Score</th><th data-sort="pct">%</th><th>✓ / ✗ / E / —</th><th data-sort="durationSec">Time</th><th>Mode</th><th data-sort="createdAt">Date</th><th></th>
+      </tr></thead>
+      <tbody id="lbBody"><tr><td colspan="11" class="empty">Loading…</td></tr></tbody>
+    </table>
+  </div>
+  <p class="muted" style="margin:10px 0 0"><span class="hi">रैंक: पहले स्कोर, फिर कम समय। टेबल हेडर पर क्लिक करके क्रम बदलें।</span><span class="en">Ranking: score first, then faster time. Click a column header to re-sort.</span></p>
+</div>
+
+<!-- TOPICS TAB -->
+<div id="tab-topics" class="panel" style="margin-top:12px" hidden>
+  <h2 class="disp" style="margin-top:0"><span class="hi">सभी टॉपिक्स</span><span class="en">All Topics</span></h2>
+  <p class="sub"><span class="hi">यहाँ किया गया हर बदलाव तुरंत वेबसाइट पर सबको दिखता है — कोई फ़ाइल भेजने की ज़रूरत नहीं।</span><span class="en">Every change here is live on the website for everyone instantly — no files to send.</span></p>
+  <div id="topicList"></div>
+</div>
+
+<!-- EDITOR TAB -->
+<div id="tab-editor" class="panel" style="margin-top:12px" hidden>
+  <span class="ptag" id="edTag">NEW TOPIC</span>
+  <h2 class="disp" id="edTitle"><span class="hi">नया टॉपिक और क्विज़ जोड़ें</span><span class="en">Add New Topic &amp; Quiz</span></h2>
+  <p class="sub"><span class="hi">सेव करते ही टॉपिक होम पेज पर सबके लिए लाइव हो जाएगा।</span><span class="en">As soon as you save, the topic goes live on the home page for everyone.</span></p>
+  <div class="fields">
+    <label><span class="hi">टॉपिक का नाम (हिंदी) *</span><span class="en">Topic Title (Hindi) *</span><input id="ntTitleHi" placeholder="जैसे: प्रतियोगिता दर्पण · जनवरी 2027"></label>
+    <label><span class="hi">टॉपिक का नाम (English)</span><span class="en">Topic Title (English)</span><input id="ntTitleEn" placeholder="e.g. Pratiyogita Darpan · January 2027"></label>
+    <label><span class="hi">उप-शीर्षक (हिंदी)</span><span class="en">Subtitle (Hindi)</span><input id="ntSubHi" placeholder="जैसे: बिहार विशेष, आर्थिकी व विज्ञान"></label>
+    <label><span class="hi">उप-शीर्षक (English)</span><span class="en">Subtitle (English)</span><input id="ntSubEn" placeholder="e.g. Bihar Special, Economy & Science"></label>
+    <label><span class="hi">परीक्षा समय (मिनट में)</span><span class="en">Exam Duration (Minutes)</span><input id="ntMins" type="number" min="1" max="300" value="40"></label>
+  </div>
+
+  <div class="row" style="margin:16px 0">
+    <button class="btn sm main" id="tabBulkBtn"><span class="hi">📋 बल्क JSON पेस्ट करें</span><span class="en">📋 Bulk Paste JSON</span></button>
+    <button class="btn sm" id="tabSingleBtn"><span class="hi">✍️ एक-एक प्रश्न जोड़ें</span><span class="en">✍️ Single Question Form</span></button>
+  </div>
+
+  <div id="bulkBuilder" class="box-card">
+    <p class="muted" style="margin:0 0 8px">तैयार JSON कोड नीचे पेस्ट करें और "प्रश्न सूची में जोड़ें" दबाएँ (पुरानी फ़ाइल वाला ही फ़ॉर्मेट):</p>
+    <div class="fields one"><textarea id="bulkJsonInput" style="min-height:140px;font-family:monospace;font-size:14px" placeholder='[{"q":["हिंदी प्रश्न","English Q"],"o":[["A","A"],["B","B"],["C","C"],["D","D"]],"a":0,"x":["व्याख्या","Explanation"]}]'></textarea></div>
+    <button class="btn main sm" id="parseBulkBtn"><span class="hi">📥 प्रश्न सूची में जोड़ें</span><span class="en">📥 Add to Question List</span></button>
+  </div>
+
+  <div id="singleBuilder" class="box-card" hidden>
+    <div class="fields">
+      <label><span>प्रश्न (हिंदी) *</span><textarea id="nqHi" placeholder="प्रश्न यहाँ लिखें..."></textarea></label>
+      <label><span>प्रश्न (English - वैकल्पिक)</span><textarea id="nqEn" placeholder="Write question in English..."></textarea></label>
+    </div>
+    <div class="fields">
+      <label><span>विकल्प A *</span><input id="no0" placeholder="विकल्प A"></label>
+      <label><span>विकल्प B *</span><input id="no1" placeholder="विकल्प B"></label>
+      <label><span>विकल्प C *</span><input id="no2" placeholder="विकल्प C"></label>
+      <label><span>विकल्प D *</span><input id="no3" placeholder="विकल्प D"></label>
+    </div>
+    <div class="fields">
+      <label><span>सही उत्तर *</span>
+        <select id="nqAns"><option value="0">विकल्प A</option><option value="1">विकल्प B</option><option value="2">विकल्प C</option><option value="3">विकल्प D</option></select>
+      </label>
+      <label><span>व्याख्या (Explanation)</span><input id="nqExp" placeholder="सही उत्तर की संक्षिप्त व्याख्या..."></label>
+    </div>
+    <button class="btn main sm" id="pushQBtn">➕ इस प्रश्न को सूची में जोड़ें</button>
+  </div>
+
+  <div style="margin-top:18px">
+    <h3 style="margin:0 0 10px"><span class="hi">इस टॉपिक के प्रश्न:</span><span class="en">Questions in this topic:</span> <span id="draftCount" style="color:var(--red)">0</span></h3>
+    <div id="draftQList"></div>
+  </div>
+
+  <div class="row" style="margin-top:20px;border-top:2px solid var(--line);padding-top:16px">
+    <button class="btn okbtn" id="saveTopicBtn">💾 <span class="hi">टॉपिक सेव करें व लाइव करें</span><span class="en">Save &amp; Publish Topic</span></button>
+    <button class="btn" id="cancelEditBtn" hidden><span class="hi">रद्द करें</span><span class="en">Cancel edit</span></button>
+  </div>
+</div>
+
+<!-- BACKUP TAB -->
+<div id="tab-backup" class="panel" style="margin-top:12px" hidden>
+  <h2 class="disp" style="margin-top:0"><span class="hi">बैकअप व पुराना डेटा</span><span class="en">Backup &amp; Old Data</span></h2>
+  
+  <div class="box-card" style="border-color: var(--red);">
+    <h3 style="margin:0 0 6px">🚀 <span class="hi">GitHub पर लाइव अपडेट (topics.json डाउनलोड करें)</span><span class="en">Publish Live on GitHub (Download topics.json)</span></h3>
+    <p class="muted" style="margin:0 0 12px"><span class="hi">नया टॉपिक जोड़ने या एडिट करने के बाद इस बटन से <b>topics.json</b> डाउनलोड करें और GitHub रिपॉजिटरी के <code>data/topics.json</code> में अपलोड/रिप्लेस कर दें — सभी छात्रों के फ़ोन पर नया टेस्ट लाइव हो जाएगा!</span><span class="en">After adding/editing topics, download <b>topics.json</b> and replace <code>data/topics.json</code> in your GitHub repo to make changes live for all students!</span></p>
+    <div class="row">
+      <button class="btn main sm" id="exportTopicsJsonBtn">📥 <span class="hi">data/topics.json डाउनलोड करें</span><span class="en">Download data/topics.json</span></button>
+      <button class="btn sm" id="resetDefaultBtn">↺ <span class="hi">डिफ़ॉल्ट डेटा पर रीसेट करें</span><span class="en">Reset to GitHub Default</span></button>
+    </div>
+  </div>
+  <div class="box-card">
+    <h3 style="margin:0 0 6px">🔑 <span class="hi">एडमिन PIN बदलें</span><span class="en">Change Admin PIN</span></h3>
+    <div class="row">
+      <input id="newPinInput" type="password" placeholder="नया PIN डालें" style="max-width:200px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)">
+      <button class="btn sm" id="changePinBtn">PIN सेव करें</button>
+    </div>
+  </div>
+
+  <div class="box-card">
+    <h3 style="margin:0 0 6px">⬇️ <span class="hi">सभी टॉपिक्स का बैकअप</span><span class="en">Back up all topics</span></h3>
+    <p class="muted" style="margin:0 0 12px"><span class="hi">सभी टॉपिक्स व प्रश्न एक JSON फ़ाइल में डाउनलोड करें।</span><span class="en">Download every topic and question as one JSON file.</span></p>
+    <button class="btn sm" id="exportDataBtn">⬇️ <span class="hi">बैकअप डाउनलोड (JSON)</span><span class="en">Download backup (JSON)</span></button>
+  </div>
+  <div class="box-card">
+    <h3 style="margin:0 0 6px">⬆️ <span class="hi">बैकअप / पुरानी फ़ाइल से टॉपिक जोड़ें</span><span class="en">Import topics from a backup</span></h3>
+    <p class="muted" style="margin:0 0 12px"><span class="hi">पुरानी HTML ऐप से डाउनलोड किया गया "ZENA_WAY_Backup_….json" यहाँ चुनें। जिन टॉपिक्स की ID पहले से है वे अपडेट होंगे, बाकी नए जुड़ेंगे।</span><span class="en">Pick a "ZENA_WAY_Backup_….json" from the old offline app. Topics with an existing ID are updated, the rest are added.</span></p>
+    <button class="btn sm" id="importDataBtn">⬆️ <span class="hi">बैकअप फ़ाइल चुनें</span><span class="en">Choose backup file</span></button>
+    <input type="file" id="importFile" accept=".json,application/json" hidden>
+  </div>
+</div>
+</section>
+</main>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="./assets/common.js"></script>
+<script src="./assets/admin.js"></script>
+</body>
+</html>
