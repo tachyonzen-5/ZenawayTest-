@@ -1,0 +1,872 @@
+[
+  {
+    "q": [
+      "अस्थि (Bone) के मैट्रिक्स में मुख्यतः कौन-सा अकार्बनिक लवण और प्रोटीन पाया जाता है?",
+      "Which main inorganic salt and protein are found in the matrix of bone?"
+    ],
+    "o": [
+      [
+        "Calcium Phosphate और Ossein",
+        "Calcium Phosphate and Ossein"
+      ],
+      [
+        "Calcium Carbonate और Keratin",
+        "Calcium Carbonate and Keratin"
+      ],
+      [
+        "Sodium Chloride और Myosin",
+        "Sodium Chloride and Myosin"
+      ],
+      [
+        "Calcium Sulphate और Actin",
+        "Calcium Sulphate and Actin"
+      ]
+    ],
+    "a": 0,
+    "x": [
+      "अस्थि का मैट्रिक्स मुख्यतः Calcium Phosphate और Ossein (Collagen प्रोटीन) का बना होता है।",
+      "Bone matrix consists mainly of Calcium Phosphate and Ossein (Collagen protein)."
+    ]
+  },
+  {
+    "q": [
+      "नई अस्थि का निर्माण करने वाली कोशिकाओं को क्या कहा जाता है?",
+      "What are the cells that form new bone called?"
+    ],
+    "o": [
+      [
+        "Osteoclasts",
+        "Osteoclasts"
+      ],
+      [
+        "Osteoblasts",
+        "Osteoblasts"
+      ],
+      [
+        "Osteocytes",
+        "Osteocytes"
+      ],
+      [
+        "Chondrocytes",
+        "Chondrocytes"
+      ]
+    ],
+    "a": 1,
+    "x": [
+      "Osteoblasts नई अस्थि का निर्माण करते हैं, जबकि Osteocytes परिपक्व अस्थि कोशिकाएं हैं।",
+      "Osteoblasts form new bone, whereas Osteocytes are mature bone cells."
+    ]
+  },
+  {
+    "q": [
+      "पेशी को अस्थि से जोड़ने वाला मजबूत रेशेदार ऊतक क्या कहलाता है?",
+      "What is the strong fibrous tissue that connects muscle to bone called?"
+    ],
+    "o": [
+      [
+        "Ligament",
+        "Ligament"
+      ],
+      [
+        "Cartilage",
+        "Cartilage"
+      ],
+      [
+        "Tendon",
+        "Tendon"
+      ],
+      [
+        "Synovium",
+        "Synovium"
+      ]
+    ],
+    "a": 2,
+    "x": [
+      "Tendon पेशी को अस्थि (Muscle to Bone) से जोड़ता है, जबकि Ligament अस्थि को अस्थि से जोड़ता है।",
+      "Tendon connects muscle to bone, whereas Ligament connects bone to bone."
+    ]
+  },
+  {
+    "q": [
+      "वयस्क मानव में कुल 206 अस्थियों में से अक्षीय कंकाल (Axial Skeleton) में कितनी अस्थियां होती हैं?",
+      "Out of 206 bones in an adult human, how many bones are in the Axial Skeleton?"
+    ],
+    "o": [
+      [
+        "126",
+        "126"
+      ],
+      [
+        "60",
+        "60"
+      ],
+      [
+        "29",
+        "29"
+      ],
+      [
+        "80",
+        "80"
+      ]
+    ],
+    "a": 3,
+    "x": [
+      "वयस्क मानव कंकाल में 80 अस्थियां अक्षीय कंकाल (Axial Skeleton) और 126 उपांगीय कंकाल (Appendicular Skeleton) में होती हैं।",
+      "The adult human skeleton has 80 bones in the Axial Skeleton and 126 in the Appendicular Skeleton."
+    ]
+  },
+  {
+    "q": [
+      "खोपड़ी (Skull) की एकमात्र चल (Movable) अस्थि कौन-सी है?",
+      "Which is the only movable bone of the human skull?"
+    ],
+    "o": [
+      [
+        "Mandible",
+        "Mandible"
+      ],
+      [
+        "Maxilla",
+        "Maxilla"
+      ],
+      [
+        "Hyoid",
+        "Hyoid"
+      ],
+      [
+        "Sphenoid",
+        "Sphenoid"
+      ]
+    ],
+    "a": 0,
+    "x": [
+      "चेहरे की अस्थियों में Mandible (निचला जबड़ा) खोपड़ी की एकमात्र चल अस्थि है।",
+      "Among facial bones, the Mandible (lower jaw) is the only movable bone of the skull."
+    ]
+  },
+  {
+    "q": [
+      "मानव कशेरुक दंड (Vertebral Column) में वयस्क अवस्था में कितनी कशेरुकाएं (Vertebrae) पाई जाती हैं?",
+      "How many vertebrae are present in the adult human vertebral column?"
+    ],
+    "o": [
+      [
+        "33",
+        "33"
+      ],
+      [
+        "26",
+        "26"
+      ],
+      [
+        "24",
+        "24"
+      ],
+      [
+        "12",
+        "12"
+      ]
+    ],
+    "a": 1,
+    "x": [
+      "भ्रूण अवस्था में 33 कशेरुकाएं होती हैं, जो वयस्क में संलयन (fusion) के बाद 26 रह जाती हैं।",
+      "There are 33 vertebrae in the embryonic stage, which fuse to become 26 in adults."
+    ]
+  },
+  {
+    "q": [
+      "पसलियों (Ribs) के संदर्भ में Floating Ribs (प्लावी पसलियां) कौन-सी जोड़ी होती हैं?",
+      "Regarding ribs, which pairs are called Floating Ribs?"
+    ],
+    "o": [
+      [
+        "1 से 7 जोड़ी",
+        "1st to 7th pairs"
+      ],
+      [
+        "8 से 10 जोड़ी",
+        "8th to 10th pairs"
+      ],
+      [
+        "11 से 12 जोड़ी",
+        "11th to 12th pairs"
+      ],
+      [
+        "1 से 2 जोड़ी",
+        "1st to 2nd pairs"
+      ]
+    ],
+    "a": 2,
+    "x": [
+      "11वीं और 12वीं जोड़ी पसलियां आगे से Sternum या उपास्थि से नहीं जुड़ी होती हैं, इसलिए इन्हें Floating Ribs कहते हैं।",
+      "The 11th and 12th pairs of ribs are not attached anteriorly, so they are called Floating Ribs."
+    ]
+  },
+  {
+    "q": [
+      "अंश मेखला (Pectoral Girdle) की Scapula अस्थि की किस गुहा में Humerus का सिरा जुड़ता है?",
+      "In which cavity of the Scapula bone of the Pectoral Girdle does the head of the Humerus articulate?"
+    ],
+    "o": [
+      [
+        "Acetabulum",
+        "Acetabulum"
+      ],
+      [
+        "Obturator Foramen",
+        "Obturator Foramen"
+      ],
+      [
+        "Olecranon Fossa",
+        "Olecranon Fossa"
+      ],
+      [
+        "Glenoid Cavity",
+        "Glenoid Cavity"
+      ]
+    ],
+    "a": 3,
+    "x": [
+      "Scapula की Glenoid Cavity में Humerus जुड़ती है, जबकि Pelvic Girdle की Acetabulum गुहा में Femur जुड़ती है।",
+      "The Humerus articulates with the Glenoid Cavity of Scapula, while Femur joins the Acetabulum of Pelvic Girdle."
+    ]
+  },
+  {
+    "q": [
+      "प्रत्येक ऊपरी अंग (Upper Limb / हाथ) में कुल कितनी अस्थियां होती हैं?",
+      "How many bones are present in each Upper Limb (arm)?"
+    ],
+    "o": [
+      [
+        "30",
+        "30"
+      ],
+      [
+        "26",
+        "26"
+      ],
+      [
+        "60",
+        "60"
+      ],
+      [
+        "14",
+        "14"
+      ]
+    ],
+    "a": 0,
+    "x": [
+      "प्रत्येक हाथ में 30 अस्थियां (Humerus 1, Radius 1, Ulna 1, Carpals 8, Metacarpals 5, Phalanges 14) होती हैं।",
+      "Each upper limb has 30 bones: Humerus (1), Radius (1), Ulna (1), Carpals (8), Metacarpals (5), and Phalanges (14)."
+    ]
+  },
+  {
+    "q": [
+      "निम्नलिखित में से किस संधि में सभी दिशाओं में पूर्ण गति (360°) संभव है?",
+      "In which of the following joints is full movement in all directions (360°) possible?"
+    ],
+    "o": [
+      [
+        "Hinge Joint",
+        "Hinge Joint"
+      ],
+      [
+        "Ball & Socket Joint",
+        "Ball & Socket Joint"
+      ],
+      [
+        "Pivot Joint",
+        "Pivot Joint"
+      ],
+      [
+        "Gliding Joint",
+        "Gliding Joint"
+      ]
+    ],
+    "a": 1,
+    "x": [
+      "Ball & Socket Joint (जैसे कंधे और कूल्हे का जोड़) सभी दिशाओं में गति प्रदान करता है।",
+      "Ball & Socket Joint (such as shoulder and hip joints) allows multi-directional movement."
+    ]
+  },
+  {
+    "q": [
+      "गर्दन में Atlas और Axis कशेरुकाओं के बीच किस प्रकार की संधि पाई जाती है?",
+      "What type of joint is present between Atlas and Axis vertebrae in the neck?"
+    ],
+    "o": [
+      [
+        "Saddle Joint",
+        "Saddle Joint"
+      ],
+      [
+        "Hinge Joint",
+        "Hinge Joint"
+      ],
+      [
+        "Pivot Joint",
+        "Pivot Joint"
+      ],
+      [
+        "Fibrous Joint",
+        "Fibrous Joint"
+      ]
+    ],
+    "a": 2,
+    "x": [
+      "Atlas और Axis के बीच Pivot Joint (धुराग्र संधि) होती है, जो घूर्णन गति (Rotation) में सहायक है।",
+      "A Pivot Joint lies between Atlas and Axis, enabling rotational movement."
+    ]
+  },
+  {
+    "q": [
+      "अंगूठे की Carpal और Metacarpal अस्थियों के बीच कौन-सी संधि पाई जाती है?",
+      "Which joint is found between the Carpal and Metacarpal of the thumb?"
+    ],
+    "o": [
+      [
+        "Gliding Joint",
+        "Gliding Joint"
+      ],
+      [
+        "Pivot Joint",
+        "Pivot Joint"
+      ],
+      [
+        "Hinge Joint",
+        "Hinge Joint"
+      ],
+      [
+        "Saddle Joint",
+        "Saddle Joint"
+      ]
+    ],
+    "a": 3,
+    "x": [
+      "अंगूठे के Carpal और Metacarpal के बीच Saddle Joint पाया जाता है।",
+      "A Saddle Joint is present between the Carpal and Metacarpal of the thumb."
+    ]
+  },
+  {
+    "q": [
+      "कपाल के सीवन (Skull Sutures) और दंत गर्त (Tooth Socket) किस प्रकार की संधि के उदाहरण हैं?",
+      "Skull sutures and tooth sockets are examples of which type of joint?"
+    ],
+    "o": [
+      [
+        "Fibrous Joints",
+        "Fibrous Joints"
+      ],
+      [
+        "Cartilaginous Joints",
+        "Cartilaginous Joints"
+      ],
+      [
+        "Synovial Joints",
+        "Synovial Joints"
+      ],
+      [
+        "Ball & Socket Joints",
+        "Ball & Socket Joints"
+      ]
+    ],
+    "a": 0,
+    "x": [
+      "Fibrous Joints अचल (Immovable) होते हैं; इनके उदाहरण Skull Sutures और Tooth Socket हैं।",
+      "Fibrous Joints are immovable; examples include skull sutures and tooth sockets."
+    ]
+  },
+  {
+    "q": [
+      "मानव शरीर में लगभग कितनी पेशियां पाई जाती हैं?",
+      "Approximately how many muscles are present in the human body?"
+    ],
+    "o": [
+      [
+        "लगभग 206 से 300",
+        "About 206 to 300"
+      ],
+      [
+        "लगभग 639 से 650",
+        "About 639 to 650"
+      ],
+      [
+        "लगभग 100 से 150",
+        "About 100 to 150"
+      ],
+      [
+        "लगभग 900 से 1000",
+        "About 900 to 1000"
+      ]
+    ],
+    "a": 1,
+    "x": [
+      "मानव शरीर में लगभग 639 से 650 पेशियां होती हैं जो शरीर के कुल भार का लगभग 40–50% भाग बनाती हैं।",
+      "The human body has roughly 639 to 650 muscles, making up about 40–50% of body weight."
+    ]
+  },
+  {
+    "q": [
+      "मानव शरीर की सबसे बड़ी (Largest) और सबसे छोटी (Smallest) पेशी क्रमशः कौन-सी हैं?",
+      "Which are the largest and smallest muscles in the human body respectively?"
+    ],
+    "o": [
+      [
+        "Sartorius और Masseter",
+        "Sartorius and Masseter"
+      ],
+      [
+        "Masseter और Stapedius",
+        "Masseter and Stapedius"
+      ],
+      [
+        "Gluteus Maximus और Stapedius",
+        "Gluteus Maximus and Stapedius"
+      ],
+      [
+        "Gluteus Maximus और Sartorius",
+        "Gluteus Maximus and Sartorius"
+      ]
+    ],
+    "a": 2,
+    "x": [
+      "Gluteus Maximus सबसे बड़ी पेशी और Stapedius (मध्य कान में) सबसे छोटी पेशी है।",
+      "Gluteus Maximus is the largest muscle and Stapedius (in the middle ear) is the smallest."
+    ]
+  },
+  {
+    "q": [
+      "मानव शरीर की सबसे लंबी (Longest) और सबसे मजबूत (Strongest) पेशी क्रमशः कौन-सी हैं?",
+      "Which are the longest and strongest muscles in the human body respectively?"
+    ],
+    "o": [
+      [
+        "Gluteus Maximus और Stapedius",
+        "Gluteus Maximus and Stapedius"
+      ],
+      [
+        "Sartorius और Gluteus Maximus",
+        "Sartorius and Gluteus Maximus"
+      ],
+      [
+        "Masseter और Sartorius",
+        "Masseter and Sartorius"
+      ],
+      [
+        "Sartorius और Masseter",
+        "Sartorius and Masseter"
+      ]
+    ],
+    "a": 3,
+    "x": [
+      "Sartorius सबसे लंबी पेशी है और Masseter (जबड़े की पेशी) सबसे मजबूत पेशी मानी जाती है।",
+      "Sartorius is the longest muscle and Masseter (jaw muscle) is the strongest."
+    ]
+  },
+  {
+    "q": [
+      "हृदय पेशी (Cardiac Muscle) की एक प्रमुख विशेषता क्या है?",
+      "What is a key characteristic of Cardiac Muscle?"
+    ],
+    "o": [
+      [
+        "यह शाखित होती है और इसमें Intercalated Discs पाए जाते हैं",
+        "It is branched and contains Intercalated Discs"
+      ],
+      [
+        "यह बहुकेंद्रकीय और ऐच्छिक होती है",
+        "It is multinucleated and voluntary"
+      ],
+      [
+        "यह तर्कुरूपी और कंकाल से जुड़ी होती है",
+        "It is spindle-shaped and attached to bones"
+      ],
+      [
+        "यह शीघ्र थक जाती है और अरेखित होती है",
+        "It fatigues quickly and is non-striated"
+      ]
+    ],
+    "a": 0,
+    "x": [
+      "Cardiac Muscle शाखित (Branched), एककेंद्रकीय और Intercalated Discs युक्त होती है, तथा जीवन भर बिना थके कार्य करती है।",
+      "Cardiac muscle is branched, uninucleated, has intercalated discs, and works tirelessly throughout life."
+    ]
+  },
+  {
+    "q": [
+      "पेशी संकुचन की कार्यात्मक इकाई (Functional Unit) किसे माना जाता है?",
+      "What is considered the functional unit of muscle contraction?"
+    ],
+    "o": [
+      [
+        "Myofibril",
+        "Myofibril"
+      ],
+      [
+        "Sarcomere",
+        "Sarcomere"
+      ],
+      [
+        "Sarcolemma",
+        "Sarcolemma"
+      ],
+      [
+        "Synapse",
+        "Synapse"
+      ]
+    ],
+    "a": 1,
+    "x": [
+      "दो Z-lines के बीच के भाग को Sarcomere कहते हैं, जो पेशी संकुचन की कार्यात्मक इकाई है।",
+      "The region between two Z-lines is called a Sarcomere, the functional unit of contraction."
+    ]
+  },
+  {
+    "q": [
+      "पेशी संकुचन के दौरान कैल्शियम आयन (Ca2+) किससे जुड़ते हैं?",
+      "During muscle contraction, calcium ions (Ca2+) bind to which component?"
+    ],
+    "o": [
+      [
+        "Actin filaments से",
+        "Actin filaments"
+      ],
+      [
+        "Myosin heads से",
+        "Myosin heads"
+      ],
+      [
+        "Troponin से",
+        "Troponin"
+      ],
+      [
+        "Z-line से",
+        "Z-line"
+      ]
+    ],
+    "a": 2,
+    "x": [
+      "पेशी संकुचन के दौरान Ca2+ आयन Troponin की उप-इकाई से जुड़कर सक्रिय स्थलों को अनावृत करते हैं।",
+      "During contraction, Ca2+ binds to Troponin to unmask active binding sites."
+    ]
+  },
+  {
+    "q": [
+      "अत्यधिक व्यायाम के दौरान ऑक्सीजन की कमी से पेशियों में किसके जमा होने से थकान व ऐंठन होती है?",
+      "Accumulation of which substance due to oxygen deficiency during strenuous exercise causes fatigue and cramps?"
+    ],
+    "o": [
+      [
+        "Uric Acid",
+        "Uric Acid"
+      ],
+      [
+        "Pyruvic Acid",
+        "Pyruvic Acid"
+      ],
+      [
+        "Citric Acid",
+        "Citric Acid"
+      ],
+      [
+        "Lactic Acid",
+        "Lactic Acid"
+      ]
+    ],
+    "a": 3,
+    "x": [
+      "ऑक्सीजन की कमी से अवायवीय स्थिति में पेशियों में Lactic Acid जमा होने से थकान व ऐंठन होती है।",
+      "Accumulation of Lactic Acid in muscles under low oxygen during heavy exercise causes fatigue and cramps."
+    ]
+  },
+  {
+    "q": [
+      "महिलाओं में रजोनिवृत्ति (Menopause) के बाद किस हार्मोन की कमी Osteoporosis का एक प्रमुख कारण बनती है?",
+      "Deficiency of which hormone after menopause in women is a major cause of Osteoporosis?"
+    ],
+    "o": [
+      [
+        "Estrogen",
+        "Estrogen"
+      ],
+      [
+        "Thyroxine",
+        "Thyroxine"
+      ],
+      [
+        "Adrenaline",
+        "Adrenaline"
+      ],
+      [
+        "Insulin",
+        "Insulin"
+      ]
+    ],
+    "a": 0,
+    "x": [
+      "रजोनिवृत्ति के बाद Estrogen हार्मोन के स्तर में कमी से अस्थि घनत्व घटता है और Osteoporosis का खतरा बढ़ता है।",
+      "Decreased Estrogen after menopause reduces bone mass and increases Osteoporosis risk."
+    ]
+  },
+  {
+    "q": [
+      "जोड़ों में Uric Acid क्रिस्टल जमा होने से होने वाला विकार कौन-सा है?",
+      "Which disorder is caused by the deposition of Uric Acid crystals in joints?"
+    ],
+    "o": [
+      [
+        "Tetany",
+        "Tetany"
+      ],
+      [
+        "Gout",
+        "Gout"
+      ],
+      [
+        "Myasthenia Gravis",
+        "Myasthenia Gravis"
+      ],
+      [
+        "Osteoporosis",
+        "Osteoporosis"
+      ]
+    ],
+    "a": 1,
+    "x": [
+      "जोड़ों में Uric Acid क्रिस्टल जमा होने से सूजन व दर्द होता है, जिसे Gout कहते हैं।",
+      "Inflammation of joints due to accumulation of Uric Acid crystals is known as Gout."
+    ]
+  },
+  {
+    "q": [
+      "Neuromuscular Junction को प्रभावित करने वाला Autoimmune Disorder कौन-सा है, जिससे कंकाल पेशियों में कमजोरी व पक्षाघात होता है?",
+      "Which autoimmune disorder affects the neuromuscular junction, leading to weakness and paralysis of skeletal muscles?"
+    ],
+    "o": [
+      [
+        "Gout",
+        "Gout"
+      ],
+      [
+        "Tetany",
+        "Tetany"
+      ],
+      [
+        "Myasthenia Gravis",
+        "Myasthenia Gravis"
+      ],
+      [
+        "Osteoarthritis",
+        "Osteoarthritis"
+      ]
+    ],
+    "a": 2,
+    "x": [
+      "Myasthenia Gravis एक Autoimmune Disorder है जो Neuromuscular Junction को प्रभावित कर पेशियों में कमजोरी व पक्षाघात करता है।",
+      "Myasthenia Gravis is an autoimmune disorder affecting the neuromuscular junction, causing weakness and paralysis."
+    ]
+  },
+  {
+    "q": [
+      "शरीर के तरल में Ca2+ आयनों की कमी से पेशियों में तीव्र ऐंठन (Wild contractions) किस स्थिति में होती है?",
+      "Rapid spasms (wild contractions) in muscles due to low Ca2+ in body fluid occur in which condition?"
+    ],
+    "o": [
+      [
+        "Arthritis",
+        "Arthritis"
+      ],
+      [
+        "Gout",
+        "Gout"
+      ],
+      [
+        "Osteoporosis",
+        "Osteoporosis"
+      ],
+      [
+        "Tetany",
+        "Tetany"
+      ]
+    ],
+    "a": 3,
+    "x": [
+      "शरीर के तरल में Ca2+ की कमी से पेशियों में तीव्र ऐंठन (Wild contractions) होने की स्थिति Tetany कहलाती है।",
+      "Low Ca2+ in body fluid causing rapid spasms or wild contractions in muscles is called Tetany."
+    ]
+  },
+  {
+    "q": [
+      "निम्नलिखित में से किस जोड़े में संख्या का मिलान सही है?",
+      "In which of the following pairs is the bone count matched correctly?"
+    ],
+    "o": [
+      [
+        "Ear Ossicles = 6",
+        "Ear Ossicles = 6"
+      ],
+      [
+        "Cranium = 14",
+        "Cranium = 14"
+      ],
+      [
+        "Facial Bones = 8",
+        "Facial Bones = 8"
+      ],
+      [
+        "Pectoral Girdle = 2",
+        "Pectoral Girdle = 2"
+      ]
+    ],
+    "a": 0,
+    "x": [
+      "Ear Ossicles कुल 6 (प्रत्येक कान में 3: Malleus, Incus, Stapes), Cranium 8, Facial Bones 14 और Pectoral Girdle 4 होते हैं।",
+      "Ear ossicles total 6 (3 per ear), cranium has 8, facial bones 14, and pectoral girdle has 4 bones."
+    ]
+  },
+  {
+    "q": [
+      "उपांगीय कंकाल (Appendicular Skeleton) की श्रोणि मेखला (Pelvic Girdle) की किस गुहा में Femur जुड़ती है?",
+      "Into which cavity of the Pelvic Girdle does the Femur articulate?"
+    ],
+    "o": [
+      [
+        "Glenoid Cavity",
+        "Glenoid Cavity"
+      ],
+      [
+        "Acetabulum",
+        "Acetabulum"
+      ],
+      [
+        "Foramen Magnum",
+        "Foramen Magnum"
+      ],
+      [
+        "Sella Turcica",
+        "Sella Turcica"
+      ]
+    ],
+    "a": 1,
+    "x": [
+      "Pelvic Girdle (दो Coxal Bones) की Acetabulum गुहा में Femur जुड़ती है।",
+      "The Femur articulates into the Acetabulum cavity of the Pelvic Girdle."
+    ]
+  },
+  {
+    "q": [
+      "मानव शरीर में बाह्य कंकाल (Exoskeleton) के रूप में पाए जाने वाले नाखून और बाल किस प्रोटीन के बने होते हैं?",
+      "Nails and hair, found as exoskeleton structures in humans, are made of which protein?"
+    ],
+    "o": [
+      [
+        "Ossein",
+        "Ossein"
+      ],
+      [
+        "Actin",
+        "Actin"
+      ],
+      [
+        "Keratin",
+        "Keratin"
+      ],
+      [
+        "Myosin",
+        "Myosin"
+      ]
+    ],
+    "a": 2,
+    "x": [
+      "मनुष्य में बाह्य कंकाल (Exoskeleton) के रूप में नाखून और बाल Keratin प्रोटीन के बने होते हैं।",
+      "In humans, nails and hair act as exoskeleton structures made of Keratin protein."
+    ]
+  },
+  {
+    "q": [
+      "मानव शरीर की सबसे लंबी व मजबूत अस्थि कौन-सी है, और घुटने की कटोरी (Sesamoid bone) का नाम क्या है?",
+      "Which is the longest and strongest bone in the human body, and what is the kneecap (sesamoid bone) called?"
+    ],
+    "o": [
+      [
+        "Tibia और Fibula",
+        "Tibia and Fibula"
+      ],
+      [
+        "Humerus और Ulna",
+        "Humerus and Ulna"
+      ],
+      [
+        "Clavicle और Scapula",
+        "Clavicle and Scapula"
+      ],
+      [
+        "Femur और Patella",
+        "Femur and Patella"
+      ]
+    ],
+    "a": 3,
+    "x": [
+      "Femur शरीर की सबसे लंबी व मजबूत अस्थि है, और Patella घुटने की कटोरी (Sesamoid bone) है।",
+      "Femur is the longest and strongest bone, and Patella is the kneecap (sesamoid bone)."
+    ]
+  },
+  {
+    "q": [
+      "संधि के प्रकार और उदाहरण के संदर्भ में कौन-सा विकल्प सही है?",
+      "Which option is correct regarding joint type and its example?"
+    ],
+    "o": [
+      [
+        "Gliding Joint : कलाई की Carpals और टखने की Tarsals के बीच",
+        "Gliding Joint : Between Carpals of wrist and Tarsals of ankle"
+      ],
+      [
+        "Hinge Joint : कंधे का जोड़",
+        "Hinge Joint : Shoulder joint"
+      ],
+      [
+        "Ball & Socket Joint : कोहनी का जोड़",
+        "Ball & Socket Joint : Elbow joint"
+      ],
+      [
+        "Fibrous Joint : कशेरुकाओं के बीच की डिस्क",
+        "Fibrous Joint : Intervertebral discs"
+      ]
+    ],
+    "a": 0,
+    "x": [
+      "Carpals और Tarsals के बीच Gliding Joint होता है; कंधा Ball & Socket और कोहनी Hinge Joint का उदाहरण है।",
+      "Gliding joints occur between carpals and tarsals; shoulder is ball & socket and elbow is a hinge joint."
+    ]
+  },
+  {
+    "q": [
+      "कंकाल या पेशीय विकारों के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+      "Which of the following statements about skeletal or muscular disorders is correct?"
+    ],
+    "o": [
+      [
+        "Tetany उच्च रक्त कैल्शियम के कारण होती है",
+        "Tetany is caused by high blood calcium"
+      ],
+      [
+        "Rheumatoid Arthritis एक Autoimmune Disorder है",
+        "Rheumatoid Arthritis is an Autoimmune Disorder"
+      ],
+      [
+        "Gout हड्डियों में Calcium Phosphate जमा होने से होता है",
+        "Gout is caused by Calcium Phosphate deposition in bones"
+      ],
+      [
+        "Osteoporosis केवल पुरुषों में होता है",
+        "Osteoporosis occurs only in men"
+      ]
+    ],
+    "a": 1,
+    "x": [
+      "Rheumatoid Arthritis एक Autoimmune Disorder है, जबकि Gout में Uric Acid क्रिस्टल जोड़ों में जमा होते हैं।",
+      "Rheumatoid Arthritis is an autoimmune disorder, whereas Gout involves uric acid crystal deposition in joints."
+    ]
+  }
+]
