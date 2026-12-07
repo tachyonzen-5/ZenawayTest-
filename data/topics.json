@@ -25369,6 +25369,916 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sci_eco_rep_bio",
+      "hi": "NCERT विज्ञान · पारिस्थितिकी, जनन एवं जैव प्रौद्योगिकी",
+      "en": "NCERT Science · Ecology, Reproduction & Biotechnology",
+      "subHi": "पारिस्थितिक पिरामिड, प्रदूषण, द्विनिषेचन, मानव जनन, PCR व Bt फसलें",
+      "subEn": "Ecological Pyramids, Pollution, Double Fertilization, Human Reproduction, PCR & Bt Crops",
+      "mins": 24,
+      "qs": [
+        {
+          "t": "e",
+          "q": [
+            "'पारिस्थितिकी तंत्र' (Ecosystem) शब्द का सर्वप्रथम प्रयोग 1935 में किसने किया तथा 'भारतीय पारिस्थितिकी का जनक' किसे कहा जाता है?",
+            "Who first coined the term 'Ecosystem' in 1935, and who is known as the 'Father of Indian Ecology' respectively?"
+          ],
+          "o": [
+            [
+              "अर्न्स्ट हेकल और ए.जी. टैंसले",
+              "Ernst Haeckel and A.G. Tansley"
+            ],
+            [
+              "ए.जी. टैंसले और प्रो. रामदेव मिश्रा",
+              "A.G. Tansley and Prof. Ramdeo Misra"
+            ],
+            [
+              "चार्ल्स एल्टन और लिंडमैन",
+              "Charles Elton and Lindeman"
+            ],
+            [
+              "प्रो. रामदेव मिश्रा और अर्न्स्ट हेकल",
+              "Prof. Ramdeo Misra and Ernst Haeckel"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "'Ecosystem' शब्द A.G. Tansley (1935) ने दिया, 'Ecology' शब्द Ernst Haeckel ने दिया, तथा भारतीय पारिस्थितिकी का जनक Prof. Ramdeo Misra को कहा जाता है।",
+            "A.G. Tansley (1935) coined 'Ecosystem', Ernst Haeckel coined 'Ecology', and Prof. Ramdeo Misra is the Father of Indian Ecology."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "पारिस्थितिकी तंत्र में ऊर्जा और पोषक तत्वों (Nutrients) के प्रवाह के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?",
+            "Which statement accurately describes the flow of energy and nutrients in an ecosystem?"
+          ],
+          "o": [
+            [
+              "ऊर्जा का प्रवाह चक्रीय और पोषक तत्वों का प्रवाह एकदिशीय होता है",
+              "Energy flow is cyclic and nutrient flow is unidirectional"
+            ],
+            [
+              "ऊर्जा का प्रवाह सदैव एकदिशीय तथा पोषक तत्वों का प्रवाह चक्रीय होता है",
+              "Energy flow is always unidirectional and nutrient flow is cyclic"
+            ],
+            [
+              "ऊर्जा और पोषक तत्व दोनों का प्रवाह केवल एकदिशीय होता है",
+              "Both energy and nutrient flows are strictly unidirectional"
+            ],
+            [
+              "दोनों का प्रवाह द्विदिशीय होता है",
+              "Both flows are bidirectional"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "पारिस्थितिकी तंत्र में ऊर्जा का प्रवाह हमेशा एकदिशीय (Sun → Producers → Consumers) होता है, जबकि पोषक तत्वों का प्रवाह चक्रीय (Cyclic) होता है।",
+            "In an ecosystem, energy flow is always unidirectional (Sun → Producers → Consumers), whereas nutrient cycling is cyclic."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "लिंडमैन के 10% ऊर्जा नियम (1942) के अनुसार, यदि उत्पादकों (Producers - T1) के पास 10,000 J ऊर्जा है, तो शीर्ष मांसाहारी (Top Carnivores - T4) तक कितनी ऊर्जा पहुँचेगी?",
+            "According to Lindeman's 10% Law (1942), if Producers (T1) have 10,000 J of energy, how much energy reaches Top Carnivores (T4)?"
+          ],
+          "o": [
+            [
+              "1,000 J",
+              "1,000 J"
+            ],
+            [
+              "100 J",
+              "100 J"
+            ],
+            [
+              "10 J",
+              "10 J"
+            ],
+            [
+              "1 J",
+              "1 J"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "प्रत्येक पोषण स्तर पर केवल 10% ऊर्जा आगे जाती है (90% ऊष्मा/श्वसन में नष्ट): T1 (10,000 J) → T2 (1,000 J) → T3 (100 J) → T4 (10 J)।",
+            "Only 10% energy transfers to the next trophic level: T1 (10,000 J) → T2 (1,000 J) → T3 (100 J) → T4 (10 J)."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "पारिस्थितिक पिरामिडों के संदर्भ में निम्नलिखित में से कौन-सा युग्म सही सुमेलित नहीं है?",
+            "Which of the following pairs regarding Ecological Pyramids is NOT correctly matched?"
+          ],
+          "o": [
+            [
+              "ऊर्जा का पिरामिड — सदैव सीधा (Always Upright)",
+              "Pyramid of Energy — Always Upright"
+            ],
+            [
+              "जलीय (तालाब/समुद्र) जैवभार का पिरामिड — उल्टा (Inverted)",
+              "Aquatic Biomass Pyramid — Inverted"
+            ],
+            [
+              "घास के मैदान में संख्या का पिरामिड — सीधा (Upright)",
+              "Grassland Number Pyramid — Upright"
+            ],
+            [
+              "जलीय पारिस्थितिकी तंत्र में ऊर्जा का पिरामिड — उल्टा (Inverted)",
+              "Aquatic Energy Pyramid — Inverted"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "ऊर्जा का पिरामिड किसी भी पारिस्थितिकी तंत्र (स्थलीय या जलीय) में हमेशा सीधा (Always Upright) होता है, कभी उल्टा नहीं हो सकता।",
+            "The Pyramid of Energy is always upright in every ecosystem (terrestrial or aquatic) and can never be inverted."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "समष्टि पारस्परिक क्रियाओं (Population Interactions) के संदर्भ में निम्नलिखित युग्मों पर विचार कीजिए:\n1. लाइकेन एवं माइकोराइजा — सहोपकारिता (Mutualism: +/+)\n2. आम की शाखा पर उगता ऑर्किड — सहभोजिता (Commensalism: +/0)\n3. पेनिसिलियम द्वारा जीवाणुओं को नष्ट करना — असहभोजिता (Amensalism: −/0)\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+            "Consider the following pairs of population interactions:\n1. Lichen & Mycorrhiza — Mutualism (+/+)\n2. Orchid on a mango branch — Commensalism (+/0)\n3. Penicillium killing bacteria — Amensalism (−/0)\nHow many of the above pairs are correctly matched?"
+          ],
+          "o": [
+            [
+              "केवल एक",
+              "Only one"
+            ],
+            [
+              "केवल दो",
+              "Only two"
+            ],
+            [
+              "सभी तीन",
+              "All three"
+            ],
+            [
+              "कोई नहीं",
+              "None"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "तीनों युग्म सही हैं: लाइकेन/माइकोराइजा में दोनों को लाभ (+/+), ऑर्किड को लाभ पर आम को कोई प्रभाव नहीं (+/0), तथा पेनिसिलियम द्वारा जीवाणु की हानि (−/0)।",
+            "All three pairs are correctly matched: Mutualism (+/+), Commensalism (+/0), and Amensalism (−/0)."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "कोयल (Cuckoo) द्वारा अपने अंडे कौए (Crow) के घोंसले में रखना तथा अमरबेल (Cuscuta) का पौधों पर उगना किस प्रकार की पारस्परिक क्रिया के उदाहरण हैं?",
+            "A cuckoo laying eggs in a crow's nest (brood parasitism) and Cuscuta growing on host plants are examples of:"
+          ],
+          "o": [
+            [
+              "सहभोजिता (Commensalism)",
+              "Commensalism"
+            ],
+            [
+              "परजीविता (Parasitism)",
+              "Parasitism"
+            ],
+            [
+              "असहभोजिता (Amensalism)",
+              "Amensalism"
+            ],
+            [
+              "सहोपकारिता (Mutualism)",
+              "Mutualism"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "अमरबेल (पूर्ण तना परजीवी) और कोयल-कौआ (अंड परजीविता / Brood parasitism) दोनों परजीविता (+/−) के उदाहरण हैं।",
+            "Cuscuta (total stem parasite) and cuckoo-crow (brood parasitism) are both examples of Parasitism (+/−)."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "निम्नलिखित में से कौन-सी जैव विविधता संरक्षण विधि 'बाह्य-स्थाने संरक्षण' (Ex-situ Conservation) के अंतर्गत आती है?",
+            "Which of the following biodiversity conservation methods falls under 'Ex-situ Conservation'?"
+          ],
+          "o": [
+            [
+              "पवित्र उपवन (Sacred Groves)",
+              "Sacred Groves"
+            ],
+            [
+              "जैवमंडल आरक्षित क्षेत्र (Biosphere Reserves)",
+              "Biosphere Reserves"
+            ],
+            [
+              "निम्नताप परिरक्षण (Cryopreservation at −196°C) एवं बीज बैंक",
+              "Cryopreservation (at −196°C) and Seed Banks"
+            ],
+            [
+              "वन्यजीव अभयारण्य (Wildlife Sanctuaries)",
+              "Wildlife Sanctuaries"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "प्राकृतिक आवास से बाहर संरक्षण (Ex-situ) में बीज बैंक, वनस्पति उद्यान, चिड़ियाघर व −196°C तरल नाइट्रोजन में क्रायोप्रिजर्वेशन आते हैं।",
+            "Ex-situ conservation protects species outside natural habitats, including Seed Banks, Botanical Gardens, Zoos, and Cryopreservation (−196°C)."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "जल निकायों में नाइट्रेट और फॉस्फेट की अधिकता से होने वाले 'सुपोषण' (Eutrophication) का जल की गुणवत्ता पर क्या प्रभाव पड़ता है?",
+            "What is the impact of 'Eutrophication' (caused by excess nitrates and phosphates) on water quality?"
+          ],
+          "o": [
+            [
+              "घुलित ऑक्सीजन (DO) बढ़ती है और BOD घटती है",
+              "Dissolved Oxygen (DO) increases and BOD decreases"
+            ],
+            [
+              "घुलित ऑक्सीजन (DO) घटती है और BOD बढ़ जाती है",
+              "Dissolved Oxygen (DO) decreases and BOD increases"
+            ],
+            [
+              "DO और BOD दोनों अपरिवर्तित रहते हैं",
+              "Both DO and BOD remain unchanged"
+            ],
+            [
+              "शैवाल समाप्त हो जाते हैं और जल स्वच्छ हो जाता है",
+              "Algae disappear and water becomes clearer"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "सुपोषण में शैवाल प्रस्फुटन (Algal Bloom) के कारण जल में घुलित ऑक्सीजन (DO) घट जाती है और जैव रासायनिक ऑक्सीजन मांग (BOD) बढ़ जाती है।",
+            "In eutrophication, algal blooms deplete Dissolved Oxygen (DO) and increase Biochemical Oxygen Demand (BOD), causing fish mortality."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "खाद्य श्रृंखला में DDT जैसे अविघटनीय विषैले पदार्थों की सांद्रता बढ़ने (Biomagnification) से पक्षियों की आबादी क्यों घटने लगती है?",
+            "Why do bird populations decline due to biomagnification of non-biodegradable toxins like DDT in the food chain?"
+          ],
+          "o": [
+            [
+              "पक्षियों में दृष्टिहीनता के कारण",
+              "Due to blindness in birds"
+            ],
+            [
+              "कैल्शियम मेटाबॉलिज्म बिगड़ने से अंडे के छिलके पतले होकर समय से पहले टूट जाते हैं",
+              "Disturbed calcium metabolism causes thinning and premature breaking of eggshells"
+            ],
+            [
+              "पक्षियों के पंख झड़ जाने से",
+              "Due to shedding of feathers"
+            ],
+            [
+              "पक्षियों में श्वसन रुक जाने से",
+              "Due to respiratory arrest in birds"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "DDT के जैव आवर्धन से पक्षियों में कैल्शियम मेटाबॉलिज्म बाधित होता है, जिससे अंडे के छिलके पतले होकर समय से पहले टूट जाते हैं।",
+            "High DDT concentrations disturb calcium metabolism in birds, causing eggshell thinning and premature breaking."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "पर्यावरणीय प्रदूषकों से होने वाले रोगों का सही मिलान चुनिए:\n1. मिनामाता रोग — पारा (Mercury)\n2. इटाई-इटाई रोग — कैडमियम (Cadmium)\n3. ब्लू बेबी सिंड्रोम — पेयजल में नाइट्रेट की अधिकता\n4. ब्लैक फुट रोग — आर्सेनिक (Arsenic)",
+            "Identify the correct matches of pollutant-induced diseases:\n1. Minamata Disease — Mercury\n2. Itai-Itai Disease — Cadmium\n3. Blue Baby Syndrome — Excess Nitrate\n4. Black Foot Disease — Arsenic"
+          ],
+          "o": [
+            [
+              "केवल 1 और 2",
+              "Only 1 and 2"
+            ],
+            [
+              "केवल 1, 2 और 3",
+              "Only 1, 2 and 3"
+            ],
+            [
+              "केवल 2, 3 और 4",
+              "Only 2, 3 and 4"
+            ],
+            [
+              "1, 2, 3 और 4 सभी सही हैं",
+              "All 1, 2, 3 and 4 are correct"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "सभी चार मिलान पूर्णतः सही हैं: मिनामाता (पारा), इटाई-इटाई (कैडमियम), ब्लू बेबी सिंड्रोम (नाइट्रेट) और ब्लैक फुट रोग (आर्सेनिक)।",
+            "All four pairs are accurately matched: Minamata (Mercury), Itai-Itai (Cadmium), Blue Baby Syndrome (Nitrate), and Black Foot (Arsenic)."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "अंतर्राष्ट्रीय पर्यावरण संधियों के संदर्भ में मॉन्ट्रियल प्रोटोकॉल (1987), क्योटो प्रोटोकॉल (1997) और रामसर कन्वेंशन (1971) क्रमशः किससे संबंधित हैं?",
+            "Montreal Protocol (1987), Kyoto Protocol (1997), and Ramsar Convention (1971) are associated respectively with:"
+          ],
+          "o": [
+            [
+              "ग्रीनहाउस गैस, ओजोन परत, आर्द्रभूमि",
+              "Greenhouse gases, Ozone layer, Wetlands"
+            ],
+            [
+              "ओजोन क्षरणकारी पदार्थ (CFCs), ग्रीनहाउस गैस उत्सर्जन, आर्द्रभूमि संरक्षण",
+              "Ozone-depleting substances (CFCs), Greenhouse gas emissions, Wetland conservation"
+            ],
+            [
+              "आर्द्रभूमि संरक्षण, जैव विविधता, ओजोन परत",
+              "Wetland conservation, Biodiversity, Ozone layer"
+            ],
+            [
+              "ओजोन परत, आर्द्रभूमि, मरुस्थलीकरण",
+              "Ozone layer, Wetlands, Desertification"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "मॉन्ट्रियल प्रोटोकॉल (1987) CFCs नियंत्रण हेतु, क्योटो प्रोटोकॉल (1997) ग्रीनहाउस गैस कटौती हेतु तथा रामसर कन्वेंशन (1971) आर्द्रभूमि संरक्षण हेतु है।",
+            "Montreal Protocol (1987) controls CFCs, Kyoto Protocol (1997) reduces GHGs, and Ramsar Convention (1971) protects wetlands."
+          ]
+        },
+        {
+          "t": "r",
+          "q": [
+            "अलैंगिक जनन की विधियों और उनके उदाहरणों का सही मिलान कौन-सा है?",
+            "Which of the following correctly matches the method of asexual reproduction with its organism?"
+          ],
+          "o": [
+            [
+              "बहुखंडन (Multiple Fission) — यीस्ट",
+              "Multiple Fission — Yeast"
+            ],
+            [
+              "मुकुलन (Budding) — प्लाज़्मोडियम",
+              "Budding — Plasmodium"
+            ],
+            [
+              "बहुखंडन (Multiple Fission) — प्लाज़्मोडियम तथा मुकुलन — यीस्ट व हाइड्रा",
+              "Multiple Fission — Plasmodium and Budding — Yeast & Hydra"
+            ],
+            [
+              "विखंडन (Fragmentation) — अमीबा",
+              "Fragmentation — Amoeba"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "मलेरिया परजीवी प्लाज़्मोडियम में बहुखंडन (Multiple Fission), यीस्ट व हाइड्रा में मुकुलन (Budding) तथा स्पाइरोगाइरा में खंडन होता है।",
+            "Plasmodium reproduces via Multiple Fission, Yeast and Hydra via Budding, and Spirogyra via Fragmentation."
+          ]
+        },
+        {
+          "t": "r",
+          "q": [
+            "कायिक प्रवर्धन (Vegetative Propagation) के संदर्भ में ब्रायोफिलम, अदरक-हल्दी और 'बंगाल का आतंक' (जलकुंभी) क्रमशः किस भाग से प्रवर्धन करते हैं?",
+            "In vegetative propagation, Bryophyllum, Ginger/Turmeric, and Water Hyacinth ('Terror of Bengal') propagate respectively through:"
+          ],
+          "o": [
+            [
+              "तना कंद, पत्ती, प्रकंद",
+              "Stem tuber, Leaf, Rhizome"
+            ],
+            [
+              "पत्ती (Leaf), प्रकंद (Rhizome), भूस्तारिका (Offset)",
+              "Leaf, Rhizome, Offset"
+            ],
+            [
+              "जड़, पत्ती, तना कंद",
+              "Root, Leaf, Stem tuber"
+            ],
+            [
+              "प्रकंद, भूस्तारिका, पत्ती",
+              "Rhizome, Offset, Leaf"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "ब्रायोफिलम पत्ती से, अदरक व हल्दी प्रकंद (Rhizome) से, आलू तना कंद से तथा जलकुंभी भूस्तारिका (Offset) से प्रवर्धन करते हैं।",
+            "Bryophyllum propagates by Leaf, Ginger/Turmeric by Rhizome, Potato by Stem Tuber, and Water Hyacinth by Offset."
+          ]
+        },
+        {
+          "t": "r",
+          "q": [
+            "एक ही पौधे के दो अलग-अलग पुष्पों के बीच होने वाले परागण को 'सजातपुष्पी परागण' (Geitonogamy) कहते हैं। इसके बारे में कौन-सा कथन सत्य है?",
+            "Pollination between two different flowers on the same plant is called Geitonogamy. Which statement is true about it?"
+          ],
+          "o": [
+            [
+              "यह कार्यात्मक और आनुवंशिक दोनों रूप से पर-परागण है",
+              "It is both functionally and genetically cross-pollination"
+            ],
+            [
+              "यह कार्यात्मक रूप से पर-परागण है, परंतु आनुवंशिक रूप से स्व-परागण के समान है",
+              "It is functionally cross-pollination, but genetically similar to autogamy (self-pollination)"
+            ],
+            [
+              "इससे अत्यधिक आनुवंशिक विविधता उत्पन्न होती है",
+              "It produces high genetic variation"
+            ],
+            [
+              "इसमें किसी परागण कारक की आवश्यकता नहीं होती",
+              "It requires no pollinating agent"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "Geitonogamy में परागण कारक की आवश्यकता होने से यह कार्यात्मक रूप से पर-परागण है, पर एक ही पौधे के जीन होने से आनुवंशिक रूप से स्व-परागण है।",
+            "Geitonogamy is functionally cross-pollination (involves a pollinating agent) but genetically autogamy since pollen comes from the same plant."
+          ]
+        },
+        {
+          "t": "r",
+          "q": [
+            "आवृतबीजी पौधों (Angiosperms) की अद्वितीय विशेषता 'द्विनिषेचन' (Double Fertilization) की खोज किसने की तथा इसमें निर्मित भ्रूणपोष (Endosperm) की सूत्रगुणता क्या होती है?",
+            "Who discovered 'Double Fertilization' in Angiosperms, and what is the ploidy of the resulting Primary Endosperm Nucleus (PEN)?"
+          ],
+          "o": [
+            [
+              "नवाश्चिन (Nawaschin) · द्विगुणित (2n)",
+              "Nawaschin · Diploid (2n)"
+            ],
+            [
+              "नवाश्चिन (Nawaschin) · त्रिगुणित (3n)",
+              "Nawaschin · Triploid (3n)"
+            ],
+            [
+              "स्ट्रैसबर्गर · अगुणित (n)",
+              "Strasburger · Haploid (n)"
+            ],
+            [
+              "मेंडल · चतुर्गुणित (4n)",
+              "Mendel · Tetraploid (4n)"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "नवाश्चिन ने द्विनिषेचन की खोज की: इसमें Syngamy से युग्मनज (2n) तथा Triple Fusion (n + 2n) से त्रिगुणित भ्रूणपोष केंद्रक (PEN - 3n) बनता है।",
+            "Discovered by Nawaschin, Double Fertilization involves Syngamy (2n zygote) and Triple Fusion (n + 2n = 3n triploid endosperm)."
+          ]
+        },
+        {
+          "t": "r",
+          "q": [
+            "मानव के 28-दिवसीय आर्तव चक्र (Menstrual Cycle) के 14वें दिन होने वाले अंडोत्सर्ग (Ovulation) के लिए कौन-सा हार्मोन चरम स्तर (Surge) पर पहुँचता है?",
+            "Which hormone reaches a peak ('Surge') on Day 14 of the 28-day human menstrual cycle to trigger ovulation?"
+          ],
+          "o": [
+            [
+              "प्रोजेस्टेरोन (Progesterone)",
+              "Progesterone"
+            ],
+            [
+              "ल्यूटिनाइजिंग हार्मोन (LH Surge)",
+              "Luteinizing Hormone (LH Surge)"
+            ],
+            [
+              "प्रोलैक्टिन (Prolactin)",
+              "Prolactin"
+            ],
+            [
+              "ऑक्सीटोसिन (Oxytocin)",
+              "Oxytocin"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "चक्र के 14वें दिन LH का तीव्र स्राव (LH Surge) ग्राफियन पुटक को फाड़कर अंडाणु मुक्त (Ovulation) करता है; इसके बाद कॉर्पस ल्यूटियम प्रोजेस्टेरोन स्रावित करता है।",
+            "On Day 14, the LH Surge ruptures the Graafian follicle to release the ovum; subsequently, the Corpus Luteum secretes Progesterone."
+          ]
+        },
+        {
+          "t": "r",
+          "q": [
+            "मनुष्य में अंडाणु और शुक्राणु का निषेचन (Fertilization) मादा जनन तंत्र के किस विशिष्ट भाग में संपन्न होता है?",
+            "In which specific part of the female reproductive tract does fertilization take place in humans?"
+          ],
+          "o": [
+            [
+              "गर्भाशय की एंडोमेट्रियम में",
+              "Endometrium of the Uterus"
+            ],
+            [
+              "अंडवाहिनी (Fallopian Tube) के एम्पुलरी-इस्थमिक जंक्शन में",
+              "Ampullary-isthmic junction of the Fallopian Tube"
+            ],
+            [
+              "अंडाशय (Ovary) के भीतर",
+              "Inside the Ovary"
+            ],
+            [
+              "ग्रीवा नाल (Cervical Canal) में",
+              "Cervical Canal"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "मानव में निषेचन अंडवाहिनी (Fallopian Tube) के एम्पुलरी-इस्थमिक जंक्शन पर होता है, जबकि रोपण (Implantation) लगभग 7 दिन बाद गर्भाशय में होता है।",
+            "Fertilization occurs at the ampullary-isthmic junction of the Fallopian tube, while implantation occurs in the uterus ~7 days later."
+          ]
+        },
+        {
+          "t": "r",
+          "q": [
+            "पुरुष वृषण (Testes) शरीर की उदर गुहा के बाहर वृषणकोष (Scrotum) में क्यों स्थित होते हैं?",
+            "Why are the human testes located outside the abdominal cavity within a pouch called the scrotum?"
+          ],
+          "o": [
+            [
+              "मूत्र निर्माण को सुगम बनाने के लिए",
+              "To facilitate urine formation"
+            ],
+            [
+              "शुक्राणुजनन (Spermatogenesis) हेतु शरीर के तापमान से 2–2.5°C कम तापमान बनाए रखने के लिए",
+              "To maintain a temperature 2–2.5°C lower than normal body temperature required for spermatogenesis"
+            ],
+            [
+              "टेस्टोस्टेरोन का स्राव रोकने के लिए",
+              "To inhibit testosterone secretion"
+            ],
+            [
+              "शरीर का तापमान बढ़ाने के लिए",
+              "To elevate body temperature"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "वृषणकोष वृषणों का तापमान सामान्य शारीरिक तापमान से 2–2.5°C कम रखता है जो शुक्राणुजनन के लिए आवश्यक है। लीडिग कोशिकाएँ टेस्टोस्टेरोन बनाती हैं।",
+            "The scrotum maintains a temperature 2–2.5°C lower than internal body temperature, essential for spermatogenesis."
+          ]
+        },
+        {
+          "t": "r",
+          "q": [
+            "CDRI लखनऊ द्वारा विकसित गर्भनिरोधक गोली 'सहेली' (Saheli) की प्रमुख विशेषता क्या है तथा पुरुष नसबंदी (Vasectomy) में किसे काटा जाता है?",
+            "What is the key feature of the oral contraceptive 'Saheli' developed by CDRI Lucknow, and which duct is cut in Vasectomy?"
+          ],
+          "o": [
+            [
+              "दैनिक स्टेरॉयडल गोली · फैलोपियन ट्यूब",
+              "Daily steroidal pill · Fallopian tube"
+            ],
+            [
+              "नॉन-स्टेरॉयडल साप्ताहिक गोली · शुक्रवाहक (Vas deferens)",
+              "Non-steroidal weekly pill · Vas deferens"
+            ],
+            [
+              "आपातकालीन हार्मोनल गोली · मूत्रमार्ग",
+              "Emergency hormonal pill · Urethra"
+            ],
+            [
+              "मासिक इंजेक्शन · अधिवृषण",
+              "Monthly injection · Epididymis"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "'सहेली' CDRI लखनऊ द्वारा विकसित नॉन-स्टेरॉयडल साप्ताहिक गोली है। Vasectomy में शुक्रवाहक (Vas deferens) तथा Tubectomy में फैलोपियन ट्यूब को काटा जाता है।",
+            "'Saheli' is a non-steroidal once-a-week pill developed by CDRI Lucknow. Vasectomy cuts the vas deferens, while Tubectomy cuts the fallopian tube."
+          ]
+        },
+        {
+          "t": "b",
+          "q": [
+            "आनुवंशिक अभियांत्रिकी में 'आणविक कैंची' (Molecular Scissors) और 'आणविक गोंद' (Molecular Glue) क्रमशः किन एंजाइमों को कहा जाता है?",
+            "In genetic engineering, which enzymes are referred to as 'Molecular Scissors' and 'Molecular Glue' respectively?"
+          ],
+          "o": [
+            [
+              "DNA लाइगेज और रिस्ट्रिक्शन एंडोन्यूक्लिएज",
+              "DNA Ligase and Restriction Endonuclease"
+            ],
+            [
+              "रिस्ट्रिक्शन एंडोन्यूक्लिएज और DNA लाइगेज",
+              "Restriction Endonuclease and DNA Ligase"
+            ],
+            [
+              "Taq पॉलीमरेज और सेलुलेज",
+              "Taq Polymerase and Cellulase"
+            ],
+            [
+              "लाइसोजाइम और काइटिनेज",
+              "Lysozyme and Chitinase"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "रिस्ट्रिक्शन एंडोन्यूक्लिएज (जैसे EcoRI, Hind II) DNA को विशिष्ट पैलिंड्रोमिक स्थलों पर काटता है (आणविक कैंची) और DNA लाइगेज खंडों को जोड़ता है (आणविक गोंद)।",
+            "Restriction endonucleases cleave DNA at specific palindromic sites ('Molecular Scissors'), while DNA ligase joins fragments ('Molecular Glue')."
+          ]
+        },
+        {
+          "t": "b",
+          "q": [
+            "पहला खोजा गया प्रतिबंध एंजाइम (Restriction Endonuclease) कौन-सा था तथा EcoRI DNA के किस पैलिंड्रोमिक क्रम को पहचान कर काटता है?",
+            "Which was the first restriction endonuclease discovered, and what palindromic sequence does EcoRI recognise?"
+          ],
+          "o": [
+            [
+              "EcoRI · 5'-AAGCTT-3'",
+              "EcoRI · 5'-AAGCTT-3'"
+            ],
+            [
+              "Hind II · 5'-GAATTC-3'",
+              "Hind II · 5'-GAATTC-3'"
+            ],
+            [
+              "BamHI · 5'-GGATCC-3'",
+              "BamHI · 5'-GGATCC-3'"
+            ],
+            [
+              "Hind III · 5'-CTGCAG-3'",
+              "Hind III · 5'-CTGCAG-3'"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "पहला खोजा गया प्रतिबंध एंजाइम Hind II था। EcoRI 5'-GAATTC-3' पैलिंड्रोमिक अनुक्रम को पहचानता है।",
+            "Hind II was the first restriction endonuclease discovered, while EcoRI recognises the 5'-GAATTC-3' palindromic sequence."
+          ]
+        },
+        {
+          "t": "b",
+          "q": [
+            "जेल इलेक्ट्रोफोरेसिस (Gel Electrophoresis) में DNA के खंड किस इलेक्ट्रोड की ओर गति करते हैं तथा इन्हें देखने के लिए किस अभिरंजक का उपयोग होता है?",
+            "In Gel Electrophoresis, towards which electrode do DNA fragments migrate, and which stain is used to visualise them under UV light?"
+          ],
+          "o": [
+            [
+              "कैथोड (−ve) की ओर · मिथाइलीन ब्लू",
+              "Towards Cathode (−ve) · Methylene Blue"
+            ],
+            [
+              "एनोड (+ve) की ओर · एथिडियम ब्रोमाइड (Ethidium Bromide)",
+              "Towards Anode (+ve) · Ethidium Bromide"
+            ],
+            [
+              "एनोड (+ve) की ओर · सैफ्रेनिन",
+              "Towards Anode (+ve) · Safranin"
+            ],
+            [
+              "कैथोड (−ve) की ओर · आयोडीन",
+              "Towards Cathode (−ve) · Iodine"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "DNA ऋणावेशित अणु होने के कारण विद्युत क्षेत्र में एनोड (+ve) की ओर बढ़ता है। इसे Ethidium Bromide से अभिरंजित कर UV प्रकाश में चमकीले नारंगी रंग में देखा जाता है।",
+            "Being negatively charged, DNA migrates towards the Anode (+ve). It is stained with Ethidium Bromide and visualised under UV radiation."
+          ]
+        },
+        {
+          "t": "b",
+          "q": [
+            "पॉलीमरेज चेन रिएक्शन (PCR) के तीन चरणों का सही क्रम क्या है तथा इसमें प्रयुक्त तापरोधी Taq पॉलीमरेज किस जीवाणु से प्राप्त होता है?",
+            "What is the correct sequence of the three steps in PCR, and from which bacterium is thermostable Taq Polymerase isolated?"
+          ],
+          "o": [
+            [
+              "Annealing → Denaturation → Extension · E. coli",
+              "Annealing → Denaturation → Extension · E. coli"
+            ],
+            [
+              "Denaturation → Annealing → Extension · Thermus aquaticus",
+              "Denaturation → Annealing → Extension · Thermus aquaticus"
+            ],
+            [
+              "Extension → Denaturation → Annealing · Agrobacterium",
+              "Extension → Denaturation → Annealing · Agrobacterium"
+            ],
+            [
+              "Denaturation → Extension → Annealing · Bacillus thuringiensis",
+              "Denaturation → Extension → Annealing · Bacillus thuringiensis"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "कैरी मुलिस द्वारा विकसित PCR के तीन चरण हैं: Denaturation (~94–96°C) → Annealing (~50–65°C) → Extension (~72°C)। Taq पॉलीमरेज Thermus aquaticus से मिलता है।",
+            "PCR steps are: Denaturation → Annealing → Extension. Thermostable Taq Polymerase is obtained from Thermus aquaticus."
+          ]
+        },
+        {
+          "t": "b",
+          "q": [
+            "द्विबीजपत्री पौधों में वांछित जीन प्रवेश कराने के लिए 'प्राकृतिक जेनेटिक इंजीनियर' के रूप में प्रयुक्त Ti प्लाज्मिड किस जीवाणु से प्राप्त होता है?",
+            "From which bacterium is the Ti plasmid (used as a cloning vector for dicot plants) obtained?"
+          ],
+          "o": [
+            [
+              "Bacillus thuringiensis",
+              "Bacillus thuringiensis"
+            ],
+            [
+              "Agrobacterium tumefaciens",
+              "Agrobacterium tumefaciens"
+            ],
+            [
+              "Thermus aquaticus",
+              "Thermus aquaticus"
+            ],
+            [
+              "Rhizobium leguminosarum",
+              "Rhizobium leguminosarum"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "Agrobacterium tumefaciens से प्राप्त Ti (Tumor-inducing) प्लाज्मिड का उपयोग पौधों में क्लोनिंग वेक्टर के रूप में किया जाता है।",
+            "The Ti plasmid is derived from Agrobacterium tumefaciens and modified into a safe cloning vector for delivering genes into plants."
+          ]
+        },
+        {
+          "t": "b",
+          "q": [
+            "बीटी कपास (Bt Cotton) में मौजूद Bacillus thuringiensis जीवाणु का विषैला प्रोटीन स्वयं जीवाणु को नहीं मारता, लेकिन कीट (Bollworm) को मार देता है। इसका कारण क्या है?",
+            "Why does the Bt toxin protein produced by Bacillus thuringiensis not kill the bacterium itself, yet kills the bollworm insect?"
+          ],
+          "o": [
+            [
+              "जीवाणु में यह प्रोटीन निष्क्रिय प्रोटॉक्सिन के रूप में होता है और कीट की आंत के क्षारीय (Alkaline) pH में सक्रिय होता है",
+              "It exists as an inactive protoxin in bacteria and becomes active in the alkaline pH of the insect's gut"
+            ],
+            [
+              "जीवाणु की कोशिका भित्ति लोहे की बनी होती है",
+              "The bacterial cell wall is made of iron"
+            ],
+            [
+              "कीट की आंत के तीव्र अम्लीय pH के कारण",
+              "Due to the strongly acidic pH of the insect gut"
+            ],
+            [
+              "जीवाणु में कोई प्रोटीन नहीं बनता",
+              "No toxin is produced inside the bacterium"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "Bt विष जीवाणु में निष्क्रिय प्रोटॉक्सिन रूप में रहता है; कीट के निगलने पर उसकी आंत के क्षारीय (Alkaline) pH में घुलकर सक्रिय हो जाता है और आंत में छिद्र कर देता है।",
+            "Bt toxin exists as an inactive protoxin in the bacterium and gets activated upon ingestion due to the alkaline pH of the insect's gut."
+          ]
+        },
+        {
+          "t": "b",
+          "q": [
+            "अनुवांशिकतः रूपांतरित 'सुनहरा चावल' (Golden Rice) किस पोषक तत्व से समृद्ध है तथा इसमें किन स्रोतों से जीन डाले गए हैं?",
+            "Genetically modified 'Golden Rice' is enriched with which nutrient, and from which sources were the genes introduced?"
+          ],
+          "o": [
+            [
+              "विटामिन C · नींबू और ईस्ट",
+              "Vitamin C · Lemon and Yeast"
+            ],
+            [
+              "बीटा-कैरोटीन (विटामिन A का पूर्ववर्ती) · डैफोडिल और जीवाणु",
+              "Beta-carotene (Pro-vitamin A) · Daffodil and Bacterium"
+            ],
+            [
+              "आयरन और जिंक · पालक और कवक",
+              "Iron and Zinc · Spinach and Fungi"
+            ],
+            [
+              "विटामिन B12 · शैवाल और मक्का",
+              "Vitamin B12 · Algae and Maize"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "Golden Rice में डैफोडिल (Daffodil) और जीवाणु जीन के प्रवेश से बीटा-कैरोटीन संश्लेषित होता है, जो विटामिन A की कमी (रतौंधी) दूर करने में सहायक है।",
+            "Golden Rice synthesises Beta-carotene (precursor of Vitamin A) using genes from Daffodil and a bacterium to combat Vitamin A deficiency."
+          ]
+        },
+        {
+          "t": "b",
+          "q": [
+            "तंबाकू के पौधे की जड़ों को सूत्रकृमि 'मेलोइडोगाइन इनकोग्निशिया' (Meloidegyne incognitia) के संक्रमण से बचाने हेतु किस तकनीक का उपयोग किया गया है?",
+            "Which biotechnology technique is used to protect tobacco roots from the nematode Meloidegyne incognitia?"
+          ],
+          "o": [
+            [
+              "डीएनए फिंगरप्रिंटिंग",
+              "DNA Fingerprinting"
+            ],
+            [
+              "आरएनए अंतःक्षेप (RNA Interference - RNAi)",
+              "RNA Interference (RNAi)"
+            ],
+            [
+              "क्रायोप्रिजर्वेशन",
+              "Cryopreservation"
+            ],
+            [
+              "जीन थेरेपी",
+              "Gene Therapy"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "RNA Interference (RNAi) में द्वि-रज्जुकी RNA (dsRNA) द्वारा सूत्रकृमि के विशिष्ट mRNA को निष्क्रिय (Silencing) कर तंबाकू की रक्षा की जाती है।",
+            "RNA Interference (RNAi) silences specific nematode mRNA using complementary double-stranded RNA (dsRNA)."
+          ]
+        },
+        {
+          "t": "b",
+          "q": [
+            "1983 में Eli Lilly कंपनी द्वारा निर्मित मानव इंसुलिन 'ह्यूमुलिन' (Humulin) और प्राकृतिक प्रो-इंसुलिन में मुख्य संरचनात्मक अंतर क्या है?",
+            "What is the key structural difference between natural human pro-insulin and mature 'Humulin' produced by Eli Lilly in 1983?"
+          ],
+          "o": [
+            [
+              "परिपक्व इंसुलिन में केवल A श्रृंखला होती है",
+              "Mature insulin has only the A chain"
+            ],
+            [
+              "प्रो-इंसुलिन में अतिरिक्त C-पेप्टाइड होता है जो परिपक्व इंसुलिन (A व B श्रृंखला) में अनुपस्थित होता है",
+              "Pro-insulin contains an extra C-peptide which is absent in mature insulin (chains A & B)"
+            ],
+            [
+              "परिपक्व इंसुलिन में C-पेप्टाइड जुड़ा रहता है",
+              "C-peptide remains attached in mature insulin"
+            ],
+            [
+              "A और B श्रृंखलाएँ पेप्टाइड बंध से जुड़ी होती हैं",
+              "Chains A and B are linked by peptide bonds"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "मानव प्रो-इंसुलिन में A, B के साथ C-पेप्टाइड होता है जो परिपक्व होते समय हट जाता है। Eli Lilly ने E. coli में A व B श्रृंखलाएँ अलग-अलग बनाकर डाइसल्फाइड बंधों से जोड़ा।",
+            "Pro-insulin has an extra C-peptide that is removed during maturation. Eli Lilly synthesised A and B chains separately in E. coli and linked them via disulfide bonds."
+          ]
+        },
+        {
+          "t": "b",
+          "q": [
+            "1990 में पहली नैदानिक जीन थेरेपी (First Clinical Gene Therapy) एक 4 वर्षीय बच्ची में किस एंजाइम की कमी के उपचार हेतु की गई थी?",
+            "The first clinical gene therapy in 1990 was performed on a 4-year-old girl to treat the deficiency of which enzyme?"
+          ],
+          "o": [
+            [
+              "एल्फा-1-एंटीट्रिप्सिन",
+              "Alpha-1-antitrypsin"
+            ],
+            [
+              "एडेनोसीन डीएमीनेज (ADA)",
+              "Adenosine Deaminase (ADA)"
+            ],
+            [
+              "टायरोसिनेज",
+              "Tyrosinase"
+            ],
+            [
+              "फिनाइलएलेनीन हाइड्रॉक्सीलेज",
+              "Phenylalanine hydroxylase"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "1990 में 4 वर्षीय बच्ची में ADA (Adenosine Deaminase) की कमी के उपचार हेतु उसके लसीकाणुओं (Lymphocytes) में कार्यात्मक ADA cDNA प्रवेश कराया गया।",
+            "In 1990, functional ADA cDNA was introduced into the lymphocytes of a 4-year-old girl to treat Adenosine Deaminase (ADA) deficiency."
+          ]
+        },
+        {
+          "t": "b",
+          "q": [
+            "1997 में विकसित पहली ट्रांसजेनिक गाय 'रोजी' (Rosie) के दूध में कौन-सा मानव प्रोटीन पाया गया तथा भारत में GM जीवों की मंजूरी कौन-सी संस्था देती है?",
+            "Which human protein was enriched in the milk of the first transgenic cow 'Rosie' (1997), and which body approves GM organisms in India?"
+          ],
+          "o": [
+            [
+              "एल्फा-1-एंटीट्रिप्सिन · ICMR",
+              "Alpha-1-antitrypsin · ICMR"
+            ],
+            [
+              "एल्फा-लैक्टएल्ब्यूमिन (2.4 g/L) · GEAC",
+              "Alpha-lactalbumin (2.4 g/L) · GEAC"
+            ],
+            [
+              "इंसुलिन · DBT",
+              "Insulin · DBT"
+            ],
+            [
+              "हीमोग्लोबिन · CSIR",
+              "Haemoglobin · CSIR"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "पहली ट्रांसजेनिक गाय 'रोजी' के दूध में मानव प्रोटीन Alpha-lactalbumin (2.4 g/L) था। भारत में GM जीवों की सुरक्षा व मंजूरी GEAC (Genetic Engineering Appraisal Committee) देती है।",
+            "Transgenic cow 'Rosie' produced milk enriched with human Alpha-lactalbumin (2.4 g/L). In India, GEAC regulates and approves GM organisms."
+          ]
+        }
+      ]
     }
   ],
   "updatedAt": "2026-12-05T10:44:27.000Z"
