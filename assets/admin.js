@@ -1,79 +1,28 @@
-/* ZENA WAY — admin dashboard (GitHub Pages / Static-ready via ZStore). */
+/* ZENA WAY — Private Server-Verified Admin Dashboard (Google Sheets Live Sync) */
 (function () {
   const { $, $$, toast, esc } = window.Z;
   const ZStore = window.ZStore;
-  const PIN_KEY = 'zenaway_admin_pin_session';
-  const GH_TOKEN = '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';
-  const GH_OWNER = 'tachyonzen-5';
-  const GH_REPO = 'ZenawayTest-';
-  const GH_BRANCH = 'main';
-  const GH_PATH = 'data/topics.json';
 
-  let authed = sessionStorage.getItem(PIN_KEY) === '1';
+  const URL_KEY = 'zenaway_gsheet_url_v1';
+  const AUTH_KEY = 'zenaway_admin_secret_session';
 
-  async function syncTopicsToGitHub(currentTopics) {
-    if (!GH_TOKEN) {
-      toast('GitHub Token नहीं मिला — केवल लोकल सेव हुआ है।');
-      return false;
-    }
+  // Fallback SHA-256 hash if using offline without Google Sheet URL yet (default: Zena@2026)
+  const FALLBACK_HASH = '8c91d464f8a1e78d5e5f61233447380f270d2f0e93e2e1058d39f401a3751853';
 
-    const apiUrl = `https://api.github.com/repos/${encodeURIComponent(GH_OWNER)}/${encodeURIComponent(GH_REPO)}/contents/${GH_PATH}`;
-    const headers = {
-      'Authorization': `Bearer ${GH_TOKEN}`,
-      'Accept': 'application/vnd.github+json',
-      'Content-Type': 'application/json',
-    };
-
-    let sha = undefined;
-    const getRes = await fetch(`${apiUrl}?ref=${encodeURIComponent(GH_BRANCH)}`, { headers });
-    if (getRes.ok) {
-      const meta = await getRes.json();
-      sha = meta.sha;
-    } else if (getRes.status === 401 || getRes.status === 403) {
-      toast('GitHub Token अमान्य है या अनुमति नहीं है।');
-      return false;
-    }
-
-    const payloadObj = { topics: currentTopics, updatedAt: new Date().toISOString() };
-    const jsonStr = JSON.stringify(payloadObj, null, 2);
-    const bytes = new TextEncoder().encode(jsonStr);
-    let bin = '';
-    for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
-    const base64Content = btoa(bin);
-
-    const putBody = {
-      message: `Update ${GH_PATH} via admin dashboard`,
-      content: base64Content,
-      branch: GH_BRANCH,
-      ...(sha ? { sha } : {}),
-    };
-
-    const putRes = await fetch(apiUrl, {
-      method: 'PUT',
-      headers,
-      body: JSON.stringify(putBody),
-    });
-
-    if (!putRes.ok) {
-      const errData = await putRes.json().catch(() => ({}));
-      throw new Error(errData.message || `GitHub API error (${putRes.status})`);
-    }
-    return true;
+  async function sha256(str) {
+    const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(str));
+    return Array.from(new Uint8Array(buf)).map((b) => b.toString(16).padStart(2, '0')).join('');
   }
 
-  async function persistTopics(nextTopics, successMsg) {
-    await ZStore.saveAllTopics(nextTopics);
-    try {
-      const synced = await syncTopicsToGitHub(nextTopics);
-      toast(synced ? `${successMsg} (GitHub अपडेट हो गया)` : successMsg);
-    } catch (err) {
-      toast(`${successMsg} (लोकल सेव हुआ, GitHub त्रुटि: ${err.message})`);
-    }
-  }
+  let scriptUrl = localStorage.getItem(URL_KEY) || '';
+  let sessionSecret = sessionStorage.getItem(AUTH_KEY) || '';
+
+  if ($('#scriptUrlInput') && scriptUrl) $('#scriptUrlInput').value = scriptUrl;
+  if ($('#cfgScriptUrl') && scriptUrl) $('#cfgScriptUrl').value = scriptUrl;
 
   function lock(msg) {
-    authed = false;
-    sessionStorage.removeItem(PIN_KEY);
+    sessionSecret = '';
+    sessionStorage.removeItem(AUTH_KEY);
     $('#vDash').hidden = true;
     $('#vLogin').hidden = false;
     $('#pinInput').value = '';
@@ -82,27 +31,68 @@
     setTimeout(() => $('#pinInput').focus(), 50);
   }
 
-  $('#loginForm').onsubmit = (e) => {
+  $('#loginForm').onsubmit = async (e) => {
     e.preventDefault();
-    const tryPin = $('#pinInput').value.trim();
-    if (!tryPin) return;
-    if (tryPin === ZStore.getAdminPin()) {
-      authed = true;
-      sessionStorage.setItem(PIN_KEY, '1');
-      enter();
-    } else {
+    const urlVal = ($('#scriptUrlInput')?.value || '').trim();
+    const passVal = $('#pinInput').value.trim();
+    if (!passVal) return;
+
+    const btn = $('#loginForm button[type="submit"]');
+    const origText = btn.innerHTML;
+    btn.disabled = true;
+    btn.textContent = 'जाँच हो रही है...';
+    $('#loginErr').hidden = true;
+
+    try {
+      if (urlVal) {
+        // Server-side verification via Google Apps Script (Password never stored in HTML/JS!)
+        const res = await fetch(`${urlVal}?action=list&key=${encodeURIComponent(passVal)}`);
+        const data = await res.json();
+        if (data && data.ok) {
+          scriptUrl = urlVal;
+          localStorage.setItem(URL_KEY, scriptUrl);
+          if ($('#cfgScriptUrl')) $('#cfgScriptUrl').value = scriptUrl;
+          sessionSecret = passVal;
+          sessionStorage.setItem(AUTH_KEY, sessionSecret);
+          remoteAttempts = Array.isArray(data.rows) ? data.rows : [];
+          enter(true);
+        } else {
+          $('#loginErr').hidden = false;
+          $('#loginErr').textContent = '❌ गलत Admin Password या अमान्य Web App URL!';
+          $('#pinInput').value = '';
+        }
+      } else {
+        // Offline / Local fallback check via SHA-256
+        const h = await sha256(passVal);
+        const customHash = localStorage.getItem('zenaway_custom_hash_v1');
+        if (h === (customHash || FALLBACK_HASH)) {
+          sessionSecret = passVal;
+          sessionStorage.setItem(AUTH_KEY, sessionSecret);
+          enter(false);
+        } else {
+          $('#loginErr').hidden = false;
+          $('#loginErr').textContent = '❌ गलत पासवर्ड! (पहली बार Google Script URL और पासवर्ड डालें)';
+          $('#pinInput').value = '';
+        }
+      }
+    } catch (err) {
       $('#loginErr').hidden = false;
-      $('#loginErr').textContent = 'गलत PIN! पुनः प्रयास करें। (Default PIN: 1234)';
-      $('#pinInput').value = '';
+      $('#loginErr').textContent = '⚠️ Google Sheet से कनेक्ट नहीं हो पाया। URL या इंटरनेट जाँचें।';
+    } finally {
+      btn.disabled = false;
+      btn.innerHTML = origText;
     }
   };
+
   $('#logoutBtn').onclick = () => lock();
 
-  async function enter() {
+  let remoteAttempts = [];
+
+  async function enter(alreadyFetched = false) {
     $('#vLogin').hidden = true;
     $('#vDash').hidden = false;
     await loadTopics();
-    loadLeaderboard();
+    await loadLeaderboard(alreadyFetched);
   }
 
   function showTab(name) {
@@ -144,19 +134,20 @@
       const swap = idx + (dir === 'up' ? -1 : 1);
       if (idx >= 0 && swap >= 0 && swap < topics.length) {
         [topics[idx], topics[swap]] = [topics[swap], topics[idx]];
-        await persistTopics(topics, 'क्रम अपडेट हो गया।');
+        await ZStore.saveAllTopics(topics);
         await loadTopics();
       }
     };
     $$('[data-up]', box).forEach((b) => (b.onclick = () => move(b.dataset.up, 'up')));
     $$('[data-down]', box).forEach((b) => (b.onclick = () => move(b.dataset.down, 'down')));
-    $$('[data-lbt]', box).forEach((b) => (b.onclick = () => { $('#lbTopic').value = b.dataset.lbt; showTab('lb'); loadLeaderboard(); }));
+    $$('[data-lbt]', box).forEach((b) => (b.onclick = () => { $('#lbTopic').value = b.dataset.lbt; showTab('lb'); loadLeaderboard(true); }));
     $$('[data-edit]', box).forEach((b) => (b.onclick = () => startEdit(b.dataset.edit)));
     $$('[data-del]', box).forEach((b) => (b.onclick = async () => {
       const t = topics.find((x) => x.id === b.dataset.del);
       if (!confirm(`"${t.hi}" को हटाएँ?\nDelete this topic?`)) return;
       topics = topics.filter((x) => x.id !== t.id);
-      await persistTopics(topics, 'टॉपिक हटा दिया गया।');
+      await ZStore.saveAllTopics(topics);
+      toast('टॉपिक हटा दिया गया।');
       await loadTopics();
     }));
   }
@@ -251,15 +242,34 @@
     } else {
       topics.push(obj);
     }
-    await persistTopics(topics, `✅ टॉपिक सेव हो गया! (${obj.qs.length} MCQs)`);
+    await ZStore.saveAllTopics(topics);
+    toast(`✅ टॉपिक सेव हो गया! अब Backup से topics.json डाउनलोड करें।`);
     resetEditor();
     await loadTopics();
     showTab('topics');
   };
 
   let rows = [], sortKey = null, sortDir = -1;
-  function loadLeaderboard() {
-    let all = ZStore.getAttempts();
+  async function loadLeaderboard(useCachedRemote = false) {
+    if (scriptUrl && !useCachedRemote) {
+      $('#lbBody').innerHTML = '<tr><td colspan="11" class="empty">Google Sheet से लाइव डेटा लोड हो रहा है...</td></tr>';
+      try {
+        const res = await fetch(`${scriptUrl}?action=list&key=${encodeURIComponent(sessionSecret)}`);
+        const data = await res.json();
+        if (data && data.ok && Array.isArray(data.rows)) {
+          remoteAttempts = data.rows;
+        }
+      } catch (e) {
+        toast('लाइव डेटा रिफ्रेश करने में त्रुटि हुई।');
+      }
+    }
+
+    // Merge remote Google Sheet attempts with any local attempts (deduplicated by id)
+    const map = new Map();
+    for (const r of ZStore.getAttempts()) map.set(String(r.id), r);
+    for (const r of remoteAttempts) map.set(String(r.id), r);
+
+    let all = [...map.values()];
     const tid = $('#lbTopic').value;
     const md = $('#lbMode').value;
     if (tid) all = all.filter((r) => r.topicId === tid);
@@ -267,7 +277,8 @@
     rows = all;
     renderLeaderboard();
   }
-  const rankCmp = (a, b) => b.score - a.score || a.durationSec - b.durationSec || new Date(a.createdAt) - new Date(b.createdAt);
+
+  const rankCmp = (a, b) => Number(b.score) - Number(a.score) || Number(a.durationSec) - Number(b.durationSec) || new Date(a.createdAt) - new Date(b.createdAt);
   const fmtTime = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
   const fmtDate = (d) => new Date(d).toLocaleString('en-IN', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' });
 
@@ -277,7 +288,7 @@
     if ($('#lbBest').checked) {
       const best = new Map();
       for (const r of list) {
-        const k = `${r.topicId}|${r.name.toLowerCase()}|${(r.district || '').toLowerCase()}`;
+        const k = `${r.topicId}|${String(r.name).toLowerCase()}|${String(r.district || '').toLowerCase()}`;
         const cur = best.get(k);
         if (!cur || rankCmp(r, cur) < 0) best.set(k, r);
       }
@@ -299,9 +310,9 @@
     const allTopics = !$('#lbTopic').value;
     $$('.colTopic').forEach((c) => (c.hidden = !allTopics));
     $('#kAttempts').textContent = rows.length;
-    $('#kStudents').textContent = new Set(rows.map((r) => `${r.name.toLowerCase()}|${(r.district || '').toLowerCase()}`)).size;
-    $('#kAvg').textContent = rows.length ? Math.round(rows.reduce((a, r) => a + r.pct, 0) / rows.length) + '%' : '—';
-    $('#kTop').textContent = rows.length ? Math.max(...rows.map((r) => r.pct)) + '%' : '—';
+    $('#kStudents').textContent = new Set(rows.map((r) => `${String(r.name).toLowerCase()}|${String(r.district || '').toLowerCase()}`)).size;
+    $('#kAvg').textContent = rows.length ? Math.round(rows.reduce((a, r) => a + Number(r.pct), 0) / rows.length) + '%' : '—';
+    $('#kTop').textContent = rows.length ? Math.max(...rows.map((r) => Number(r.pct))) + '%' : '—';
     if (!list.length) {
       $('#lbBody').innerHTML = '<tr><td colspan="11" class="empty">अभी तक कोई प्रयास नहीं — no attempts yet.</td></tr>';
       return;
@@ -313,18 +324,23 @@
         <td>${esc(r.district) || '<span class="muted">—</span>'}</td>
         ${allTopics ? `<td><small>${esc(r.topicTitle)}</small></td>` : ''}
         <td class="num"><b>${Number(r.score).toFixed(2)}</b><span class="muted">/${r.total}</span></td>
-        <td><div class="pctbar"><i><b style="width:${Math.min(100, r.pct)}%"></b></i>${r.pct}%</div></td>
+        <td><div class="pctbar"><i><b style="width:${Math.min(100, Number(r.pct))}%"></b></i>${r.pct}%</div></td>
         <td class="num"><span style="color:var(--ok)">${r.correct}</span> / <span style="color:var(--bad)">${r.wrong}</span> / ${r.skipped} / ${r.blank}</td>
-        <td class="num">${fmtTime(r.durationSec)}</td>
+        <td class="num">${fmtTime(Number(r.durationSec))}</td>
         <td><span class="tag ${r.mode === 'exam' ? 'ex' : ''}">${r.mode === 'exam' ? 'Exam' : 'Practice'}</span></td>
         <td class="num"><small>${fmtDate(r.createdAt)}</small></td>
-        <td><button class="icon-btn" data-adel="${r.id}" title="Delete attempt">🗑</button></td>
+        <td><button class="icon-btn" data-adel="${esc(r.id)}" title="Delete attempt">🗑</button></td>
       </tr>`).join('');
-    $$('[data-adel]', $('#lbBody')).forEach((b) => (b.onclick = () => {
+    $$('[data-adel]', $('#lbBody')).forEach((b) => (b.onclick = async () => {
       if (!confirm('यह प्रयास हटाएँ? / Delete this attempt?')) return;
-      const updated = ZStore.getAttempts().filter((r) => String(r.id) !== b.dataset.adel);
+      const idToDel = b.dataset.adel;
+      const updated = ZStore.getAttempts().filter((r) => String(r.id) !== idToDel);
       ZStore.saveAttempts(updated);
-      loadLeaderboard();
+      remoteAttempts = remoteAttempts.filter((r) => String(r.id) !== idToDel);
+      if (scriptUrl) {
+        fetch(`${scriptUrl}?action=delete&key=${encodeURIComponent(sessionSecret)}&id=${encodeURIComponent(idToDel)}`).catch(() => {});
+      }
+      loadLeaderboard(true);
     }));
   }
 
@@ -333,11 +349,11 @@
     if (sortKey === k) sortDir = -sortDir; else { sortKey = k; sortDir = ['name', 'district', 'topicTitle', 'durationSec'].includes(k) ? 1 : -1; }
     renderLeaderboard();
   }));
-  $('#lbTopic').onchange = () => { sortKey = null; loadLeaderboard(); };
-  $('#lbMode').onchange = loadLeaderboard;
+  $('#lbTopic').onchange = () => { sortKey = null; loadLeaderboard(true); };
+  $('#lbMode').onchange = () => loadLeaderboard(true);
   $('#lbSearch').oninput = renderLeaderboard;
   $('#lbBest').onchange = renderLeaderboard;
-  $('#lbRefresh').onclick = loadLeaderboard;
+  $('#lbRefresh').onclick = () => loadLeaderboard(false);
 
   $('#lbCsv').onclick = () => {
     const list = visibleRows();
@@ -355,6 +371,15 @@
     setTimeout(() => URL.revokeObjectURL(a.href), 2000);
   }
 
+  if ($('#saveScriptUrlBtn')) {
+    $('#saveScriptUrlBtn').onclick = () => {
+      const u = $('#cfgScriptUrl').value.trim();
+      scriptUrl = u;
+      localStorage.setItem(URL_KEY, u);
+      toast('Google Apps Script URL सेव हो गया!');
+    };
+  }
+
   if ($('#exportTopicsJsonBtn')) {
     $('#exportTopicsJsonBtn').onclick = () => {
       download(new Blob([JSON.stringify({ topics, updatedAt: new Date().toISOString() }, null, 2)], { type: 'application/json' }), 'topics.json');
@@ -370,12 +395,13 @@
     };
   }
   if ($('#changePinBtn')) {
-    $('#changePinBtn').onclick = () => {
+    $('#changePinBtn').onclick = async () => {
       const np = $('#newPinInput').value.trim();
-      if (np.length < 4) { toast('PIN कम से कम 4 अंकों का रखें।'); return; }
-      ZStore.setAdminPin(np);
+      if (np.length < 4) { toast('पासवर्ड कम से कम 4 अक्षरों/अंकों का रखें।'); return; }
+      const h = await sha256(np);
+      localStorage.setItem('zenaway_custom_hash_v1', h);
       $('#newPinInput').value = '';
-      toast('नया Admin PIN सेव हो गया!');
+      toast('नया लोकल पासवर्ड सेव हो गया! (Google Sheet पासवर्ड Apps Script में बदलें)');
     };
   }
 
@@ -402,7 +428,8 @@
           if (idx >= 0) { topics[idx] = obj; updated++; }
           else { topics.push(obj); added++; }
         });
-        await persistTopics(topics, `✅ ${added} नए टॉपिक जुड़े, ${updated} अपडेट हुए।`);
+        await ZStore.saveAllTopics(topics);
+        toast(`✅ ${added} नए टॉपिक जुड़े, ${updated} अपडेट हुए।`);
         await loadTopics();
       } catch { toast('अमान्य बैकअप फ़ाइल!'); }
       finally { $('#importFile').value = ''; }
@@ -410,6 +437,6 @@
     reader.readAsText(file);
   };
 
-  if (authed) enter();
+  if (sessionSecret) enter(false);
   else lock();
 })();
