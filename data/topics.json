@@ -26279,6 +26279,1816 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sci_botany_human_mix",
+      "hi": "NCERT विज्ञान · पादप व मानव शरीर (5 PDF संकलन)",
+      "en": "NCERT Science · Plant & Human Physiology (5 PDFs Combined)",
+      "subHi": "दंत विन्यास, पादप रोग, पादप कार्यिकी, संवेदी अंग, पोषण व ग्रंथियां",
+      "subEn": "Teeth, Plant Diseases, Plant Physiology, Sensory Organs, Nutrition & Glands",
+      "mins": 52,
+      "qs": [
+        {
+          "t": "d",
+          "q": [
+            "मनुष्य के जीवनकाल में कुल कितने दांत केवल एक बार निकलते हैं (Monophyodont)?",
+            "How many teeth in a human lifetime erupt only once (Monophyodont)?"
+          ],
+          "o": [
+            [
+              "12 दांत (8 अग्रचर्वणक + 4 अंतिम चर्वणक)",
+              "12 teeth (8 Premolars + 4 Last Molars)"
+            ],
+            [
+              "20 दांत (सभी दूध के दांत)",
+              "20 teeth (all milk teeth)"
+            ],
+            [
+              "8 दांत (4 कृंतक + 4 रदनक)",
+              "8 teeth (4 Incisors + 4 Canines)"
+            ],
+            [
+              "16 दांत (8 अग्रचर्वणक + 8 चर्वणक)",
+              "16 teeth (8 Premolars + 8 Molars)"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "मनुष्य में 20 दूध के दांत दो बार निकलते हैं (Diphyodont), जबकि 8 अग्रचर्वणक (Premolars) और 4 अक्ल दाढ़ (Wisdom teeth) सहित कुल 12 दांत जीवन में केवल एक बार निकलते हैं।",
+            "In humans, 20 milk teeth are diphyodont, whereas 12 teeth (8 premolars + 4 last molars/wisdom teeth) erupt only once in life (monophyodont)."
+          ]
+        },
+        {
+          "t": "d",
+          "q": [
+            "मानव दंत विन्यास की प्रमुख विशेषताओं के संदर्भ में निम्नलिखित में से कौन-सा युग्म सही सुमेलित है?",
+            "Which of the following pairs is correctly matched regarding the key features of human dentition?"
+          ],
+          "o": [
+            [
+              "अक्रोडॉन्ट (Acrodont) — दांत मसूड़ों की ऊपरी सतह पर चिपके होते हैं",
+              "Acrodont — Teeth are attached superficially to the gums"
+            ],
+            [
+              "द्विबारदंती (Diphyodont) — जीवन में दांत केवल एक बार निकलते हैं",
+              "Diphyodont — Teeth appear only once in a lifetime"
+            ],
+            [
+              "समदंती (Homodont) — सभी दांत आकार और कार्य में समान होते हैं",
+              "Homodont — All teeth are identical in shape and function"
+            ],
+            [
+              "गर्तदंती (Thecodont) — प्रत्येक दांत जबड़े की हड्डी के गहरे सॉकेट में धंसा होता है",
+              "Thecodont — Each tooth is embedded in a socket of the jaw bone"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "मानव दंत विन्यास गर्तदंती (Thecodont - जबड़े के सॉकेट में धंसे), द्विबारदंती (Diphyodont - दो बार निकलने वाले) तथा विषमदंती (Heterodont - चार प्रकार के दांत) होता है।",
+            "Human dentition is Thecodont (embedded in jaw sockets), Diphyodont (two sets of teeth), and Heterodont (four distinct types of teeth)."
+          ]
+        },
+        {
+          "t": "d",
+          "q": [
+            "मानव शरीर के सबसे कठोर पदार्थ 'दंतवल्क' (Enamel) के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसमें लगभग 96% अकार्बनिक लवण (मुख्यतः कैल्शियम हाइड्रॉक्सीएपेटाइट) होता है।\n2. यह एक प्रकार की सजीव अस्थि (Bone) है जो टूटने पर पुनः बन जाती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+            "Consider the following statements regarding 'Enamel', the hardest substance in the human body:\n1. It contains about 96% inorganic salts, primarily Calcium Hydroxyapatite.\n2. It is a living bone tissue that regenerates if damaged.\nWhich of the statements given above is/are correct?"
+          ],
+          "o": [
+            [
+              "केवल 1",
+              "1 only"
+            ],
+            [
+              "न तो 1, न ही 2",
+              "Neither 1 nor 2"
+            ],
+            [
+              "केवल 2",
+              "2 only"
+            ],
+            [
+              "1 और 2 दोनों",
+              "Both 1 and 2"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "Enamel में ~96% अकार्बनिक लवण (Calcium Hydroxyapatite) होते हैं। यह अस्थि नहीं है और दांत निकलने के बाद इसकी Ameloblasts कोशिकाएं नष्ट हो जाती हैं, इसलिए यह पुनः नहीं बनता।",
+            "Enamel has ~96% inorganic salts (Calcium Hydroxyapatite). It is not a bone; its ameloblast cells die once the tooth erupts, so it cannot regenerate."
+          ]
+        },
+        {
+          "t": "d",
+          "q": [
+            "ठंडा या गरम पेय पीने पर दांतों में संवेदनशीलता (झनझनाहट) किस आंतरिक परत में उपस्थित तंत्रिकाओं के कारण महसूस होती है?",
+            "Sensitivity to hot or cold beverages in teeth is felt due to nerves present in which innermost layer?"
+          ],
+          "o": [
+            [
+              "सीमेंटम (Cementum)",
+              "Cementum"
+            ],
+            [
+              "दंतधातु (Dentine)",
+              "Dentine"
+            ],
+            [
+              "मज्जा गुहा (Pulp Cavity)",
+              "Pulp Cavity"
+            ],
+            [
+              "दंतवल्क (Enamel)",
+              "Enamel"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "मज्जा गुहा (Pulp Cavity) दांत का सबसे भीतरी जीवित भाग है जिसमें रक्त वाहिनियां और तंत्रिकाएं (Nerves) होती हैं, जिससे ठंडा-गरम महसूस होता है।",
+            "The Pulp Cavity is the innermost living part of a tooth containing blood vessels and nerves, responsible for temperature sensation."
+          ]
+        },
+        {
+          "t": "d",
+          "q": [
+            "एक सामान्य वयस्क मानव (32 दांत) तथा एक छोटे बच्चे (20 दूध के दांत) का दंत सूत्र (Dental Formula) क्रमशः क्या होता है?",
+            "What is the dental formula of a normal adult human (32 teeth) and a child (20 milk teeth) respectively?"
+          ],
+          "o": [
+            [
+              "2132/2132 और 2120/2120",
+              "2132/2132 and 2120/2120"
+            ],
+            [
+              "2122/2122 और 2102/2102",
+              "2122/2122 and 2102/2102"
+            ],
+            [
+              "2102/2102 और 2123/2123",
+              "2102/2102 and 2123/2123"
+            ],
+            [
+              "2123/2123 और 2102/2102",
+              "2123/2123 and 2102/2102"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "वयस्क का दंत सूत्र (2123/2123)×2 = 32 है, जबकि बच्चों के दूध के दांतों में Premolars (0) और अंतिम Molar अनुपस्थित होने से सूत्र (2102/2102)×2 = 20 होता है।",
+            "Adult dental formula is (2123/2123)×2 = 32, while milk teeth lack premolars and the 3rd molar, giving (2102/2102)×2 = 20."
+          ]
+        },
+        {
+          "t": "d",
+          "q": [
+            "17 वर्ष के एक किशोर, जिसकी अक्ल दाढ़ (3rd Molars) अभी नहीं निकली है, के मुंह में कुल कितने दांत होंगे?",
+            "How many total teeth will a 17-year-old adolescent have before the eruption of wisdom teeth (3rd molars)?"
+          ],
+          "o": [
+            [
+              "30 दांत",
+              "30 teeth"
+            ],
+            [
+              "28 दांत",
+              "28 teeth"
+            ],
+            [
+              "20 दांत",
+              "20 teeth"
+            ],
+            [
+              "24 दांत",
+              "24 teeth"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "17 वर्ष की आयु में अक्ल दाढ़ (4 अंतिम Molars) को छोड़कर शेष सभी दांत निकल आते हैं, अतः दंत सूत्र (2122/2122)×2 = 28 होता है।",
+            "At age 17, all permanent teeth except the 4 third molars have erupted, giving (2122/2122)×2 = 28 teeth."
+          ]
+        },
+        {
+          "t": "d",
+          "q": [
+            "हाथी के बाहर निकले हुए लंबे दांत (Tusks) वास्तव में किस प्रकार के दांतों का रूपांतरण होते हैं?",
+            "The protruding tusks of an elephant are actually modifications of which type of teeth?"
+          ],
+          "o": [
+            [
+              "ऊपरी अग्रचर्वणक (Upper Premolars)",
+              "Upper Premolars"
+            ],
+            [
+              "निचले रदनक (Lower Canines)",
+              "Lower Canines"
+            ],
+            [
+              "ऊपरी कृंतक (Upper Incisors)",
+              "Upper Incisors"
+            ],
+            [
+              "ऊपरी रदनक (Upper Canines)",
+              "Upper Canines"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "हाथी के बाहर निकले दांत (Tusks) ऊपरी जबड़े के कृंतक (Upper Incisors) का ही रूपांतरण होते हैं।",
+            "Elephant tusks are elongated upper incisors."
+          ]
+        },
+        {
+          "t": "d",
+          "q": [
+            "मुखगुहा का pH मान कितने से कम होने पर बैक्टीरिया द्वारा निर्मित अम्ल दांतों के Enamel का संक्षारण (Demineralization) प्रारंभ कर देता है?",
+            "Tooth decay (demineralisation of enamel) begins when the pH of the mouth falls below:"
+          ],
+          "o": [
+            [
+              "4.0",
+              "4.0"
+            ],
+            [
+              "5.5",
+              "5.5"
+            ],
+            [
+              "6.5",
+              "6.5"
+            ],
+            [
+              "7.0",
+              "7.0"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "मुंह में मौजूद बैक्टीरिया शर्करा का अपघटन कर लैक्टिक अम्ल बनाते हैं; जब pH 5.5 से कम हो जाता है तो Enamel संक्षारित होने लगता है।",
+            "Bacteria produce lactic acid from sugar; when mouth pH drops below 5.5, enamel begins to demineralise."
+          ]
+        },
+        {
+          "t": "d",
+          "q": [
+            "पीने के पानी में फ्लोराइड (Fluoride) की सांद्रता कितने स्तर से अधिक होने पर दांतों पर पीले-भूरे धब्बे पड़ने वाला रोग 'डेंटल फ्लोरोसिस' (Dental Fluorosis) होता है?",
+            "Excess fluoride in drinking water causes 'Dental Fluorosis' (yellow-brown mottling of teeth) when its concentration exceeds:"
+          ],
+          "o": [
+            [
+              "1.5 ppm",
+              "1.5 ppm"
+            ],
+            [
+              "1.0 ppm",
+              "1.0 ppm"
+            ],
+            [
+              "0.5 ppm",
+              "0.5 ppm"
+            ],
+            [
+              "5.0 ppm",
+              "5.0 ppm"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "जल में ~1 ppm फ्लोराइड Enamel को मजबूत बनाता है, परंतु >1.5 ppm सांद्रता होने पर Dental Fluorosis (धब्बेदार दांत) हो जाता है।",
+            "While ~1 ppm fluoride strengthens enamel, levels exceeding 1.5 ppm cause Dental Fluorosis."
+          ]
+        },
+        {
+          "t": "d",
+          "q": [
+            "दांतों के प्रकार और उनके मुख्य कार्यों का सही मिलान चुनिए:\n1. कृंतक (Incisors) — काटना व कुतरना\n2. रदनक (Canines) — चीरना व फाड़ना\n3. चर्वणक (Molars) — बारीक पीसना व चबाना",
+            "Select the correct match of tooth types and their primary functions:\n1. Incisors — Cutting and biting\n2. Canines — Tearing and piercing\n3. Molars — Crushing and grinding"
+          ],
+          "o": [
+            [
+              "1, 2 और 3 सभी",
+              "All 1, 2, and 3"
+            ],
+            [
+              "केवल 2 और 3",
+              "2 and 3 only"
+            ],
+            [
+              "केवल 1 और 2",
+              "1 and 2 only"
+            ],
+            [
+              "केवल 1 और 3",
+              "1 and 3 only"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "Incisors (8) काटने-कुतरने, Canines (4) चीरने-फाड़ने, Premolars (8) चबाने-पीसने और Molars (12) बारीक पीसने का कार्य करते हैं।",
+            "Incisors cut/bite, Canines tear/pierce, and Molars crush/grind food; all three matches are correct."
+          ]
+        },
+        {
+          "t": "d",
+          "q": [
+            "दांत की परत 'दंतधातु' (Dentine) का निर्माण किन विशिष्ट कोशिकाओं द्वारा होता है?",
+            "Which specialised cells secrete and form the 'Dentine' layer of a tooth?"
+          ],
+          "o": [
+            [
+              "कॉन्ड्रोब्लास्ट्स (Chondroblasts)",
+              "Chondroblasts"
+            ],
+            [
+              "एमीलोब्लास्ट्स (Ameloblasts)",
+              "Ameloblasts"
+            ],
+            [
+              "ओडोन्टोब्लास्ट्स (Odontoblasts)",
+              "Odontoblasts"
+            ],
+            [
+              "ऑस्टियोब्लास्ट्स (Osteoblasts)",
+              "Osteoblasts"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "Dentine (~70% खनिज) का निर्माण Odontoblasts कोशिकाओं द्वारा होता है, जबकि Enamel का निर्माण Ameloblasts कोशिकाओं द्वारा होता है।",
+            "Dentine (~70% mineral) is formed by Odontoblasts, whereas Enamel is secreted by Ameloblasts."
+          ]
+        },
+        {
+          "t": "d",
+          "q": [
+            "दांतों के ऊपर बैक्टीरिया और खाद्य कणों से बनने वाली चिपचिपी परत क्या कहलाती है, जो लार को दांत की सतह तक पहुंचकर अम्ल को उदासीन करने से रोकती है?",
+            "What is the sticky layer of bacteria and food particles on teeth that prevents saliva from reaching the tooth surface to neutralise acid?"
+          ],
+          "o": [
+            [
+              "सीमेंटम (Cementum)",
+              "Cementum"
+            ],
+            [
+              "दंत प्लाक (Dental Plaque)",
+              "Dental Plaque"
+            ],
+            [
+              "पल्प (Pulp)",
+              "Pulp"
+            ],
+            [
+              "जिंजिवा (Gingiva)",
+              "Gingiva"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "Dental Plaque बैक्टीरिया और खाद्य कणों की चिपचिपी परत है जो लार को दांत तक पहुंचने से रोककर दंत क्षय को बढ़ावा देती है।",
+            "Dental plaque is a sticky film of bacteria and food particles that blocks saliva from neutralising acids on teeth."
+          ]
+        },
+        {
+          "t": "p",
+          "q": [
+            "1845 में आयरलैंड में पड़े भीषण अकाल (Irish Famine) तथा 1943 में बंगाल में पड़े अकाल (Bengal Famine) के लिए उत्तरदायी कवक जनित रोग क्रमशः कौन-से थे?",
+            "Which fungal plant diseases were responsible for the 1845 Irish Famine and the 1943 Bengal Famine respectively?"
+          ],
+          "o": [
+            [
+              "गन्ने का लाल सड़न और बाजरे का हरित बाली रोग",
+              "Red Rot of Sugarcane and Green Ear of Bajra"
+            ],
+            [
+              "आलू की अगेती अंगमारी और धान का झोंका रोग",
+              "Early Blight of Potato and Blast of Rice"
+            ],
+            [
+              "आलू की पछेती अंगमारी और धान का भूरा पर्ण धब्बा",
+              "Late Blight of Potato and Brown Leaf Spot of Rice"
+            ],
+            [
+              "गेहूं का काला किट्ट और धान का खैरा रोग",
+              "Black Rust of Wheat and Khaira Disease of Rice"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "1845 का आयरिश अकाल Phytophthora infestans (आलू की पछेती अंगमारी) से तथा 1943 का बंगाल अकाल Helminthosporium oryzae (धान का भूरा पर्ण धब्बा) से हुआ था।",
+            "The 1845 Irish Famine was caused by Late Blight of Potato (Phytophthora infestans) and the 1943 Bengal Famine by Brown Leaf Spot of Rice (Helminthosporium oryzae)."
+          ]
+        },
+        {
+          "t": "p",
+          "q": [
+            "निम्नलिखित में से कौन-सा पादप रोग और उसके रोगकारक कवक (Fungal Pathogen) का युग्म सही सुमेलित नहीं है?",
+            "Which of the following pairs of plant disease and its fungal pathogen is NOT correctly matched?"
+          ],
+          "o": [
+            [
+              "मूंगफली का टिक्का रोग — Cercospora personata",
+              "Tikka Disease of Groundnut — Cercospora personata"
+            ],
+            [
+              "गन्ने का लाल सड़न रोग — Colletotrichum falcatum",
+              "Red Rot of Sugarcane — Colletotrichum falcatum"
+            ],
+            [
+              "सरसों का श्वेत किट्ट रोग — Albugo candida",
+              "White Rust of Crucifers — Albugo candida"
+            ],
+            [
+              "धान का झोंका (Blast) रोग — Ustilago tritici",
+              "Blast of Rice — Ustilago tritici"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "धान का झोंका रोग Pyricularia oryzae नामक कवक से होता है, जबकि Ustilago tritici गेहूं के अनावृत कंडुआ (Loose Smut) रोग का कारक है।",
+            "Blast of Rice is caused by Pyricularia oryzae, whereas Ustilago tritici causes Loose Smut of Wheat."
+          ]
+        },
+        {
+          "t": "p",
+          "q": [
+            "नींबू का कैंकर (Citrus Canker), धान की जीवाणु अंगमारी (Bacterial Blight) तथा आलू का शैथिल/रिंग रोग (Wilt) किस श्रेणी के रोग हैं?",
+            "Citrus Canker, Bacterial Blight of Rice, and Ring/Wilt Disease of Potato belong to which category of plant diseases?"
+          ],
+          "o": [
+            [
+              "खनिज तत्वों की कमी से विकार",
+              "Mineral deficiency disorders"
+            ],
+            [
+              "कवक जनित रोग (Fungal)",
+              "Fungal diseases"
+            ],
+            [
+              "विषाणु जनित रोग (Viral)",
+              "Viral diseases"
+            ],
+            [
+              "जीवाणु जनित रोग (Bacterial)",
+              "Bacterial diseases"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "सिट्रस कैंकर (Xanthomonas citri), धान की अंगमारी (Xanthomonas oryzae) और आलू का रिंग रोग (Pseudomonas solanacearum) तीनों जीवाणु जनित रोग हैं।",
+            "Citrus Canker (Xanthomonas citri), Rice Bacterial Blight (Xanthomonas oryzae), and Potato Ring Disease (Pseudomonas solanacearum) are all bacterial diseases."
+          ]
+        },
+        {
+          "t": "p",
+          "q": [
+            "गेहूं का 'टुंडू रोग' (Tundu / Yellow Ear Rot), जिसमें बालियों से पीला चिपचिपा स्राव निकलता है, किन दो जीवों के संयुक्त संक्रमण से होता है?",
+            "Wheat 'Tundu Disease' (Yellow Ear Rot), characterised by yellow slimy ooze from ears, is caused by the combined infection of:"
+          ],
+          "o": [
+            [
+              "प्रोटोजोआ एवं शैवाल",
+              "Protozoa and Algae"
+            ],
+            [
+              "जीवाणु (Corynebacterium tritici) एवं सूत्रकृमि (Anguina tritici)",
+              "Bacterium (Corynebacterium tritici) and Nematode (Anguina tritici)"
+            ],
+            [
+              "केवल सफेद मक्खी (Whitefly)",
+              "Whitefly only"
+            ],
+            [
+              "कवक एवं विषाणु",
+              "Fungus and Virus"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "गेहूं का टुंडू रोग Corynebacterium tritici नामक जीवाणु तथा Anguina tritici नामक सूत्रकृमि (Nematode) के संयुक्त संक्रमण से होता है।",
+            "Tundu disease of wheat is caused jointly by the bacterium Corynebacterium tritici and the nematode Anguina tritici."
+          ]
+        },
+        {
+          "t": "p",
+          "q": [
+            "भिंडी का पीत शिरा मोज़ेक (Yellow Vein Mosaic) तथा पपीता व टमाटर का पर्ण कुंचन (Leaf Curl) विषाणु रोग किस कीट वाहक (Vector) द्वारा फैलते हैं?",
+            "Yellow Vein Mosaic of Okra and Leaf Curl of Papaya/Tomato (viral diseases) are transmitted by which insect vector?"
+          ],
+          "o": [
+            [
+              "सफेद मक्खी (Whitefly)",
+              "Whitefly"
+            ],
+            [
+              "दीमक (Termite)",
+              "Termite"
+            ],
+            [
+              "टिड्डा (Grasshopper)",
+              "Grasshopper"
+            ],
+            [
+              "माहू (Aphid)",
+              "Aphid"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "भिंडी का पीत शिरा मोज़ेक (Begomovirus) और पपीता/टमाटर का पर्ण कुंचन सफेद मक्खी (Whitefly) द्वारा फैलते हैं, जबकि केले का बंची टॉप माहू (Aphid) से फैलता है।",
+            "Yellow Vein Mosaic of okra and Leaf Curl of papaya/tomato are spread by Whitefly, whereas Banana Bunchy Top is transmitted by Aphids."
+          ]
+        },
+        {
+          "t": "p",
+          "q": [
+            "1892 में तंबाकू मोज़ेक वायरस (TMV) की खोज किस वैज्ञानिक ने की थी?",
+            "Which scientist discovered the Tobacco Mosaic Virus (TMV) in 1892?"
+          ],
+          "o": [
+            [
+              "ई.जे. बटलर (E.J. Butler)",
+              "E.J. Butler"
+            ],
+            [
+              "दिमित्री इवानोव्स्की (Dmitri Ivanovsky)",
+              "Dmitri Ivanovsky"
+            ],
+            [
+              "पी.एम.ए. मिलार्डेट (P.M.A. Millardet)",
+              "P.M.A. Millardet"
+            ],
+            [
+              "एंटोन डी बैरी (Anton de Bary)",
+              "Anton de Bary"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "दिमित्री इवानोव्स्की ने 1892 में तंबाकू के मोज़ेक रोग के कारक (TMV - ssRNA वायरस) की खोज की थी।",
+            "Dmitri Ivanovsky discovered the causal agent of Tobacco Mosaic Disease (TMV) in 1892."
+          ]
+        },
+        {
+          "t": "p",
+          "q": [
+            "खनिज पोषक तत्वों की कमी से होने वाले पादप विकारों का सही मिलान कीजिए:\n1. धान का खैरा रोग — जस्ता (Zn)\n2. मटर का मार्श रोग — मैंगनीज (Mn)\n3. फूलगोभी का व्हिपटेल रोग — मोलिब्डेनम (Mo)\n4. चुकंदर का हार्ट रॉट — बोरॉन (B)",
+            "Match the mineral deficiency disorders in plants:\n1. Khaira disease of Rice — Zinc (Zn)\n2. Marsh spot of Pea — Manganese (Mn)\n3. Whiptail of Cauliflower — Molybdenum (Mo)\n4. Heart rot of Beetroot — Boron (B)"
+          ],
+          "o": [
+            [
+              "केवल 1, 3 और 4",
+              "1, 3, and 4 only"
+            ],
+            [
+              "केवल 2 और 4",
+              "2 and 4 only"
+            ],
+            [
+              "केवल 1 और 2",
+              "1 and 2 only"
+            ],
+            [
+              "1, 2, 3 और 4 सभी",
+              "All 1, 2, 3, and 4"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "धान का खैरा (Zn), मटर का मार्श (Mn), फूलगोभी का व्हिपटेल (Mo) तथा चुकंदर का हार्ट रॉट (B) — सभी चारों युग्म पूर्णतः सुमेलित हैं।",
+            "Khaira in rice (Zn), Marsh spot in pea (Mn), Whiptail in cauliflower (Mo), and Heart rot in beetroot (B) are all correctly matched."
+          ]
+        },
+        {
+          "t": "p",
+          "q": [
+            "नींबू प्रजाति के पौधों में टहनियों के ऊपर से नीचे की ओर सूखने वाला 'डाइबैक' (Dieback) रोग किस खनिज तत्व की कमी से होता है?",
+            "'Dieback' disorder in citrus plants, causing twigs to dry from tip downwards, is caused by the deficiency of:"
+          ],
+          "o": [
+            [
+              "जस्ता (Zinc - Zn)",
+              "Zinc (Zn)"
+            ],
+            [
+              "बोरॉन (Boron - B)",
+              "Boron (B)"
+            ],
+            [
+              "मैंगनीज (Manganese - Mn)",
+              "Manganese (Mn)"
+            ],
+            [
+              "तांबा (Copper - Cu)",
+              "Copper (Cu)"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "नींबू का डाइबैक (Dieback) तांबा (Copper) की कमी से होता है, जबकि नींबू/आम/बैंगन का लिटिल लीफ रोग जस्ता (Zinc) की कमी से होता है।",
+            "Citrus Dieback is caused by Copper (Cu) deficiency, whereas Little Leaf is caused by Zinc (Zn) deficiency."
+          ]
+        },
+        {
+          "t": "p",
+          "q": [
+            "भंडारण के दौरान ऑक्सीजन (O₂) की कमी से आलू के अंदर का भाग काला पड़ जाने वाला 'ब्लैक हार्ट' (Black Heart) रोग किस प्रकार का विकार है?",
+            "'Black Heart' of potato, where the inner tissue turns black due to lack of oxygen during storage, is what type of disorder?"
+          ],
+          "o": [
+            [
+              "विषाणु जनित रोग",
+              "Viral disease"
+            ],
+            [
+              "अजैविक (Abiotic) विकार",
+              "Abiotic disorder"
+            ],
+            [
+              "कवक जनित रोग",
+              "Fungal disease"
+            ],
+            [
+              "जीवाणु जनित रोग",
+              "Bacterial disease"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "आलू का ब्लैक हार्ट किसी रोगाणु से नहीं बल्कि भंडारण में O₂ की कमी के कारण होने वाला अजैविक (Abiotic) विकार है।",
+            "Black Heart of potato is an abiotic physiological disorder caused by oxygen deficiency in storage, not a pathogen."
+          ]
+        },
+        {
+          "t": "p",
+          "q": [
+            "प्रथम कवकनाशी 'बोर्डो मिश्रण' (Bordeaux Mixture), जिसकी खोज P.M.A. Millardet ने की थी, किन पदार्थों का मिश्रण होता है?",
+            "The first fungicide 'Bordeaux Mixture', discovered by P.M.A. Millardet, is a mixture of:"
+          ],
+          "o": [
+            [
+              "पोटैशियम परमैंगनेट + सल्फर + जल",
+              "Potassium Permanganate + Sulphur + Water"
+            ],
+            [
+              "कैल्शियम कार्बाइड + बोरिक अम्ल + जल",
+              "Calcium Carbide + Boric Acid + Water"
+            ],
+            [
+              "जिंक सल्फेट + यूरिया + जल",
+              "Zinc Sulphate + Urea + Water"
+            ],
+            [
+              "कॉपर सल्फेट (CuSO₄) + बुझा चूना (Ca(OH)₂) + जल",
+              "Copper Sulphate (CuSO₄) + Slaked Lime (Ca(OH)₂) + Water"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "बोर्डो मिश्रण विश्व का पहला कवकनाशी है, जिसे कॉपर सल्फेट (CuSO₄), बुझा चूना (Ca(OH)₂) और जल मिलाकर बनाया जाता है।",
+            "Bordeaux mixture is composed of Copper Sulphate (CuSO₄), slaked lime Ca(OH)₂, and water."
+          ]
+        },
+        {
+          "t": "p",
+          "q": [
+            "पौधों में ऊतकों की मृत्यु अर्थात 'नेक्रोसिस' (Necrosis) मुख्य रूप से किन चार तत्वों की कमी से होता है?",
+            "Tissue death in plants, known as 'Necrosis', is primarily caused by the deficiency of which four elements?"
+          ],
+          "o": [
+            [
+              "N, S, Fe, Mo",
+              "N, S, Fe, Mo"
+            ],
+            [
+              "P, N, Fe, Zn",
+              "P, N, Fe, Zn"
+            ],
+            [
+              "Ca, Mg, Cu, K",
+              "Ca, Mg, Cu, K"
+            ],
+            [
+              "Zn, Mn, B, Cl",
+              "Zn, Mn, B, Cl"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "NCERT कक्षा 11 के अनुसार नेक्रोसिस (ऊतकों की मृत्यु) मुख्य रूप से Ca, Mg, Cu और K की कमी से होता है, जबकि क्लोरोसिस N, K, Mg, S, Fe, Mn, Zn, Mo की कमी से होता है।",
+            "Per NCERT Class 11, Necrosis is caused mainly by deficiency of Ca, Mg, Cu, and K, whereas Chlorosis involves N, K, Mg, S, Fe, Mn, Zn, and Mo."
+          ]
+        },
+        {
+          "t": "p",
+          "q": [
+            "मृदा जनित कवक रोगों के जैव-नियंत्रण (Biocontrol) के लिए प्रयुक्त मुक्तजीवी कवक तथा भारतीय पादप रोग विज्ञान के जनक क्रमशः कौन हैं?",
+            "Which free-living fungus is used as a biocontrol agent against soil-borne fungal pathogens, and who is the Father of Indian Plant Pathology respectively?"
+          ],
+          "o": [
+            [
+              "Puccinia और Dr. K.C. Mehta",
+              "Puccinia and Dr. K.C. Mehta"
+            ],
+            [
+              "Baculovirus और Anton de Bary",
+              "Baculovirus and Anton de Bary"
+            ],
+            [
+              "Alternaria और Dmitri Ivanovsky",
+              "Alternaria and Dmitri Ivanovsky"
+            ],
+            [
+              "Trichoderma और E.J. Butler",
+              "Trichoderma and E.J. Butler"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "Trichoderma मृदा जनित रोगजनकों के विरुद्ध प्रभावी जैव-नियंत्रण कारक है, और E.J. Butler को भारतीय पादप रोग विज्ञान का जनक कहा जाता है।",
+            "Trichoderma is a free-living fungal biocontrol agent, and E.J. Butler is known as the Father of Indian Plant Pathology."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "प्रकाश संश्लेषण के दौरान मुक्त होने वाली ऑक्सीजन (O₂) गैस किस अणु के प्रकाश-अपघटन (Photolysis) से प्राप्त होती है तथा इसके लिए कौन-से आयन आवश्यक हैं?",
+            "Oxygen (O₂) gas released during photosynthesis originates from the photolysis of which molecule, and which ions are required for it?"
+          ],
+          "o": [
+            [
+              "क्लोरोफिल से; जिंक (Zn) और कॉपर (Cu) आयन",
+              "From Chlorophyll; Zinc (Zn) and Copper (Cu) ions"
+            ],
+            [
+              "ग्लूकोज से; पोटैशियम (K) और सोडियम (Na) आयन",
+              "From Glucose; Potassium (K) and Sodium (Na) ions"
+            ],
+            [
+              "जल (H₂O) से; मैंगनीज (Mn) और क्लोरीन (Cl) आयन",
+              "From Water (H₂O); Manganese (Mn) and Chlorine (Cl) ions"
+            ],
+            [
+              "CO₂ से; Fe और Mg आयन",
+              "From CO₂; Fe and Mg ions"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "प्रकाश अभिक्रिया (Grana) में जल (H₂O) के प्रकाश-अपघटन से O₂ गैस निकलती है, जिसके लिए Mn और Cl आयन आवश्यक होते हैं।",
+            "O₂ is evolved by photolysis of water (H₂O) in the grana, requiring Mn and Cl ions."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "दृश्य प्रकाश के विभिन्न रंगों में प्रकाश संश्लेषण (Photosynthesis) की दर सर्वाधिक और न्यूनतम क्रमशः किन रंगों में होती है?",
+            "In which colours of visible light is the rate of photosynthesis maximum and minimum respectively?"
+          ],
+          "o": [
+            [
+              "हरा और लाल",
+              "Green and Red"
+            ],
+            [
+              "नीला और पीला",
+              "Blue and Yellow"
+            ],
+            [
+              "बैंगनी और नारंगी",
+              "Violet and Orange"
+            ],
+            [
+              "लाल (Red) और हरा (Green)",
+              "Red and Green"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "प्रकाश संश्लेषण की दर लाल प्रकाश में सर्वाधिक, नीले प्रकाश में मध्यम और हरे प्रकाश में न्यूनतम होती है क्योंकि क्लोरोफिल हरे प्रकाश को परावर्तित कर देता है।",
+            "Photosynthesis is maximum in red light, moderate in blue light, and minimum in green light because leaves reflect green light."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "क्लोरोप्लास्ट के स्ट्रोमा (Stroma) में होने वाली अप्रकाशीय अभिक्रिया (Dark Reaction / Calvin Cycle) में CO₂ के स्थिरीकरण के लिए कौन-सा प्रमुख एंजाइम कार्य करता है?",
+            "Which key enzyme catalyses CO₂ fixation during the Dark Reaction (Calvin Cycle) in the stroma of chloroplasts?"
+          ],
+          "o": [
+            [
+              "RuBisCO",
+              "RuBisCO"
+            ],
+            [
+              "टायलिन (Ptyalin)",
+              "Ptyalin"
+            ],
+            [
+              "पेप्सिन (Pepsin)",
+              "Pepsin"
+            ],
+            [
+              "जाइमेज़ (Zymase)",
+              "Zymase"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "स्ट्रोमा में RuBisCO एंजाइम ATP और NADPH₂ का उपयोग करके CO₂ का स्थिरीकरण करता है और ग्लूकोज का निर्माण करता है।",
+            "In the stroma, RuBisCO fixes CO₂ using ATP and NADPH₂ produced during the light reaction to form glucose."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "वायवीय श्वसन (Aerobic Respiration) और अवायवीय श्वसन / किण्वन (Fermentation) में 1 ग्लूकोज अणु के विखंडन से क्रमशः कुल कितने ATP अणु बनते हैं?",
+            "How many total ATP molecules are generated from one glucose molecule in Aerobic Respiration and Anaerobic Respiration (Fermentation) respectively?"
+          ],
+          "o": [
+            [
+              "38 ATP और 2 ATP",
+              "38 ATP and 2 ATP"
+            ],
+            [
+              "2 ATP और 38 ATP",
+              "2 ATP and 38 ATP"
+            ],
+            [
+              "36 ATP और 18 ATP",
+              "36 ATP and 18 ATP"
+            ],
+            [
+              "12 ATP और 4 ATP",
+              "12 ATP and 4 ATP"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "वायवीय श्वसन में 38 ATP (नेट लाभ 36 ATP) बनते हैं, जबकि किण्वन / अवायवीय श्वसन में केवल 2 ATP बनते हैं।",
+            "Aerobic respiration produces 38 ATP (net 36 ATP), whereas anaerobic fermentation yields only 2 ATP."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "पत्तियों में रंध्रों (Stomata) के खुलने और बंद होने में किस आयन का आवागमन तथा कौन-सा उपकरण वाष्पोत्सर्जन दर मापने के काम आता है?",
+            "Which ion regulates the opening and closing of stomata, and which instrument measures the rate of transpiration?"
+          ],
+          "o": [
+            [
+              "सोडियम आयन (Na⁺) और हाइड्रोमीटर",
+              "Sodium ion (Na⁺) and Hydrometer"
+            ],
+            [
+              "मैग्नीशियम आयन (Mg²⁺) और हाइग्रोमीटर",
+              "Magnesium ion (Mg²⁺) and Hygrometer"
+            ],
+            [
+              "कैल्शियम आयन (Ca²⁺) और बैरोमीटर",
+              "Calcium ion (Ca²⁺) and Barometer"
+            ],
+            [
+              "पोटैशियम आयन (K⁺) और पोटोमीटर (Potometer)",
+              "Potassium ion (K⁺) and Potometer"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "द्वार कोशिकाओं (Guard Cells) की स्फीति दाब व पोटैशियम आयन (K⁺) रंध्रों को नियंत्रित करते हैं, और वाष्पोत्सर्जन दर पोटोमीटर से मापी जाती है।",
+            "Guard cell turgor and K⁺ ions control stomatal movement, while transpiration rate is measured using a Potometer."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "निम्नलिखित पादप हार्मोनों और उनके विशिष्ट कार्यों में से कौन-सा युग्म सही सुमेलित नहीं है?",
+            "Which of the following pairs of phytohormones and their specific functions is NOT correctly matched?"
+          ],
+          "o": [
+            [
+              "ऑक्सिन (Auxin) — शीर्ष प्रमुखता (Apical Dominance) एवं 2,4-D खरपतवारनाशी",
+              "Auxin — Apical dominance and 2,4-D weedicide"
+            ],
+            [
+              "साइटोकाइनिन (Cytokinin) — पत्तियों की जीर्णता रोकना (Richmond-Lang प्रभाव)",
+              "Cytokinin — Delaying leaf senescence (Richmond-Lang effect)"
+            ],
+            [
+              "जिबरेलिन (Gibberellin) — तने के पर्वों की लंबाई बढ़ाना (Bolting)",
+              "Gibberellin — Internode elongation (Bolting)"
+            ],
+            [
+              "एब्सिसिक अम्ल (ABA) — बीजों की प्रसुप्ति तोड़ना और रंध्रों को खोलना",
+              "Abscisic Acid (ABA) — Breaking seed dormancy and opening stomata"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "एब्सिसिक अम्ल (ABA) एक वृद्धि-रोधक 'तनाव हार्मोन' है जो सूखे में रंध्रों को बंद करता है और बीजों में प्रसुप्ति (Dormancy) लाता है (जिबरेलिन प्रसुप्ति तोड़ता है)।",
+            "Abscisic acid (ABA) is a stress/growth-inhibiting hormone that closes stomata during drought and induces dormancy (Gibberellin breaks dormancy)."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "एकमात्र गैसीय पादप हार्मोन कौन-सा है जो फलों को प्राकृतिक रूप से पकाने में सहायक है, तथा कृत्रिम रूप से फल पकाने हेतु किस रसायन का उपयोग किया जाता है?",
+            "Which is the only gaseous phytohormone responsible for natural fruit ripening, and which chemical is used for artificial ripening?"
+          ],
+          "o": [
+            [
+              "मेथेन (Methane); सोडियम बेंजोएट",
+              "Methane; Sodium Benzoate"
+            ],
+            [
+              "ऑक्सिन; यूरिया",
+              "Auxin; Urea"
+            ],
+            [
+              "एथिलीन (Ethylene); इथेफॉन या कैल्शियम कार्बाइड",
+              "Ethylene; Ethephon or Calcium Carbide"
+            ],
+            [
+              "एसिटिलीन; पोटैशियम नाइट्रेट",
+              "Acetylene; Potassium Nitrate"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "एथिलीन (C₂H₄) एकमात्र गैसीय हार्मोन है जो प्राकृतिक रूप से फल पकाता है; कृत्रिम रूप से पकाने हेतु इथेफॉन या कैल्शियम कार्बाइड (जिससे एसिटिलीन निकलती है) प्रयुक्त होता है।",
+            "Ethylene (C₂H₄) is the only gaseous hormone for natural ripening; Ethephon or Calcium Carbide (releasing acetylene) is used artificially."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "आलू (Potato) और शकरकंद (Sweet Potato) के वानस्पतिक वर्गीकरण के संदर्भ में निम्नलिखित में से कौन-सा कथन सत्य है?",
+            "Which of the following statements is true regarding the botanical classification of Potato and Sweet Potato?"
+          ],
+          "o": [
+            [
+              "दोनों भूमिगत तने हैं",
+              "Both are underground stems"
+            ],
+            [
+              "दोनों भूमिगत जड़ें हैं",
+              "Both are underground roots"
+            ],
+            [
+              "आलू एक भूमिगत तना (कंद) है, जबकि शकरकंद एक अपस्थानिक जड़ है",
+              "Potato is an underground stem (tuber), whereas Sweet Potato is an adventitious root"
+            ],
+            [
+              "आलू एक जड़ है, जबकि शकरकंद एक तना है",
+              "Potato is a root, whereas Sweet Potato is a stem"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "आलू भूमिगत तने (Tuber) का रूपांतरण है (जिसकी 'आंखें' कक्षस्थ कलिकाएं हैं), जबकि शकरकंद एक अपस्थानिक जड़ (Adventitious Root) है।",
+            "Potato is a modified underground stem (tuber) with axillary buds ('eyes'), while Sweet Potato is a modified adventitious root."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "भूमिगत तनों के रूपांतरणों को उनके सही उदाहरणों से सुमेलित कीजिए:\n1. प्रकंद (Rhizome) — अदरक व हल्दी\n2. शल्ककंद (Bulb) — प्याज व लहसुन\n3. घनकंद (Corm) — अरबी व जिमीकंद",
+            "Match the underground stem modifications with their correct examples:\n1. Rhizome — Ginger and Turmeric\n2. Bulb — Onion and Garlic\n3. Corm — Colocasia (Arbi) and Jimikand"
+          ],
+          "o": [
+            [
+              "केवल 2 और 3",
+              "2 and 3 only"
+            ],
+            [
+              "1, 2 और 3 सभी",
+              "All 1, 2, and 3"
+            ],
+            [
+              "केवल 1 और 3",
+              "1 and 3 only"
+            ],
+            [
+              "केवल 1 और 2",
+              "1 and 2 only"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "अदरक-हल्दी प्रकंद (Rhizome), प्याज-लहसुन शल्ककंद (Bulb), तथा अरबी-जिमीकंद घनकंद (Corm) के उदाहरण हैं।",
+            "Ginger/turmeric are rhizomes, onion/garlic are bulbs, and colocasia/jimikand are corms."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "मूसला जड़ों (Tap Roots) के रूपांतरणों में गाजर, मूली तथा शलजम-चुकंदर की आकृति क्रमशः कैसी होती है?",
+            "Among tap root modifications, what are the respective shapes of Carrot, Radish, and Turnip/Beetroot?"
+          ],
+          "o": [
+            [
+              "शंक्वाकार, कुंभीरूपी, तर्कुरूपी",
+              "Conical, Napiform, Fusiform"
+            ],
+            [
+              "कुंभीरूपी, शंक्वाकार, तर्कुरूपी",
+              "Napiform, Conical, Fusiform"
+            ],
+            [
+              "तर्कुरूपी, शंक्वाकार, कुंभीरूपी",
+              "Fusiform, Conical, Napiform"
+            ],
+            [
+              "शंक्वाकार (Conical), तर्कुरूपी (Fusiform), कुंभीरूपी (Napiform)",
+              "Conical, Fusiform, Napiform"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "गाजर शंक्वाकार (Conical), मूली तर्कुरूपी (Fusiform), तथा शलजम व चुकंदर कुंभीरूपी (Napiform) मूसला जड़ें हैं।",
+            "Carrot is Conical, Radish is Fusiform, and Turnip/Beetroot are Napiform tap roots."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "निम्नलिखित में से कौन-से फल 'असत्य/कूट फल' (False Fruits) हैं, जिनका विकास अंडाशय के बजाय पुष्पासन (Thalamus) से होता है?",
+            "Which of the following are 'False Fruits' that develop from the thalamus rather than the ovary?"
+          ],
+          "o": [
+            [
+              "केला, पपीता और आम",
+              "Banana, Papaya, and Mango"
+            ],
+            [
+              "सेब, नाशपाती, स्ट्रॉबेरी और काजू",
+              "Apple, Pear, Strawberry, and Cashew"
+            ],
+            [
+              "आम, टमाटर और अंगूर",
+              "Mango, Tomato, and Grapes"
+            ],
+            [
+              "टमाटर, पपीता और स्ट्रॉबेरी",
+              "Tomato, Papaya, and Strawberry"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "सेब, नाशपाती, स्ट्रॉबेरी और काजू पुष्पासन (Thalamus) से विकसित होने वाले असत्य फल हैं, जबकि केला एक बीजरहित अनिषेकफल (Parthenocarpic) है।",
+            "Apple, pear, strawberry, and cashew develop from the thalamus (false fruits), whereas banana is a parthenocarpic fruit."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "महत्वपूर्ण पादप उत्पादों के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?",
+            "Which of the following statements is correct regarding important plant products?"
+          ],
+          "o": [
+            [
+              "कुनैन (Quinine) सिनकोना वृक्ष की जड़ों से प्राप्त होती है",
+              "Quinine is obtained from the roots of the Cinchona tree"
+            ],
+            [
+              "टमाटर का लाल रंग करक्यूमिन के कारण और हल्दी का पीला रंग लाइकोपीन के कारण होता है",
+              "Red colour of tomato is due to curcumin and yellow of turmeric is due to lycopene"
+            ],
+            [
+              "केसर (Saffron) पुष्प का वर्तिकाग्र एवं वर्तिका (Stigma & Style) है, और लौंग सूखी पुष्प कलिका है",
+              "Saffron is the stigma & style of the flower, and Clove is a dried flower bud"
+            ],
+            [
+              "अफीम (Opium) पोस्ता के सूखे बीजों से प्राप्त होती है",
+              "Opium is obtained from dried seeds of Poppy"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "केसर पुष्प का वर्तिकाग्र/वर्तिका है, लौंग सूखी पुष्प कलिका है, कुनैन सिनकोना की छाल से मिलती है, अफीम अधपके फल के लेटेक्स से, तथा हल्दी में करक्यूमिन व टमाटर में लाइकोपीन होता है।",
+            "Saffron is stigma/style, clove is a dried flower bud, quinine comes from Cinchona bark, opium from unripe fruit latex, turmeric has curcumin, and tomato has lycopene."
+          ]
+        },
+        {
+          "t": "s",
+          "q": [
+            "नेत्रदान (Eye Donation) में आंख का कौन-सा भाग दान किया जाता है, तथा आंख में प्रवेश करने वाले प्रकाश की मात्रा को कौन नियंत्रित करता है?",
+            "Which part of the eye is donated during eye transplantation, and what regulates the amount of light entering the eye?"
+          ],
+          "o": [
+            [
+              "नेत्र तारा; दृक तंत्रिका",
+              "Pupil; Optic Nerve"
+            ],
+            [
+              "कॉर्निया (Cornea); आइरिस व पुतली (Iris & Pupil)",
+              "Cornea; Iris & Pupil"
+            ],
+            [
+              "रेटिना; लेंस",
+              "Retina; Lens"
+            ],
+            [
+              "लेंस; कॉर्निया",
+              "Lens; Cornea"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "नेत्रदान में केवल कॉर्निया (Cornea) दान किया जाता है। आइरिस (परितारिका) पुतली के आकार को नियंत्रित करके प्रकाश की मात्रा तय करता है।",
+            "Only the Cornea is donated in eye donation. The Iris controls pupil size to regulate incoming light."
+          ]
+        },
+        {
+          "t": "s",
+          "q": [
+            "मानव नेत्र के रेटिना (दृष्टिपटल) पर बनने वाला प्रतिबिंब कैसा होता है, तथा रेटिना के किस भाग पर सबसे स्पष्ट प्रतिबिंब बनता है?",
+            "What is the nature of the image formed on the human retina, and at which spot is the sharpest image formed?"
+          ],
+          "o": [
+            [
+              "आभासी एवं उल्टा; पीत बिंदु पर",
+              "Virtual and inverted; at Yellow Spot"
+            ],
+            [
+              "आभासी एवं सीधा; अंध बिंदु (Blind Spot) पर",
+              "Virtual and erect; at Blind Spot"
+            ],
+            [
+              "वास्तविक एवं सीधा; कॉर्निया पर",
+              "Real and erect; on Cornea"
+            ],
+            [
+              "वास्तविक एवं उल्टा (Real & Inverted); पीत बिंदु (Yellow Spot / Fovea) पर",
+              "Real and inverted; at Yellow Spot (Fovea)"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "आंख का उत्तल लेंस रेटिना पर वास्तविक व उल्टा प्रतिबिंब बनाता है। पीत बिंदु (Fovea) पर सबसे स्पष्ट प्रतिबिंब बनता है, जबकि अंध बिंदु पर कोई प्रतिबिंब नहीं बनता।",
+            "The eye lens forms a real and inverted image on the retina; sharpest vision occurs at the Yellow Spot (Fovea), while the Blind Spot forms no image."
+          ]
+        },
+        {
+          "t": "s",
+          "q": [
+            "रेटिना की शलाका (Rods) और शंकु (Cones) कोशिकाओं के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?",
+            "Which of the following statements is correct regarding Rod and Cone cells of the retina?"
+          ],
+          "o": [
+            [
+              "शलाका कोशिकाएं तीव्र प्रकाश व रंगों की पहचान करती हैं",
+              "Rod cells detect bright light and colours"
+            ],
+            [
+              "शलाका कोशिकाओं में रोडोप्सिन वर्णक होता है जो मंद प्रकाश में देखने में सहायक है",
+              "Rod cells contain Rhodopsin pigment and aid vision in dim light"
+            ],
+            [
+              "शंकु कोशिकाओं की आनुवंशिक कमी से रतौंधी (Night Blindness) होती है",
+              "Genetic deficiency of cone cells causes Night Blindness"
+            ],
+            [
+              "शंकु कोशिकाएं विटामिन A से रोडोप्सिन बनाती हैं",
+              "Cone cells synthesise Rhodopsin from Vitamin A"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "Rods में विटामिन A से बनने वाला Rhodopsin होता है जो अंधेरे में देखने में सहायक है, जबकि Cones रंगों की पहचान करती हैं (कमी से वर्णांधता/Colour Blindness होता है)।",
+            "Rods contain Rhodopsin (from Vitamin A) for dim-light vision, whereas Cones detect colours (their genetic defect causes Colour Blindness)."
+          ]
+        },
+        {
+          "t": "s",
+          "q": [
+            "दृष्टि दोषों और उनके निवारण हेतु प्रयुक्त लेंसों का सही मिलान चुनिए:\n1. निकट दृष्टि दोष (Myopia) — अवतल लेंस (Concave)\n2. दूर दृष्टि दोष (Hypermetropia) — उत्तल लेंस (Convex)\n3. जरादृष्टि दोष (Presbyopia) — द्विफोकसी लेंस (Bifocal)\n4. अबिंदुकता (Astigmatism) — बेलनाकार लेंस (Cylindrical)",
+            "Select the correct match of vision defects and their corrective lenses:\n1. Myopia — Concave lens\n2. Hypermetropia — Convex lens\n3. Presbyopia — Bifocal lens\n4. Astigmatism — Cylindrical lens"
+          ],
+          "o": [
+            [
+              "केवल 1 और 2",
+              "1 and 2 only"
+            ],
+            [
+              "1, 2, 3 और 4 सभी",
+              "All 1, 2, 3, and 4"
+            ],
+            [
+              "केवल 3 और 4",
+              "3 and 4 only"
+            ],
+            [
+              "केवल 1, 2 और 3",
+              "1, 2, and 3 only"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "Myopia (अवतल लेंस), Hypermetropia (उत्तल लेंस), Presbyopia (द्विफोकसी लेंस), और Astigmatism (बेलनाकार लेंस) — चारों सुमेलित हैं।",
+            "Myopia (concave), Hypermetropia (convex), Presbyopia (bifocal), and Astigmatism (cylindrical) are all correctly matched."
+          ]
+        },
+        {
+          "t": "s",
+          "q": [
+            "मानव कर्ण (Ear) में श्रवण के साथ-साथ शरीर का संतुलन बनाए रखने वाली संरचना तथा मानव शरीर की सबसे छोटी अस्थि क्रमशः कौन-सी हैं?",
+            "Which structure in the human ear maintains body balance, and which is the smallest bone in the human body respectively?"
+          ],
+          "o": [
+            [
+              "अर्धचंद्राकार नलिकाएं (Semicircular Canals) और स्टेपीज (Stapes)",
+              "Semicircular Canals and Stapes"
+            ],
+            [
+              "कॉक्लिया (Cochlea) और मैलियस (Malleus)",
+              "Cochlea and Malleus"
+            ],
+            [
+              "यूस्टेशियन नलिका और इंकस (Incus)",
+              "Eustachian Tube and Incus"
+            ],
+            [
+              "कर्णपटल और स्टेपीज (Stapes)",
+              "Tympanic Membrane and Stapes"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "अंतःकर्ण की अर्धचंद्राकार नलिकाएं (Semicircular Canals) व वेस्टिब्यूल शरीर का संतुलन बनाते हैं, जबकि मध्य कर्ण की स्टेपीज (Stapes) शरीर की सबसे छोटी अस्थि है।",
+            "Semicircular canals & vestibule maintain balance, while Stapes in the middle ear is the smallest bone in the human body."
+          ]
+        },
+        {
+          "t": "s",
+          "q": [
+            "मध्य कर्ण को ग्रसनी (Pharynx) से जोड़कर कर्णपटल (Eardrum) के दोनों ओर वायुदाब समान रखने वाली नलिका कौन-सी है?",
+            "Which tube connects the middle ear to the pharynx to equalise air pressure on both sides of the eardrum?"
+          ],
+          "o": [
+            [
+              "यूरिथ्रा",
+              "Urethra"
+            ],
+            [
+              "यूस्टेशियन नलिका (Eustachian Tube)",
+              "Eustachian Tube"
+            ],
+            [
+              "फैलोपियन नलिका",
+              "Fallopian Tube"
+            ],
+            [
+              "कॉक्लिया (Cochlea)",
+              "Cochlea"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "यूस्टेशियन नलिका मध्य कर्ण को ग्रसनी से जोड़ती है और कर्णपटल के दोनों ओर वायुदाब संतुलित रखती है।",
+            "The Eustachian tube connects the middle ear to the pharynx and equalises pressure across the tympanic membrane."
+          ]
+        },
+        {
+          "t": "s",
+          "q": [
+            "विटामिनों की घुलनशीलता के संदर्भ में निम्नलिखित में से कौन-सा समूह वसा में घुलनशील (Fat-Soluble) विटामिनों का है जो यकृत में संचित रहते हैं?",
+            "Which group consists exclusively of fat-soluble vitamins that are stored in the liver?"
+          ],
+          "o": [
+            [
+              "विटामिन A, D, E और K",
+              "Vitamins A, D, E, and K"
+            ],
+            [
+              "विटामिन B1, B2, B6 और C",
+              "Vitamins B1, B2, B6, and C"
+            ],
+            [
+              "विटामिन A, B12, C और D",
+              "Vitamins A, B12, C, and D"
+            ],
+            [
+              "विटामिन B-कॉम्प्लेक्स और K",
+              "Vitamin B-complex and K"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "विटामिन A, D, E और K वसा में घुलनशील हैं और यकृत में संचित रहते हैं, जबकि B-कॉम्प्लेक्स व C जल में घुलनशील हैं।",
+            "Vitamins A, D, E, and K are fat-soluble and stored in the liver, whereas B-complex and C are water-soluble."
+          ]
+        },
+        {
+          "t": "s",
+          "q": [
+            "विटामिनों और उनके रासायनिक नामों का सही मिलान चुनिए:\n1. विटामिन B1 — थायमीन\n2. विटामिन B2 — राइबोफ्लेविन\n3. विटामिन B3 — नियासिन\n4. विटामिन B7 — बायोटिन (विटामिन H)",
+            "Select the correct match of vitamins and their chemical names:\n1. Vitamin B1 — Thiamine\n2. Vitamin B2 — Riboflavin\n3. Vitamin B3 — Niacin\n4. Vitamin B7 — Biotin (Vitamin H)"
+          ],
+          "o": [
+            [
+              "1, 2, 3 और 4 सभी",
+              "All 1, 2, 3, and 4"
+            ],
+            [
+              "केवल 1, 2 और 3",
+              "1, 2, and 3 only"
+            ],
+            [
+              "केवल 1 और 3",
+              "1 and 3 only"
+            ],
+            [
+              "केवल 2 और 4",
+              "2 and 4 only"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "B1 (थायमीन), B2 (राइबोफ्लेविन), B3 (नियासिन) तथा B7 (बायोटिन / विटामिन H) — सभी रासायनिक नाम सही हैं।",
+            "B1 (Thiamine), B2 (Riboflavin), B3 (Niacin), and B7 (Biotin/Vitamin H) are all correctly matched."
+          ]
+        },
+        {
+          "t": "s",
+          "q": [
+            "किस विटामिन की कमी से 'पेलाग्रा' (4D सिंड्रोम) होता है तथा किस विटामिन की कमी से होंठ व मुंह के किनारे फटने वाला 'किलोसिस' (Cheilosis) रोग होता है?",
+            "Deficiency of which vitamin causes 'Pellagra' (4D syndrome), and deficiency of which causes 'Cheilosis' (cracking of lips/corners of mouth) respectively?"
+          ],
+          "o": [
+            [
+              "विटामिन C और विटामिन A",
+              "Vitamin C and Vitamin A"
+            ],
+            [
+              "विटामिन B3 (नियासिन) और विटामिन B2 (राइबोफ्लेविन)",
+              "Vitamin B3 (Niacin) and Vitamin B2 (Riboflavin)"
+            ],
+            [
+              "विटामिन B5 और विटामिन B9",
+              "Vitamin B5 and Vitamin B9"
+            ],
+            [
+              "विटामिन B1 और विटामिन B6",
+              "Vitamin B1 and Vitamin B6"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "विटामिन B3 (नियासिन) की कमी से पेलाग्रा (4D सिंड्रोम) तथा विटामिन B2 (राइबोफ्लेविन) की कमी से किलोसिस होता है।",
+            "Pellagra is caused by Vitamin B3 (Niacin) deficiency, while Cheilosis is caused by Vitamin B2 (Riboflavin) deficiency."
+          ]
+        },
+        {
+          "t": "s",
+          "q": [
+            "गर्भावस्था में अत्यंत आवश्यक फोलिक अम्ल (विटामिन B9) की कमी से कौन-सा रोग होता है, तथा किस विटामिन में कोबाल्ट (Co) धातु पाई जाती है?",
+            "Deficiency of Folic Acid (Vitamin B9) causes which disorder, and which vitamin contains Cobalt (Co)?"
+          ],
+          "o": [
+            [
+              "रिकेट्स; विटामिन D",
+              "Rickets; Vitamin D"
+            ],
+            [
+              "बेरी-बेरी; विटामिन B1",
+              "Beri-beri; Vitamin B1"
+            ],
+            [
+              "मेगालोब्लास्टिक एनीमिया; विटामिन B12 (सायनोकोबालामिन)",
+              "Megaloblastic Anaemia; Vitamin B12 (Cyanocobalamin)"
+            ],
+            [
+              "स्कर्वी; विटामिन C",
+              "Scurvy; Vitamin C"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "विटामिन B9 (फोलिक अम्ल) की कमी से मेगालोब्लास्टिक एनीमिया होता है, और विटामिन B12 में कोबाल्ट धातु पाई जाती है (कमी से Pernicious Anaemia)।",
+            "Vitamin B9 deficiency causes Megaloblastic Anaemia, while Vitamin B12 contains Cobalt (deficiency causes Pernicious Anaemia)."
+          ]
+        },
+        {
+          "t": "s",
+          "q": [
+            "किस विटामिन को 'हार्मोन विटामिन' कहा जाता है, तथा आंत के बैक्टीरिया द्वारा संश्लेषित होकर रक्त का थक्का जमाने में सहायक विटामिन कौन-सा है?",
+            "Which vitamin is also called a 'Hormone Vitamin', and which vitamin is synthesised by gut bacteria to aid blood clotting respectively?"
+          ],
+          "o": [
+            [
+              "विटामिन D (कैल्सिफेरॉल) और विटामिन K (फिलोक्विनोन)",
+              "Vitamin D (Calciferol) and Vitamin K (Phylloquinone)"
+            ],
+            [
+              "विटामिन A और विटामिन B12",
+              "Vitamin A and Vitamin B12"
+            ],
+            [
+              "विटामिन K और विटामिन D",
+              "Vitamin K and Vitamin D"
+            ],
+            [
+              "विटामिन E (टोकोफेरॉल) और विटामिन C",
+              "Vitamin E (Tocopherol) and Vitamin C"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "सूर्य के प्रकाश से त्वचा में संश्लेषित विटामिन D को हार्मोन विटामिन कहते हैं (E को सौंदर्य विटामिन), और विटामिन K आंत के बैक्टीरिया द्वारा बनकर Prothrombin निर्माण में मदद करता है।",
+            "Vitamin D (synthesised in skin via sunlight) is called the hormone vitamin, while Vitamin K is made by gut bacteria and aids blood clotting."
+          ]
+        },
+        {
+          "t": "s",
+          "q": [
+            "1 ग्राम कार्बोहाइड्रेट, 1 ग्राम प्रोटीन और 1 ग्राम वसा (Fat) के ऑक्सीकरण से प्राप्त होने वाला ऊर्जा मान क्रमशः कितना होता है?",
+            "What is the calorific energy yield from 1 gram of Carbohydrate, 1 gram of Protein, and 1 gram of Fat respectively?"
+          ],
+          "o": [
+            [
+              "9 kcal, 4 kcal और 4 kcal",
+              "9 kcal, 4 kcal, and 4 kcal"
+            ],
+            [
+              "4 kcal, 9 kcal और 4 kcal",
+              "4 kcal, 9 kcal, and 4 kcal"
+            ],
+            [
+              "4 kcal, 4 kcal और 9 kcal",
+              "4 kcal, 4 kcal, and 9 kcal"
+            ],
+            [
+              "2 kcal, 4 kcal और 8 kcal",
+              "2 kcal, 4 kcal, and 8 kcal"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "1 ग्राम कार्बोहाइड्रेट = 4 kcal, 1 ग्राम प्रोटीन = 4 kcal, तथा 1 ग्राम वसा = 9 kcal (सर्वाधिक ऊर्जा)। प्रोटीन की कमी से बच्चों में क्वाशियोरकोर व मरैस्मस होते हैं।",
+            "1g Carbohydrate = 4 kcal, 1g Protein = 4 kcal, and 1g Fat = 9 kcal (highest energy yield)."
+          ]
+        },
+        {
+          "t": "g",
+          "q": [
+            "मानव शरीर की सबसे बड़ी ग्रंथि तथा सबसे बड़ी अंतःस्रावी (नलिका विहीन) ग्रंथि क्रमशः कौन-सी हैं?",
+            "Which are the largest gland and the largest endocrine (ductless) gland in the human body respectively?"
+          ],
+          "o": [
+            [
+              "अग्न्याशय और पीयूष ग्रंथि",
+              "Pancreas and Pituitary"
+            ],
+            [
+              "यकृत (Liver) और थायरॉइड (Thyroid)",
+              "Liver and Thyroid"
+            ],
+            [
+              "यकृत और अधिवृक्क",
+              "Liver and Adrenal"
+            ],
+            [
+              "थायरॉइड और यकृत",
+              "Thyroid and Liver"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "यकृत (Liver) शरीर की सबसे बड़ी ग्रंथि (बहिःस्रावी) है, जबकि थायरॉइड (Thyroid) सबसे बड़ी अंतःस्रावी ग्रंथि है। अग्न्याशय दूसरी सबसे बड़ी (मिश्रित) ग्रंथि है।",
+            "The Liver is the largest overall gland (exocrine), while the Thyroid is the largest endocrine gland."
+          ]
+        },
+        {
+          "t": "g",
+          "q": [
+            "'हार्मोन' (Hormone) शब्द किस वैज्ञानिक ने प्रतिपादित किया था तथा मानव शरीर में खोजा गया पहला हार्मोन कौन-सा था?",
+            "Who coined the term 'Hormone', and which was the first hormone discovered in the human body?"
+          ],
+          "o": [
+            [
+              "कैसिमिर फंक; थायरॉक्सिन",
+              "Casimir Funk; Thyroxine"
+            ],
+            [
+              "थॉमस एडिसन; एड्रेनालाईन",
+              "Thomas Addison; Adrenaline"
+            ],
+            [
+              "फ्रेडरिक बैंटिंग; इंसुलिन",
+              "Frederick Banting; Insulin"
+            ],
+            [
+              "अर्नेस्ट स्टार्लिंग (Ernest Starling); सीक्रेटिन (Secretin)",
+              "Ernest Starling; Secretin"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "'Hormone' शब्द अर्नेस्ट स्टार्लिंग ने दिया था और खोजा गया पहला हार्मोन सीक्रेटिन (Secretin) था।",
+            "Ernest Starling coined the term 'Hormone', and Secretin was the first hormone discovered."
+          ]
+        },
+        {
+          "t": "g",
+          "q": [
+            "अग्न्याशय (Pancreas) को एक मिश्रित ग्रंथि (Heterocrine Gland) क्यों कहा जाता है?",
+            "Why is the Pancreas classified as a Heterocrine (Mixed) Gland?"
+          ],
+          "o": [
+            [
+              "क्योंकि यह मस्तिष्क और यकृत दोनों से जुड़ा होता है",
+              "Because it is connected to both brain and liver"
+            ],
+            [
+              "क्योंकि यह केवल दो प्रकार के हार्मोन स्रावित करता है",
+              "Because it secretes only two types of hormones"
+            ],
+            [
+              "क्योंकि इसमें बहिःस्रावी (Acinar कोशिकाएं → पाचक एंजाइम) और अंतःस्रावी (Langerhans द्वीपिकाएं → हार्मोन) दोनों भाग होते हैं",
+              "Because it has both exocrine (Acinar cells → digestive enzymes) and endocrine (Islets of Langerhans → hormones) parts"
+            ],
+            [
+              "क्योंकि इसमें नलिकाएं नहीं होतीं",
+              "Because it completely lacks ducts"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "अग्न्याशय का 98% भाग बहिःस्रावी (Acinar कोशिकाएं) और 2% भाग अंतःस्रावी (Islets of Langerhans) होता है, इसलिए यह मिश्रित ग्रंथि है।",
+            "The pancreas consists of ~98% exocrine acinar cells and ~2% endocrine Islets of Langerhans, making it a heterocrine gland."
+          ]
+        },
+        {
+          "t": "g",
+          "q": [
+            "मस्तिष्क की 'सेला टर्सिका' (Sella Turcica) गुहा में स्थित पीयूष ग्रंथि (Pituitary Gland) के पश्च भाग (Posterior Pituitary) से कौन-से दो हार्मोन स्रावित होते हैं?",
+            "Which two hormones are released from the posterior lobe of the Pituitary Gland located in the Sella Turcica cavity?"
+          ],
+          "o": [
+            [
+              "ADH (वैसोप्रेसिन) और ऑक्सीटोसिन (Oxytocin)",
+              "ADH (Vasopressin) and Oxytocin"
+            ],
+            [
+              "FSH और LH",
+              "FSH and LH"
+            ],
+            [
+              "प्रोलैक्टिन और ACTH",
+              "Prolactin and ACTH"
+            ],
+            [
+              "GH और TSH",
+              "GH and TSH"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "पश्च पीयूष ग्रंथि से ADH (जल पुनरावशोषण) तथा ऑक्सीटोसिन (प्रसव पीड़ा व दुग्ध निष्कासन) स्रावित होते हैं, जबकि GH, TSH, ACTH, FSH, LH व Prolactin अग्र भाग से निकलते हैं।",
+            "Posterior pituitary releases ADH (Vasopressin) and Oxytocin, whereas GH, TSH, ACTH, FSH, LH, and Prolactin come from the anterior lobe."
+          ]
+        },
+        {
+          "t": "g",
+          "q": [
+            "मधुमेह (Diabetes Mellitus) और उदकमेह (Diabetes Insipidus) क्रमशः किन दो हार्मोनों की कमी से होते हैं?",
+            "Diabetes Mellitus and Diabetes Insipidus are caused by the deficiency of which two hormones respectively?"
+          ],
+          "o": [
+            [
+              "इंसुलिन (Insulin) और ADH (वैसोप्रेसिन)",
+              "Insulin and ADH (Vasopressin)"
+            ],
+            [
+              "ग्लूकागन और ऑक्सीटोसिन",
+              "Glucagon and Oxytocin"
+            ],
+            [
+              "कोर्टिसोल और एड्रेनालाईन",
+              "Cortisol and Adrenaline"
+            ],
+            [
+              "थायरॉक्सिन और पैराथॉर्मोन",
+              "Thyroxine and Parathormone"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "Diabetes Mellitus अग्न्याशय की बीटा कोशिकाओं के Insulin की कमी से होता है, जबकि Diabetes Insipidus पीयूष ग्रंथि के ADH की कमी से होता है।",
+            "Diabetes Mellitus results from Insulin deficiency (pancreas), whereas Diabetes Insipidus results from ADH deficiency (pituitary)."
+          ]
+        },
+        {
+          "t": "g",
+          "q": [
+            "अग्रमस्तिष्क के पृष्ठ भाग में स्थित कौन-सी ग्रंथि 'मेलाटोनिन' (Melatonin) हार्मोन स्रावित कर शरीर की दैनिक लय / जैविक घड़ी (Circadian Rhythm) का नियंत्रण करती है?",
+            "Which gland located on the dorsal side of the forebrain secretes 'Melatonin' to regulate the body's circadian rhythm (sleep-wake cycle)?"
+          ],
+          "o": [
+            [
+              "अधिवृक्क ग्रंथि",
+              "Adrenal Gland"
+            ],
+            [
+              "पैराथायरॉइड ग्रंथि",
+              "Parathyroid Gland"
+            ],
+            [
+              "थाइमस ग्रंथि (Thymus)",
+              "Thymus Gland"
+            ],
+            [
+              "पीनियल ग्रंथि (Pineal Gland)",
+              "Pineal Gland"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "पीनियल ग्रंथि मेलाटोनिन स्रावित करती है जो नींद-जागने के चक्र (Circadian Rhythm) को नियंत्रित करती है।",
+            "The Pineal gland secretes Melatonin, which regulates the body's biological clock / circadian rhythm."
+          ]
+        },
+        {
+          "t": "g",
+          "q": [
+            "थायरॉइड ग्रंथि से स्रावित थायरॉक्सिन (T4) हार्मोन की कमी से बच्चों में तथा वयस्कों में होने वाले रोग क्रमशः कौन-से हैं?",
+            "What are the diseases caused by hypothyroidism (deficiency of Thyroxine) in children and adults respectively?"
+          ],
+          "o": [
+            [
+              "क्रेटिनिज्म (Cretinism) और मिक्सिडीमा (Myxoedema)",
+              "Cretinism and Myxoedema"
+            ],
+            [
+              "बौनापन और भीमकायता",
+              "Dwarfism and Gigantism"
+            ],
+            [
+              "एडिसन रोग और कुशिंग सिंड्रोम",
+              "Addison's Disease and Cushing's Syndrome"
+            ],
+            [
+              "ग्रेव्स रोग (Graves' Disease) और घेंघा",
+              "Graves' Disease and Goitre"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "थायरॉक्सिन की कमी से बच्चों में क्रेटिनिज्म (जड़मानवता), वयस्कों में मिक्सिडीमा तथा आयोडीन की कमी से घेंघा (Simple Goitre) होता है; अधिकता से Graves' Disease होता है।",
+            "Thyroxine deficiency causes Cretinism in children and Myxoedema in adults, whereas hyperthyroidism causes Graves' Disease."
+          ]
+        },
+        {
+          "t": "g",
+          "q": [
+            "रक्त में कैल्शियम (Ca²⁺) के स्तर को बढ़ाने वाला पैराथॉर्मोन (PTH / Collip's Hormone) किस हार्मोन के विपरीत (Antagonistic) कार्य करता है?",
+            "Parathormone (PTH / Collip's Hormone), which raises blood calcium (Ca²⁺) levels, acts antagonistically to which hormone?"
+          ],
+          "o": [
+            [
+              "मेलाटोनिन (Melatonin)",
+              "Melatonin"
+            ],
+            [
+              "एल्डोस्टेरोन (Aldosterone)",
+              "Aldosterone"
+            ],
+            [
+              "कैल्सिटोनिन (Calcitonin)",
+              "Calcitonin"
+            ],
+            [
+              "थाइमोसिन (Thymosin)",
+              "Thymosin"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "पैराथायरॉइड ग्रंथि का PTH रक्त में Ca²⁺ बढ़ाता है, जबकि थायरॉइड ग्रंथि का कैल्सिटोनिन रक्त में Ca²⁺ घटाता है; दोनों मिलकर कैल्शियम संतुलन रखते हैं।",
+            "PTH (from Parathyroid) increases blood Ca²⁺, while Calcitonin (from Thyroid) lowers it, maintaining calcium homeostasis."
+          ]
+        },
+        {
+          "t": "g",
+          "q": [
+            "हृदय के पास स्थित कौन-सी अंतःस्रावी ग्रंथि T-लिम्फोसाइट्स के विभेदन द्वारा प्रतिरक्षा तंत्र को मजबूत बनाती है और वृद्धावस्था में सिकुड़ (Degenerate) जाती है?",
+            "Which endocrine gland located near the heart strengthens immunity via T-lymphocyte differentiation and degenerates in old age?"
+          ],
+          "o": [
+            [
+              "थाइमस ग्रंथि (Thymus Gland)",
+              "Thymus Gland"
+            ],
+            [
+              "पीनियल ग्रंथि",
+              "Pineal Gland"
+            ],
+            [
+              "पीयूष ग्रंथि",
+              "Pituitary Gland"
+            ],
+            [
+              "पैराथायरॉइड ग्रंथि",
+              "Parathyroid Gland"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "थाइमस ग्रंथि (Thymosin हार्मोन) T-लिम्फोसाइट्स के विभेदन द्वारा प्रतिरक्षा प्रदान करती है और बढ़ती उम्र के साथ सिकुड़ जाती है।",
+            "The Thymus gland secretes Thymosin to differentiate T-lymphocytes and atrophies in old age."
+          ]
+        },
+        {
+          "t": "g",
+          "q": [
+            "अधिवृक्क ग्रंथि (Adrenal Gland) के संदर्भ में निम्नलिखित में से कौन-सा युग्म सही सुमेलित नहीं है?",
+            "Which of the following pairs is NOT correctly matched regarding the Adrenal Gland?"
+          ],
+          "o": [
+            [
+              "कोर्टिसोल की अधिकता — कुशिंग सिंड्रोम (Cushing's Syndrome)",
+              "Excess Cortisol — Cushing's Syndrome"
+            ],
+            [
+              "एड्रेनालाईन (Adrenaline) — आपातकालीन / 3F हार्मोन (Fight, Flight, Fright)",
+              "Adrenaline — Emergency / 3F hormone (Fight, Flight, Fright)"
+            ],
+            [
+              "एल्डोस्टेरोन (Aldosterone) — रक्त शर्करा को ग्लाइकोजन में बदलना",
+              "Aldosterone — Converting blood glucose into glycogen"
+            ],
+            [
+              "कोर्टिसोल की कमी — एडिसन रोग (Addison's Disease)",
+              "Cortisol deficiency — Addison's Disease"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "एल्डोस्टेरोन शरीर में लवण एवं जल संतुलन (Na⁺ व K⁺ नियमन) बनाता है, जबकि रक्त शर्करा को ग्लाइकोजन में बदलने का कार्य इंसुलिन करता है।",
+            "Aldosterone regulates salt and water balance in the body, whereas Insulin converts blood glucose into glycogen."
+          ]
+        },
+        {
+          "t": "g",
+          "q": [
+            "लैंगरहैन्स की द्वीपिकाओं (Islets of Langerhans) की किन कोशिकाओं से इंसुलिन व ग्लूकागन निकलते हैं, तथा इंसुलिन में कौन-सी धातु पाई जाती है?",
+            "Which cells of the Islets of Langerhans secrete Insulin and Glucagon respectively, and which metal is present in Insulin?"
+          ],
+          "o": [
+            [
+              "एसिनर कोशिकाएं व अल्फा कोशिकाएं; मैग्नीशियम (Mg)",
+              "Acinar cells and Alpha cells; Magnesium"
+            ],
+            [
+              "बीटा (β) कोशिकाएं व अल्फा (α) कोशिकाएं; जस्ता (Zinc)",
+              "Beta (β) cells and Alpha (α) cells; Zinc"
+            ],
+            [
+              "अल्फा (α) कोशिकाएं व बीटा (β) कोशिकाएं; लोहा (Iron)",
+              "Alpha (α) cells and Beta (β) cells; Iron"
+            ],
+            [
+              "डेल्टा (δ) कोशिकाएं व बीटा (β) कोशिकाएं; कोबाल्ट (Cobalt)",
+              "Delta (δ) cells and Beta (β) cells; Cobalt"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "Islets of Langerhans की β-कोशिकाएं इंसुलिन (Zinc युक्त प्रोटीन हार्मोन, शर्करा घटाता है) और α-कोशिकाएं ग्लूकागन (शर्करा बढ़ाता है) स्रावित करती हैं।",
+            "Beta cells secrete Insulin (a zinc-containing peptide hormone that lowers blood sugar) and Alpha cells secrete Glucagon (raises blood sugar)."
+          ]
+        },
+        {
+          "t": "g",
+          "q": [
+            "कॉर्पस ल्यूटियम (Corpus Luteum) से स्रावित 'गर्भावस्था हार्मोन' (Pregnancy Hormone) तथा गर्भावस्था परीक्षण (Pregnancy Test) में मूत्र में जांचा जाने वाला हार्मोन क्रमशः कौन-से हैं?",
+            "Which is the 'Pregnancy Hormone' secreted by the Corpus Luteum, and which hormone is detected in urine during a pregnancy test respectively?"
+          ],
+          "o": [
+            [
+              "टेस्टोस्टेरोन और प्रोलैक्टिन",
+              "Testosterone and Prolactin"
+            ],
+            [
+              "एस्ट्रोजन और ऑक्सीटोसिन",
+              "Estrogen and Oxytocin"
+            ],
+            [
+              "प्रोजेस्टेरोन (Progesterone) और hCG",
+              "Progesterone and hCG"
+            ],
+            [
+              "रिलैक्सिन और FSH",
+              "Relaxin and FSH"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "प्रोजेस्टेरोन को गर्भावस्था हार्मोन (Corpus Luteum से स्रावित) कहा जाता है, और गर्भावस्था परीक्षण में मूत्र में hCG (Human Chorionic Gonadotropin) की उपस्थिति जांची जाती है।",
+            "Progesterone (from Corpus Luteum) is the pregnancy hormone, while hCG (Human Chorionic Gonadotropin) is detected in urine pregnancy tests."
+          ]
+        }
+      ]
     }
   ],
   "updatedAt": "2026-12-05T10:44:27.000Z"
