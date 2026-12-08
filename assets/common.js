@@ -59,12 +59,7 @@
   // --- Hybrid Storage Engine (Built-in data/topics.json + Local/Admin Overrides + Leaderboard) ---
   const DB_TOPICS_KEY = 'zenaway_live_topics_v1';
   const DB_ATTEMPTS_KEY = 'zenaway_live_attempts_v1';
-  const ADMIN_PIN_KEY = 'zenaway_custom_admin_pin_v1';
-  const DEFAULT_PIN = '1234';
-
-  function getAdminPin() {
-    return localStorage.getItem(ADMIN_PIN_KEY) || DEFAULT_PIN;
-  }
+  const GSHEET_URL = 'https://script.google.com/macros/s/AKfycbxwpEzvJAMdJoaoEGCFLxoxOpMaEp8IpzADtqja45EdEQpG_W_D6IQNC0CSixxCHFmdrw/exec';
 
   let baseTopicsCache = null;
   async function loadBaseTopics() {
@@ -109,18 +104,51 @@
     } catch { return []; }
   }
 
+  const SYNCED_IDS_KEY = 'zenaway_gsheet_synced_ids_v1';
+  function getSyncedIds() {
+    try { return new Set(JSON.parse(localStorage.getItem(SYNCED_IDS_KEY) || '[]').map(String)); }
+    catch { return new Set(); }
+  }
+  function markSynced(id) {
+    const s = getSyncedIds();
+    s.add(String(id));
+    localStorage.setItem(SYNCED_IDS_KEY, JSON.stringify([...s].slice(-500)));
+  }
+
+  function syncAttemptToSheet(attempt) {
+    if (!GSHEET_URL || !attempt || !attempt.id) return;
+    if (getSyncedIds().has(String(attempt.id))) return;
+    markSynced(attempt.id);
+    // Send as text/plain to avoid CORS preflight issues with Google Apps Script
+    fetch(GSHEET_URL, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(attempt)
+    }).catch(() => {});
+  }
+
   function saveAttempts(arr) {
+    const prev = getAttempts();
+    const prevIds = new Set(prev.map((x) => String(x.id)));
     localStorage.setItem(DB_ATTEMPTS_KEY, JSON.stringify(arr));
+    if (Array.isArray(arr)) {
+      for (const item of arr) {
+        if (item && item.id && !prevIds.has(String(item.id))) {
+          syncAttemptToSheet(item);
+        }
+      }
+    }
   }
 
   window.ZStore = {
-    getAdminPin,
-    setAdminPin: (p) => localStorage.setItem(ADMIN_PIN_KEY, p),
+    GSHEET_URL,
     getAllTopics,
     saveAllTopics,
     resetToDefaultTopics,
     getAttempts,
-    saveAttempts
+    saveAttempts,
+    syncAttemptToSheet
   };
 
   window.Z = { $, $$, toast, esc, bi, api };

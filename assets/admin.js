@@ -14,7 +14,7 @@
     return Array.from(new Uint8Array(buf)).map((b) => b.toString(16).padStart(2, '0')).join('');
   }
 
-  let scriptUrl = localStorage.getItem(URL_KEY) || '';
+  let scriptUrl = localStorage.getItem(URL_KEY) || (window.ZStore && window.ZStore.GSHEET_URL) || '';
   let sessionSecret = sessionStorage.getItem(AUTH_KEY) || '';
 
   if ($('#scriptUrlInput') && scriptUrl) $('#scriptUrlInput').value = scriptUrl;
