@@ -26,9 +26,12 @@
 <div class="panel" style="max-width:440px;margin:60px auto">
   <span class="ptag">ADMIN ACCESS</span>
   <h2 class="disp" style="font-size:30px"><span class="hi">एडमिन PIN दर्ज करें</span><span class="en">Enter Admin PIN</span></h2>
-  <p class="sub"><span class="hi">लीडरबोर्ड देखने और टॉपिक जोड़ने के लिए अपना गुप्त PIN डालें।</span><span class="en">Enter your secret PIN to view the leaderboard and manage topics.</span></p>
+  <p class="sub"><span class="hi">सभी छात्रों का लाइव स्कोर देखने के लिए अपना Google Apps Script URL और गुप्त Admin Password डालें।</span><span class="en">Enter your Google Apps Script URL and secret Admin Password to view live student activity.</span></p>
   <form id="loginForm">
-    <div class="fields one"><input id="pinInput" type="password" inputmode="numeric" autocomplete="current-password" maxlength="40" placeholder="Default PIN: 1234" aria-label="Admin PIN"></div>
+    <div class="fields one" style="gap:10px">
+      <input id="scriptUrlInput" type="url" placeholder="Google Apps Script Web App URL (पहली बार पेस्ट करें)" aria-label="Apps Script URL">
+      <input id="pinInput" type="password" autocomplete="current-password" maxlength="60" placeholder="आपका गुप्त Admin Password" aria-label="Admin Password">
+    </div>
     <p class="err" id="loginErr" hidden></p>
     <div class="row" style="margin-top:14px">
       <button class="btn main" type="submit"><span class="hi">अनलॉक करें →</span><span class="en">Unlock →</span></button>
@@ -151,6 +154,17 @@
 <!-- BACKUP TAB -->
 <div id="tab-backup" class="panel" style="margin-top:12px" hidden>
   <h2 class="disp" style="margin-top:0"><span class="hi">बैकअप व पुराना डेटा</span><span class="en">Backup &amp; Old Data</span></h2>
+  <div class="box-card" style="border-color: var(--pick);">
+    <h3 style="margin:0 0 6px">☁️ <span class="hi">Google Sheet लाइव सिंक सेटिंग (Live Student Activity)</span><span class="en">Google Sheet Live Sync Settings</span></h3>
+    <p class="muted" style="margin:0 0 10px"><span class="hi">यहाँ सेव किया गया Web App URL सभी छात्रों के टेस्ट रिज़ल्ट सीधे आपकी Google Sheet में भेजता है।</span><span class="en">This Web App URL syncs all student attempts to your private Google Sheet.</span></p>
+    <div class="fields one">
+      <input id="cfgScriptUrl" type="url" placeholder="https://script.google.com/macros/s/.../exec">
+    </div>
+    <div class="row" style="margin-top:10px">
+      <button class="btn sm main" id="saveScriptUrlBtn">💾 URL सेव करें</button>
+    </div>
+  </div>
+
   
   <div class="box-card" style="border-color: var(--red);">
     <h3 style="margin:0 0 6px">🚀 <span class="hi">GitHub पर लाइव अपडेट (topics.json डाउनलोड करें)</span><span class="en">Publish Live on GitHub (Download topics.json)</span></h3>
