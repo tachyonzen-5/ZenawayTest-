@@ -11922,1133 +11922,1399 @@
     },
     {
       "id": "custom_1796372460386",
-      "hi": "प्रतियोगिता दर्पण जून 2026",
-      "en": "PD JUNE 2026",
-      "subHi": "Mix by Zena",
-      "subEn": "Mix by Zena",
+      "hi": "प्रतियोगिता दर्पण · जून 2026",
+      "en": "Pratiyogita Darpan · June 2026",
+      "subHi": "आर्टेमिस-2, 131वाँ संशोधन, WEO 2026, खेल व विज्ञान",
+      "subEn": "Artemis-2, 131st Amendment, WEO 2026, Sports & Science",
       "mins": 40,
       "qs": [
         {
-          "t": "c",
+          "t": "n",
           "q": [
-            "मई 2026 में संपन्न पश्चिम बंगाल विधानसभा चुनाव (294 सीटें) में किस पार्टी ने 208 सीटें जीतकर पहली बार राज्य में सरकार बनाई?",
-            "In the May 2026 West Bengal Assembly elections (294 seats), which party won 208 seats to form its first-ever government in the state?"
+            "15 अप्रैल 2026 को बिहार के 24वें मुख्यमंत्री के रूप में शपथ लेने वाले सम्राट चौधरी के संबंध में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+            "Which of the following statements is NOT correct regarding Samrat Choudhary, who took oath as the 24th Chief Minister of Bihar on 15 April 2026?"
           ],
           "o": [
             [
-              "अखिल भारतीय तृणमूल कांग्रेस (AITMC)",
-              "All India Trinamool Congress (AITMC)"
+              "वे उपमुख्यमंत्री से मुख्यमंत्री बनने वाले बिहार के पहले नेता हैं",
+              "He is the first leader in Bihar to become Chief Minister after serving as Deputy CM"
             ],
             [
-              "भारतीय जनता पार्टी (BJP)",
-              "Bharatiya Janata Party (BJP)"
+              "वे बिहार में भारतीय जनता पार्टी के पहले मुख्यमंत्री हैं",
+              "He is the first Chief Minister of Bihar from the Bharatiya Janata Party"
             ],
             [
-              "भारतीय राष्ट्रीय कांग्रेस (INC)",
-              "Indian National Congress (INC)"
+              "नीतीश कुमार के राज्यसभा सदस्यता ग्रहण करने के बाद त्यागपत्र देने पर वे मुख्यमंत्री बने",
+              "He became CM after Nitish Kumar resigned following his induction into the Rajya Sabha"
             ],
             [
-              "भारतीय कम्युनिस्ट पार्टी (मार्क्सवादी)",
-              "Communist Party of India (Marxist)"
+              "उन्होंने 2025 के विधानसभा चुनाव में तारापुर (मुंगेर) सीट से जीत दर्ज की",
+              "He won the Tarapur (Munger) seat in the 2025 Assembly elections"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "सम्राट चौधरी उपमुख्यमंत्री से मुख्यमंत्री बनने वाले बिहार के दूसरे नेता हैं (पहले नेता कर्पूरी ठाकुर थे)।",
+            "Samrat Choudhary is the second leader in Bihar to become CM after serving as Deputy CM (the first was Karpoori Thakur)."
+          ]
+        },
+        {
+          "t": "n",
+          "q": [
+            "लगातार तीसरी बार राज्यसभा के उपसभापति चुने गए हरिवंश नारायण सिंह को राष्ट्रपति द्वारा किस क्षेत्र के अंतर्गत मनोनीत किया गया है?",
+            "Under which category was Harivansh Narayan Singh, re-elected as Deputy Chairman of Rajya Sabha for the third consecutive time, nominated by the President?"
+          ],
+          "o": [
+            [
+              "कूटनीति",
+              "Diplomacy"
+            ],
+            [
+              "पत्रकारिता",
+              "Journalism"
+            ],
+            [
+              "साहित्य एवं शिक्षा",
+              "Literature and Education"
+            ],
+            [
+              "सामाजिक कार्य",
+              "Social Service"
             ]
           ],
           "a": 1,
           "x": [
-            "पश्चिम बंगाल में पहली बार BJP की सरकार बनी (208 सीटें, AITMC-80)। सुवेंदु अधिकारी राज्य के 9वें मुख्यमंत्री बने, जिन्होंने भवानीपुर से ममता बनर्जी को हराया और नंदीग्राम सीट भी जीती।",
-            "BJP formed its maiden government in West Bengal with 208 seats (AITMC-80). Suvendu Adhikari became the 9th CM, defeating Mamata Banerjee in Bhabanipur."
+            "पूर्व CJI रंजन गोगोई का कार्यकाल पूरा होने से रिक्त सीट पर हरिवंश नारायण सिंह को पत्रकारिता क्षेत्र से मनोनीत किया गया। वे उपसभापति बनने वाले पहले मनोनीत सदस्य हैं।",
+            "Nominated under the Journalism category to the seat vacated by former CJI Ranjan Gogoi, he is the first nominated member to become Deputy Chairman."
           ]
         },
         {
-          "t": "c",
+          "t": "n",
           "q": [
-            "मई 2026 के तमिलनाडु विधानसभा चुनाव में किस अभिनेता-राजनेता की पार्टी 'तमिलगा वेत्री कड़गम' (TVK) ने 108 सीटें जीतकर सरकार बनाई और वे राज्य के 9वें मुख्यमंत्री बने?",
-            "In the May 2026 Tamil Nadu Assembly elections, whose party 'Tamilaga Vettri Kazhagam' (TVK) won 108 seats to form the government, with him becoming the 9th Chief Minister?"
+            "16–18 अप्रैल 2026 को आयोजित संसद के विशेष सत्र में पेश किए गए 131वें संविधान संशोधन विधेयक के संदर्भ में कौन-सा कथन सही है?",
+            "Which statement is correct regarding the 131st Constitutional Amendment Bill introduced during the special session of Parliament (16–18 April 2026)?"
           ],
           "o": [
             [
-              "कमल हासन",
-              "Kamal Haasan"
+              "इसमें 2021 की जनगणना के आधार पर परिसीमन का प्रावधान था",
+              "It provided for delimitation based on the 2021 Census"
             ],
             [
-              "चंद्रशेखरन जोसेफ विजय",
-              "Chandrasekaran Joseph Vijay"
+              "यह लोकसभा में दो-तिहाई बहुमत से पारित हो गया परंतु राज्यसभा में गिर गया",
+              "It passed in Lok Sabha with a two-thirds majority but failed in Rajya Sabha"
             ],
             [
-              "उदयनिधि स्टालिन",
-              "Udhayanidhi Stalin"
+              "इसे 2029 के लोकसभा चुनाव से पूर्व महिला आरक्षण लागू करने हेतु लाया गया था और यह लोकसभा में आवश्यक बहुमत के अभाव में पारित न हो सका",
+              "It was brought to implement women's reservation before the 2029 Lok Sabha polls and could not pass in Lok Sabha due to lack of required majority"
             ],
             [
-              "के. अन्नामलाई",
-              "K. Annamalai"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "तमिलनाडु की 234 सीटों में TVK ने 108, DMK ने 59 और AIADMK ने 47 सीटें जीतीं। चंद्रशेखरन जोसेफ विजय (थलपति विजय) ने 10 मई 2026 को 9वें मुख्यमंत्री के रूप में शपथ ली।",
-            "In Tamil Nadu (234 seats), TVK won 108, DMK 59, and AIADMK 47. Thalapathy Vijay took oath as the 9th CM on 10 May 2026."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "मई 2026 में असम के 16वें मुख्यमंत्री के रूप में लगातार दूसरी बार शपथ लेने वाले हिमंत बिस्वा सरमा किस विधानसभा क्षेत्र से निर्वाचित हुए हैं?",
-            "From which assembly constituency was Himanta Biswa Sarma elected before taking oath for his second consecutive term as the 16th Chief Minister of Assam in May 2026?"
-          ],
-          "o": [
-            [
-              "माजुली (Majuli)",
-              "Majuli"
-            ],
-            [
-              "जालुकबारी (Jalukbari)",
-              "Jalukbari"
-            ],
-            [
-              "दिसपुर (Dispur)",
-              "Dispur"
-            ],
-            [
-              "जोरहाट (Jorhat)",
-              "Jorhat"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "असम की 126 सीटों में BJP ने 82 सीटें जीतीं। जालुकबारी क्षेत्र से विजयी हिमंत बिस्वा सरमा ने 12 मई 2026 को 16वें मुख्यमंत्री के रूप में शपथ ली।",
-            "BJP won 82 of 126 seats in Assam. Elected from Jalukbari, Himanta Biswa Sarma took oath as the 16th CM on 12 May 2026."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "मई 2026 के केरल विधानसभा चुनाव (140 सीटें) में यूडीएफ (UDF) गठबंधन के बहुमत (108 सीटें) के बाद राज्य के 13वें मुख्यमंत्री कौन बने हैं?",
-            "Following UDF’s majority (108 of 140 seats) in the May 2026 Kerala Assembly elections, who became the 13th Chief Minister of Kerala?"
-          ],
-          "o": [
-            [
-              "शशि थरूर",
-              "Shashi Tharoor"
-            ],
-            [
-              "वी. डी. सतीशन",
-              "V. D. Satheesan"
-            ],
-            [
-              "रमेश चेन्निथला",
-              "Ramesh Chennithala"
-            ],
-            [
-              "के. सी. वेणुगोपाल",
-              "K. C. Venugopal"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "पारावूर विधानसभा क्षेत्र से निर्वाचित वी. डी. सतीशन ने 18 मई 2026 को केरल के 13वें मुख्यमंत्री के रूप में शपथ ली।",
-            "Elected from Paravur constituency, V. D. Satheesan took oath as the 13th Chief Minister of Kerala on 18 May 2026."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "मई 2026 में पुडुचेरी विधानसभा चुनाव (30 सीटें) में एनडीए (18 सीटें) की जीत के बाद लगातार 5वीं बार पुडुचेरी के मुख्यमंत्री कौन बने हैं?",
-            "After NDA’s victory (18 of 30 seats) in the May 2026 Puducherry Assembly elections, who became the Chief Minister of Puducherry for the 5th time?"
-          ],
-          "o": [
-            [
-              "वी. नारायणसामी",
-              "V. Narayanasamy"
-            ],
-            [
-              "एन. रंगास्वामी",
-              "N. Rangasamy"
-            ],
-            [
-              "के. कैलाशनाथन",
-              "K. Kailashnathan"
-            ],
-            [
-              "ए. नमाशिवयम",
-              "A. Namassivayam"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "थट्टनचावडी क्षेत्र से विजयी एन. रंगास्वामी (AINRC) ने 13 मई 2026 को लगातार 5वीं बार पुडुचेरी के मुख्यमंत्री पद की शपथ ली।",
-            "Elected from Thattanchavady, N. Rangasamy (AINRC) took oath as Chief Minister of Puducherry for the 5th consecutive time on 13 May 2026."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "हाल ही में गोवा में भारतीय तटरक्षक बल (ICG) में शामिल अदम्य श्रेणी का 5वाँ तीव्र गति गश्ती पोत (Fast Patrol Vessel) कौन-सा है?",
-            "Which is the 5th Adamya-class Fast Patrol Vessel recently inducted into the Indian Coast Guard (ICG) in Goa?"
-          ],
-          "o": [
-            [
-              "आईसीजीएस अदम्य (ICGS Adamya)",
-              "ICGS Adamya"
-            ],
-            [
-              "आईसीजीएस अचल (ICGS Achal)",
-              "ICGS Achal"
-            ],
-            [
-              "आईसीजीएस अक्षर (ICGS Akshar)",
-              "ICGS Akshar"
-            ],
-            [
-              "आईसीजीएस अमोघ (ICGS Amogh)",
-              "ICGS Amogh"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "गोवा शिपयार्ड लिमिटेड द्वारा अदम्य श्रेणी के 8 तीव्र गति पोतों के अनुबंध के तहत 5वाँ पोत 'अचल' (Achal) गोवा में तटरक्षक बल में शामिल किया गया।",
-            "Built by Goa Shipyard Limited under an 8-vessel contract, the 5th Adamya-class Fast Patrol Vessel 'Achal' was inducted in Goa."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "17 मई 2026 को राष्ट्रपति द्वारा जारी अध्यादेश के माध्यम से सर्वोच्च न्यायालय (Supreme Court) में न्यायाधीशों की कुल स्वीकृत संख्या 34 से बढ़ाकर कितनी कर दी गई है?",
-            "Through a Presidential Ordinance promulgated on 17 May 2026, the total sanctioned strength of judges in the Supreme Court has been increased from 34 to:"
-          ],
-          "o": [
-            [
-              "36 (1+35)",
-              "36 (1+35)"
-            ],
-            [
-              "37 (1+36)",
-              "37 (1+36)"
-            ],
-            [
-              "38 (1+37)",
-              "38 (1+37)"
-            ],
-            [
-              "40 (1+39)",
-              "40 (1+39)"
+              "इसका उद्देश्य लोकसभा सीटें 543 से बढ़ाकर 850 करना था",
+              "It aimed to increase Lok Sabha seats from 543 to 850"
             ]
           ],
           "a": 2,
           "x": [
-            "17 मई 2026 के अध्यादेश के बाद सर्वोच्च न्यायालय में मुख्य न्यायाधीश सहित कुल 38 न्यायाधीश (1+37) होंगे। पूर्व में 2019 के संशोधन से यह संख्या 34 (1+33) थी।",
-            "Following the 17 May 2026 ordinance, the Supreme Court now has 38 judges (1 CJI + 37 judges), up from 34 (1+33)."
+            "131वाँ संविधान संशोधन विधेयक 2029 चुनाव से पूर्व महिला आरक्षण लागू करने हेतु लाया गया था, किंतु लोकसभा में आवश्यक 352 के मुकाबले 298 मत मिलने से पारित न हो सका।",
+            "Introduced to implement women's reservation before the 2029 elections, it failed in Lok Sabha receiving 298 votes against the required 352."
           ]
         },
         {
-          "t": "c",
+          "t": "n",
           "q": [
-            "8 मई 2026 को ओडिशा के डॉ. एपीजे अब्दुल कलाम द्वीप से भारत ने किस तकनीक से युक्त अग्नि मिसाइल का सफल परीक्षण किया?",
-            "On 8 May 2026, India successfully test-fired an Agni missile equipped with which technology from Dr. APJ Abdul Kalam Island, Odisha?"
+            "हाल ही में रामसर स्थल घोषित किया गया 'शेखा झील पक्षी विहार' उत्तर प्रदेश के किस जिले में स्थित है?",
+            "In which district of Uttar Pradesh is 'Shekha Lake Bird Sanctuary', recently declared a Ramsar site, located?"
           ],
           "o": [
             [
-              "स्क्रैमजेट तकनीक",
-              "Scramjet technology"
+              "बलिया",
+              "Ballia"
             ],
             [
-              "MIRV तकनीक",
-              "MIRV technology"
+              "मैनपुरी",
+              "Mainpuri"
             ],
             [
-              "स्टेल्थ प्लाज़्मा तकनीक",
-              "Stealth plasma technology"
+              "सहारनपुर",
+              "Saharanpur"
             ],
             [
-              "क्रायोजेनिक बूस्टर तकनीक",
-              "Cryogenic booster technology"
+              "अलीगढ़",
+              "Aligarh"
             ]
           ],
-          "a": 1,
+          "a": 3,
           "x": [
-            "MIRV तकनीक के माध्यम से एक ही मिसाइल अपने साथ अनेक परमाणु या पारंपरिक हथियार ले जाकर उन्हें अलग-अलग लक्ष्यों पर गिरा सकती है।",
-            "MIRV technology allows a single missile to carry multiple warheads and strike separate targets independently."
+            "अलीगढ़ जिले में स्थित शेखा झील पक्षी विहार उत्तर प्रदेश का 12वाँ रामसर स्थल घोषित हुआ है। सर्वाधिक रामसर स्थल तमिलनाडु (20) में हैं।",
+            "Located in Aligarh district, Shekha Lake Bird Sanctuary became Uttar Pradesh's 12th Ramsar site. Tamil Nadu leads with 20 sites."
           ]
         },
         {
-          "t": "c",
+          "t": "n",
           "q": [
-            "बेंगलुरु स्थित स्टार्टअप 'गैलेक्सआई' (GalaxEye) द्वारा विकसित और स्पेसएक्स के फाल्कन-9 रॉकेट से लॉन्च किए गए भारत के सबसे बड़े निजी पृथ्वी अवलोकन उपग्रह (विश्व का पहला OptoSAR प्लेटफॉर्म) का नाम क्या है?",
-            "What is the name of India’s largest private Earth Observation Satellite (world’s first OptoSAR platform combining EO and SAR) developed by Bengaluru startup GalaxEye and launched via SpaceX Falcon-9?"
+            "समान नागरिक संहिता (UCC) लागू करने वाला देश का चौथा राज्य बनने के लिए किस राज्य ने रंजना प्रसाद देसाई की अध्यक्षता में समिति गठित की है?",
+            "Which state has constituted a committee under the chairmanship of Ranjana Prasad Desai to become the fourth state in India to implement Uniform Civil Code (UCC)?"
           ],
           "o": [
-            [
-              "मिशन शक्ति",
-              "Mission Shakti"
-            ],
-            [
-              "मिशन दृष्टि",
-              "Mission Drishti"
-            ],
-            [
-              "मिशन नेत्र",
-              "Mission Netra"
-            ],
-            [
-              "मिशन विक्रम",
-              "Mission Vikram"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "मिशन दृष्टि विश्व का पहला OptoSAR प्लेटफॉर्म है जिसमें इलेक्ट्रो-ऑप्टिकल (EO) और सिंथेटिक एपर्चर रडार (SAR) को जोड़ा गया है, जिससे यह हर मौसम व हर समय तस्वीर ले सकता है।",
-            "Mission Drishti is the world’s first OptoSAR satellite integrating Electro-Optical and Synthetic Aperture Radar sensors for all-weather imaging."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "स्वतंत्रता के पश्चात समान नागरिक संहिता (UCC) विधेयक पारित करने वाला भारत का तीसरा राज्य कौन बना है?",
-            "Which state has become the third in post-independence India to pass a Uniform Civil Code (UCC) Bill?"
-          ],
-          "o": [
-            [
-              "मध्य प्रदेश",
-              "Madhya Pradesh"
-            ],
             [
               "असम",
               "Assam"
             ],
             [
-              "राजस्थान",
-              "Rajasthan"
+              "मध्य प्रदेश",
+              "Madhya Pradesh"
             ],
             [
-              "हरियाणा",
-              "Haryana"
+              "गुजरात",
+              "Gujarat"
+            ],
+            [
+              "छत्तीसगढ़",
+              "Chhattisgarh"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "गोवा, उत्तराखंड और गुजरात के बाद छत्तीसगढ़ UCC लागू करने वाला देश का चौथा राज्य बनेगा, जिसके लिए रंजना प्रसाद देसाई की अध्यक्षता में समिति गठित की गई है।",
+            "After Goa, Uttarakhand, and Gujarat, Chhattisgarh will become the fourth state to implement UCC via a committee headed by Ranjana Prasad Desai."
+          ]
+        },
+        {
+          "t": "n",
+          "q": [
+            "साइबर धोखाधड़ी से बचाव हेतु CBI द्वारा विकसित किस AI-आधारित चैटबॉट को मुख्य न्यायाधीश जस्टिस सूर्यकांत ने राष्ट्र को समर्पित किया?",
+            "Which AI-based chatbot developed by the CBI to prevent cyber fraud was dedicated to the nation by Chief Justice of India Justice Surya Kant?"
+          ],
+          "o": [
+            [
+              "अभय चैटबॉट",
+              "Abhay Chatbot"
+            ],
+            [
+              "कवच चैटबॉट",
+              "Kavach Chatbot"
+            ],
+            [
+              "रक्षक चैटबॉट",
+              "Rakshak Chatbot"
+            ],
+            [
+              "सतर्क चैटबॉट",
+              "Satark Chatbot"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "CJI जस्टिस सूर्यकांत ने साइबर धोखाधड़ी से बचाव हेतु CBI के AI आधारित 'अभय चैटबॉट' को राष्ट्र को समर्पित किया।",
+            "CJI Justice Surya Kant dedicated CBI's AI-based 'Abhay Chatbot' to the nation to combat cyber fraud."
+          ]
+        },
+        {
+          "t": "n",
+          "q": [
+            "16 अप्रैल 2026 को किस राज्य के मंत्रिमंडल ने अंग्रेजी के अतिरिक्त स्वदेशी 'खासी' और 'गारो' भाषाओं को राज्य की आधिकारिक भाषा घोषित किया?",
+            "On 16 April 2026, which state cabinet declared indigenous 'Khasi' and 'Garo' as official state languages in addition to English?"
+          ],
+          "o": [
+            [
+              "मिजोरम",
+              "Mizoram"
+            ],
+            [
+              "मेघालय",
+              "Meghalaya"
+            ],
+            [
+              "त्रिपुरा",
+              "Tripura"
+            ],
+            [
+              "असम",
+              "Assam"
             ]
           ],
           "a": 1,
           "x": [
-            "उत्तराखंड (2024) और गुजरात (मार्च 2026) के बाद असम स्वतंत्रता के बाद UCC विधेयक पारित करने वाला तीसरा राज्य बना है (गोवा में यह स्वतंत्रता पूर्व से लागू है)।",
-            "After Uttarakhand (2024) and Gujarat (March 2026), Assam became the third post-independence state to pass a UCC bill (Goa has had it since pre-independence)."
+            "मेघालय मंत्रिमंडल ने मेघालय राजभाषा अध्यादेश, 2026 के तहत खासी और गारो भाषाओं को आधिकारिक भाषा घोषित किया है।",
+            "Under the Meghalaya Official Language Ordinance, 2026, the Meghalaya Cabinet declared Khasi and Garo as official languages."
           ]
         },
         {
-          "t": "c",
+          "t": "n",
           "q": [
-            "आंध्र प्रदेश के मुख्यमंत्री एन. चंद्रबाबू नायडू ने जनसंख्या संतुलन हेतु राज्य में तीसरे और चौथे बच्चे के जन्म पर क्रमशः कितनी प्रोत्साहन राशि देने की घोषणा की है?",
-            "Andhra Pradesh CM N. Chandrababu Naidu announced what cash incentives respectively for the birth of a third and fourth child in the state?"
+            "प्रोजेक्ट-17 के तहत मझगांव डॉक शिपबिल्डर्स द्वारा निर्मित किस युद्धपोत को हाल ही में विशाखापत्तनम में भारतीय नौसेना में शामिल किया गया?",
+            "Which warship built by Mazagon Dock Shipbuilders under Project-17 was recently inducted into the Indian Navy at Visakhapatnam?"
           ],
           "o": [
             [
-              "₹20,000 और ₹30,000",
-              "₹20,000 and ₹30,000"
+              "INS तारागिरी",
+              "INS Taragiri"
             ],
             [
-              "₹30,000 और ₹40,000",
-              "₹30,000 and ₹40,000"
+              "INS विंध्यगिरि",
+              "INS Vindhyagiri"
             ],
             [
-              "₹25,000 और ₹50,000",
-              "₹25,000 and ₹50,000"
+              "INS उदयगिरि",
+              "INS Udaygiri"
             ],
             [
-              "₹35,000 और ₹45,000",
-              "₹35,000 and ₹45,000"
+              "INS नीलगिरि",
+              "INS Nilgiri"
             ]
           ],
-          "a": 1,
+          "a": 0,
           "x": [
-            "आंध्र प्रदेश सरकार ने तीसरे बच्चे के जन्म पर ₹30,000 और चौथे बच्चे के जन्म पर ₹40,000 देने की घोषणा की है (दूसरे बच्चे पर ₹25,000 की घोषणा पूर्व में की गई थी)।",
-            "Andhra Pradesh announced ₹30,000 for the 3rd child and ₹40,000 for the 4th child (₹25,000 for the 2nd child was announced earlier)."
+            "मझगांव डॉक शिपबिल्डर्स द्वारा प्रोजेक्ट-17 के तहत निर्मित INS तारागिरी को विशाखापत्तनम में भारतीय नौसेना में शामिल किया गया।",
+            "Built by Mazagon Dock Shipbuilders under Project-17, INS Taragiri was commissioned into the Indian Navy at Visakhapatnam."
           ]
         },
         {
-          "t": "c",
+          "t": "n",
           "q": [
-            "भारतीय नौसेना की दूसरी 'IOS SAGAR' पहल (जिसमें 16 मित्र देशों के नौसैनिकों ने भाग लिया) में भारत के किस पोत को शामिल किया गया था?",
-            "Which Indian Navy ship was deployed in the second 'IOS SAGAR' initiative (involving sailors from 16 friendly nations)?"
+            "केंद्र सरकार द्वारा किस संस्था को 'डीम्ड यूनिवर्सिटी' (Deemed University) का दर्जा दिया गया है, जिससे वह स्वयं स्नातक, स्नातकोत्तर व डॉक्टरेट पाठ्यक्रम संचालित कर सकेगी?",
+            "Which institution has been granted 'Deemed University' status by the Central Government, enabling it to offer its own undergraduate, postgraduate, and doctoral programmes?"
           ],
           "o": [
             [
-              "आईएनएस तरंगिनी",
-              "INS Tarangini"
+              "NCERT",
+              "NCERT"
             ],
             [
-              "आईएनएस सुनयना",
-              "INS Sunayna"
+              "AICTE",
+              "AICTE"
             ],
             [
-              "आईएनएस सुमेधा",
-              "INS Sumedha"
+              "NIOS",
+              "NIOS"
             ],
             [
-              "आईएनएस सरयू",
-              "INS Saryu"
+              "UGC",
+              "UGC"
             ]
           ],
-          "a": 1,
+          "a": 0,
           "x": [
-            "IOS SAGAR (Indian Ocean Ship – Security and Growth for All in the Region) के दूसरे चरण में 16 देशों ने भाग लिया और इसमें INS सुनयना को शामिल किया गया।",
-            "16 countries participated in the 2nd phase of IOS SAGAR aboard INS Sunayna."
+            "केंद्र सरकार ने राष्ट्रीय शैक्षिक अनुसंधान और प्रशिक्षण परिषद (NCERT) को डीम्ड यूनिवर्सिटी का दर्जा प्रदान किया है।",
+            "The Central Government granted Deemed University status to NCERT."
           ]
         },
         {
-          "t": "c",
+          "t": "n",
           "q": [
-            "लंदन स्थित 'वेलकम कलेक्शन संग्रहालय' (Wellcome Collection) ने किस समुदाय की 2,000 से अधिक दुर्लभ पांडुलिपियाँ (जिसमें 16वीं सदी का कल्पसूत्र भी शामिल है) भारत को लौटाने का निर्णय लिया है?",
-            "London’s 'Wellcome Collection' museum decided to return over 2,000 rare manuscripts (including a 16th-century Kalpasutra) belonging to which community to India?"
+            "रिलायंस इंडस्ट्रीज ने गुजरात के किस स्थान पर पशु विज्ञान (Animal Sciences) को समर्पित 'वनतारा यूनिवर्सिटी' खोलने की घोषणा की है?",
+            "At which location in Gujarat has Reliance Industries announced the establishment of 'Vantara University' dedicated to animal sciences?"
           ],
           "o": [
             [
-              "बौद्ध समुदाय",
-              "Buddhist community"
+              "जामनगर",
+              "Jamnagar"
             ],
             [
-              "जैन समुदाय",
-              "Jain community"
-            ],
-            [
-              "सिख समुदाय",
-              "Sikh community"
-            ],
-            [
-              "पारसी समुदाय",
-              "Parsi community"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "वेलकम कलेक्शन संग्रहालय ने जैन समुदाय की 2,000 से अधिक दुर्लभ पांडुलिपियाँ (जैन धर्मग्रंथ कल्पसूत्र की 16वीं शताब्दी की प्रति सहित) भारत को लौटाने का निर्णय लिया है।",
-            "The Wellcome Collection decided to return over 2,000 rare Jain manuscripts, including a 16th-century copy of the Kalpasutra."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "बिहार सरकार ने पटना स्थित 'संजय गांधी जैविक उद्यान' का नाम बदलकर आधिकारिक रूप से क्या कर दिया है?",
-            "The Bihar government has officially renamed the 'Sanjay Gandhi Biological Park' in Patna to:"
-          ],
-          "o": [
-            [
-              "पाटलिपुत्र प्राणी उद्यान",
-              "Patliputra Zoological Park"
-            ],
-            [
-              "पटना जू",
-              "Patna Zoo"
-            ],
-            [
-              "बिहार जैव विविधता उद्यान",
-              "Bihar Biodiversity Park"
-            ],
-            [
-              "मगध वन्यजीव उद्यान",
-              "Magadh Wildlife Park"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "बिहार में संजय गांधी जैविक उद्यान का नाम बदलकर 'पटना जू' कर दिया गया है।",
-            "Sanjay Gandhi Biological Park in Bihar has been renamed 'Patna Zoo'."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "15 मई 2026 को प्रधानमंत्री नरेंद्र मोदी की संयुक्त अरब अमीरात (UAE) यात्रा के दौरान भारत के रणनीतिक पेट्रोलियम भंडार (ISPR) में UAE द्वारा कितने मिलियन बैरल तेल भंडारण पर समझौता हुआ?",
-            "During PM Narendra Modi’s UAE visit on 15 May 2026, an agreement was signed for UAE to store how many million barrels of crude oil in India’s Strategic Petroleum Reserves (ISPR)?"
-          ],
-          "o": [
-            [
-              "15 मिलियन बैरल",
-              "15 million barrels"
-            ],
-            [
-              "20 मिलियन बैरल",
-              "20 million barrels"
-            ],
-            [
-              "30 मिलियन बैरल",
-              "30 million barrels"
-            ],
-            [
-              "50 मिलियन बैरल",
-              "50 million barrels"
-            ]
-          ],
-          "a": 2,
-          "x": [
-            "ISPRL और आबूधाबी की कंपनी के बीच हुए समझौते से भारत के रणनीतिक पेट्रोलियम भंडार में UAE की हिस्सेदारी 30 मिलियन बैरल तक बढ़ाई जाएगी। साथ ही वाडिनार (गुजरात) में शिप रिपेयर सेंटर हेतु भी समझौता हुआ।",
-            "Under the pact between ISPRL and Abu Dhabi, UAE’s crude storage in India’s strategic reserves will rise to 30 million barrels."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "नीदरलैंड्स की यात्रा के दौरान लाइडेन विश्वविद्यालय ने किस प्रसिद्ध चोल शासक द्वारा नागपट्टिनम के बौद्ध विहार को दिए गए अनुदान से संबंधित 11वीं सदी के ऐतिहासिक ताम्र-पत्र (अनाइमंगलम प्लेट्स) भारत को सौंपे?",
-            "During the Netherlands visit, Leiden University handed over 11th-century copper plates (Anaimangalam plates) recording land grants to a Buddhist vihara in Nagapattinam by which Chola ruler?"
-          ],
-          "o": [
-            [
-              "राजेंद्र प्रथम",
-              "Rajendra I"
-            ],
-            [
-              "राजाराजा प्रथम",
-              "Rajaraja I"
-            ],
-            [
-              "कुलोत्तुंग प्रथम",
-              "Kulottunga I"
-            ],
-            [
-              "विजयालय चोल",
-              "Vijayalaya Chola"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "अनाइमंगलम चोल ताम्र-पत्र (21 बड़ी व 3 छोटी प्लेटें) राजाराजा प्रथम द्वारा नागपट्टिनम के बौद्ध विहार को दिए गए राजस्व अनुदान से संबंधित हैं। यहाँ पीएम ने प्रसिद्ध अफस्लुइटडिज्क (Afsluitdijk) बाँध का भी दौरा किया।",
-            "The Anaimangalam Chola copper plates commemorate grants by Rajaraja I to a Buddhist vihara in Nagapattinam."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "प्रधानमंत्री नरेंद्र मोदी को मई 2026 में किस देश के सर्वोच्च राजकीय सम्मान 'रॉयल ऑर्डर ऑफ द पोलर स्टार, डिग्री कमांडर ग्रैंड क्रॉस' से सम्मानित किया गया?",
-            "In May 2026, PM Narendra Modi was conferred with which country’s highest state honour, the 'Royal Order of the Polar Star, Degree Commander Grand Cross'?"
-          ],
-          "o": [
-            [
-              "नॉर्वे",
-              "Norway"
-            ],
-            [
-              "स्वीडन",
-              "Sweden"
-            ],
-            [
-              "नीदरलैंड्स",
-              "Netherlands"
-            ],
-            [
-              "डेनमार्क",
-              "Denmark"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "स्वीडन के गोथेनबर्ग में पीएम मोदी को स्वीडन का सर्वोच्च सम्मान मिला और आगामी 'शुक्रयान मिशन' (March 2028 संभावित) के लिए ISRO और स्वीडिश इंस्टीट्यूट फॉर स्पेस फिजिक्स के बीच समझौता हुआ।",
-            "PM Modi received Sweden’s highest honour in Gothenburg, where ISRO and the Swedish Institute of Space Physics signed a pact for the Shukrayaan mission."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "43 वर्षों के बाद किसी भारतीय प्रधानमंत्री की नॉर्वे यात्रा के दौरान 19 मई 2026 को तीसरा 'भारत-नॉर्डिक शिखर सम्मेलन' कहाँ संपन्न हुआ (जहाँ पीएम मोदी को नॉर्वे का सर्वोच्च सम्मान भी मिला)?",
-            "During the first visit by an Indian PM to Norway in 43 years, where was the 3rd 'India-Nordic Summit' held on 19 May 2026 (where PM Modi also received Norway’s highest honour)?"
-          ],
-          "o": [
-            [
-              "स्टॉकहोम (स्वीडन)",
-              "Stockholm (Sweden)"
-            ],
-            [
-              "ओस्लो (नॉर्वे)",
-              "Oslo (Norway)"
-            ],
-            [
-              "कोपेनहेगन (डेनमार्क)",
-              "Copenhagen (Denmark)"
-            ],
-            [
-              "हेलसिंकी (फिनलैंड)",
-              "Helsinki (Finland)"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "तीसरा भारत-नॉर्डिक शिखर सम्मेलन ओस्लो (नॉर्वे) में संपन्न हुआ और पीएम मोदी को 'Grand Cross of the Royal Norwegian Order of Merit' मिला। चौथे शिखर सम्मेलन की मेजबानी फिनलैंड करेगा।",
-            "The 3rd India-Nordic Summit took place in Oslo, Norway (1st: Stockholm 2018, 2nd: Copenhagen 2022, 4th: Finland)."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "रोम स्थित संयुक्त राष्ट्र खाद्य एवं कृषि संगठन (FAO) मुख्यालय में महानिदेशक डॉ. क्यू डोंग्यू ने खाद्य सुरक्षा व सतत कृषि में योगदान हेतु पीएम नरेंद्र मोदी को किस पदक से सम्मानित किया?",
-            "At FAO Headquarters in Rome, Director-General Dr. Qu Dongyu honoured PM Narendra Modi with which medal for promoting food security and sustainable agriculture?"
-          ],
-          "o": [
-            [
-              "बोरलॉग मेडल",
-              "Borlaug Medal"
-            ],
-            [
-              "एग्रीकोला मेडल",
-              "Agricola Medal"
-            ],
-            [
-              "विश्व खाद्य पदक",
-              "World Food Medal"
-            ],
-            [
-              "ग्लोबल ग्रीन मेडल",
-              "Global Green Medal"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "FAO महानिदेशक डॉ. क्यू डोंग्यू ने पीएम मोदी को 'एग्रीकोला मेडल' प्रदान किया। इसके अलावा भारत-इटली ने 2027 को 'Italy-India Year of Culture & Tourism' मनाने और 'INNOVIT India' केंद्र स्थापित करने पर सहमति जताई।",
-            "FAO DG Dr. Qu Dongyu presented the Agricola Medal to PM Modi; India and Italy also agreed to celebrate 2027 as the Year of Culture & Tourism."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "मई 2026 में भारत की यात्रा करने वाले साइप्रस के राष्ट्रपति निकोस क्रिस्टोडौलाइड्स के साथ वार्ता में भारत के किस शहर में 'साइप्रस व्यापार केंद्र' स्थापित करने की घोषणा हुई?",
-            "During Cyprus President Nikos Christodoulides’s visit to India in May 2026, in which Indian city was the establishment of a 'Cyprus Trade Centre' announced?"
-          ],
-          "o": [
-            [
-              "नई दिल्ली",
-              "New Delhi"
-            ],
-            [
-              "मुंबई",
-              "Mumbai"
+              "सूरत",
+              "Surat"
             ],
             [
               "अहमदाबाद",
               "Ahmedabad"
             ],
             [
-              "बेंगलुरु",
-              "Bengaluru"
+              "धोलेरा",
+              "Dholera"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "रिलायंस इंडस्ट्रीज ने गुजरात के जामनगर में पशु विज्ञान (Animal Sciences) को समर्पित 'वनतारा यूनिवर्सिटी' खोलने की घोषणा की है।",
+            "Reliance Industries announced the setting up of Vantara University dedicated to animal sciences in Jamnagar, Gujarat."
+          ]
+        },
+        {
+          "t": "i",
+          "q": [
+            "नासा के 'आर्टेमिस-2' (Artemis-II) मानवयुक्त चंद्र मिशन के तहत चंद्रमा की कक्षा में भेजे गए 4 अंतरिक्ष यात्रियों में निम्नलिखित में से कौन शामिल नहीं था?",
+            "Who among the following was NOT among the 4 astronauts sent into lunar orbit aboard NASA's 'Artemis-II' crewed mission?"
+          ],
+          "o": [
+            [
+              "विक्टर ग्लोवर",
+              "Victor Glover"
+            ],
+            [
+              "सुनीता विलियम्स",
+              "Sunita Williams"
+            ],
+            [
+              "रीड वाइजमैन",
+              "Reid Wiseman"
+            ],
+            [
+              "क्रिस्टीना कोच",
+              "Christina Koch"
             ]
           ],
           "a": 1,
           "x": [
-            "मुंबई में साइप्रस व्यापार केंद्र स्थापित करने और दोनों देशों के द्विपक्षीय संबंधों को रणनीतिक साझेदारी का दर्जा देने की घोषणा की गई।",
-            "Both nations elevated ties to a Strategic Partnership and announced setting up a Cyprus Trade Centre in Mumbai."
+            "1972 के अपोलो-17 के बाद पहली बार आर्टेमिस-2 द्वारा 4 यात्रियों—रीड वाइजमैन, विक्टर ग्लोवर, क्रिस्टीना कोच और जेरेमी हंसन—को चंद्रमा की कक्षा में भेजा गया।",
+            "Under Artemis-II, 4 astronauts—Reid Wiseman, Victor Glover, Christina Koch, and Jeremy Hansen—were sent into lunar orbit."
           ]
         },
         {
-          "t": "c",
+          "t": "i",
           "q": [
-            "5–7 मई 2026 को भारत की यात्रा पर आए वियतनाम के राष्ट्रपति 'तो लाम' ने अपनी यात्रा की शुरुआत बिहार के किस स्थल से की?",
-            "Vietnam’s President 'To Lam', who visited India from 5–7 May 2026, began his visit from which place in Bihar?"
+            "हंगरी के संसदीय चुनाव में 16 वर्षों से प्रधानमंत्री रहे विक्टर ऑर्बान की फिडेज पार्टी को पराजित कर टिस्जा (Tisza) पार्टी के कौन-से नेता नए प्रधानमंत्री बने?",
+            "Which leader of the Tisza Party became the new Prime Minister of Hungary after defeating Viktor Orbán's Fidesz party, ending his 16-year rule?"
           ],
           "o": [
             [
-              "राजगीर",
-              "Rajgir"
+              "आंद्रेज बाबिस",
+              "Andrej Babiš"
             ],
             [
-              "बोधगया",
-              "Bodh Gaya"
+              "डोनाल्ड टस्क",
+              "Donald Tusk"
             ],
             [
-              "नालंदा",
-              "Nalanda"
+              "पीटर माग्यार",
+              "Péter Magyar"
             ],
             [
-              "वैशाली",
-              "Vaishali"
+              "क्रिश्चियन स्टॉकर",
+              "Christian Stocker"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "हंगरी में टिस्जा पार्टी ने 199 में से 138 सीटें जीतकर विक्टर ऑर्बान को हराया और पीटर माग्यार नए प्रधानमंत्री बने।",
+            "Tisza Party won 138 of 199 seats in Hungary, making Péter Magyar the new Prime Minister."
+          ]
+        },
+        {
+          "t": "i",
+          "q": [
+            "19–20 अप्रैल 2026 को श्रीलंका की पहली द्विपक्षीय यात्रा करने वाले भारतीय उपराष्ट्रपति कौन हैं, जिस दौरान श्रीलंका ने भारत के नेतृत्व वाले किस गठबंधन में शामिल होने का निर्णय लिया?",
+            "Which Indian Vice-President made the first-ever bilateral visit to Sri Lanka (19–20 April 2026), during which Sri Lanka decided to join which India-led alliance?"
+          ],
+          "o": [
+            [
+              "वेंकैया नायडू · आपदा रोधी अवसंरचना गठबंधन (CDRI)",
+              "Venkaiah Naidu · Coalition for Disaster Resilient Infrastructure (CDRI)"
+            ],
+            [
+              "सी.पी. राधाकृष्णन · अंतर्राष्ट्रीय बिग कैट एलायंस (IBCA)",
+              "C.P. Radhakrishnan · International Big Cat Alliance (IBCA)"
+            ],
+            [
+              "सी.पी. राधाकृष्णन · वैश्विक जैव ईंधन गठबंधन (GBA)",
+              "C.P. Radhakrishnan · Global Biofuels Alliance (GBA)"
+            ],
+            [
+              "जगदीप धनखड़ · अंतर्राष्ट्रीय सौर गठबंधन (ISA)",
+              "Jagdeep Dhankhar · International Solar Alliance (ISA)"
             ]
           ],
           "a": 1,
           "x": [
-            "वियतनाम के राष्ट्रपति तो लाम ने बोधगया से यात्रा प्रारंभ की। वर्ष 2026 में भारत-वियतनाम व्यापक रणनीतिक साझेदारी के 10 वर्ष पूरे हुए और वियतनाम ने हिंद महासागर पहल (IPOI) में शामिल होने की घोषणा की।",
-            "President To Lam started his tour in Bodh Gaya; Vietnam also announced joining India’s Indo-Pacific Oceans Initiative (IPOI)."
+            "उपराष्ट्रपति सी.पी. राधाकृष्णन की 19–20 अप्रैल 2026 की श्रीलंका यात्रा (किसी भारतीय उपराष्ट्रपति की पहली द्विपक्षीय यात्रा) के दौरान श्रीलंका ने IBCA में शामिल होने का निर्णय लिया।",
+            "During VP C.P. Radhakrishnan's historic bilateral visit on 19–20 April 2026, Sri Lanka decided to join the India-led IBCA."
           ]
         },
         {
-          "t": "c",
+          "t": "i",
           "q": [
-            "14–15 मई 2026 को नई दिल्ली में आयोजित ब्रिक्स (BRICS) विदेश मंत्रियों की बैठक के संदर्भ में वर्ष 2026 के लिए भारत की ब्रिक्स अध्यक्षता का थीम क्या है?",
-            "Regarding the BRICS Foreign Ministers’ Meeting in New Delhi (14–15 May 2026), what is the theme of India’s BRICS Chairmanship for 2026?"
+            "19–21 अप्रैल 2026 को भारत की यात्रा पर आए दक्षिण कोरिया के राष्ट्रपति ली जे म्युंग के साथ द्विपक्षीय व्यापार को वर्तमान $27 अरब से बढ़ाकर 2030 तक कितना करने का लक्ष्य रखा गया है?",
+            "During South Korean President Lee Jae-myung's India visit (19–21 April 2026), what bilateral trade target was set for 2030 from the current $27 billion?"
           ],
           "o": [
             [
-              "ग्लोबल साउथ के लिए समावेशी विकास",
-              "Inclusive Growth for the Global South"
+              "$40 अरब",
+              "$40 billion"
             ],
             [
-              "लचीलापन, नवाचार, सहयोग और स्थिरता के लिए निर्माण",
-              "Building for Resilience, Innovation, Cooperation & Sustainability"
+              "$60 अरब",
+              "$60 billion"
             ],
             [
-              "एक पृथ्वी, एक परिवार, एक भविष्य",
-              "One Earth, One Family, One Future"
+              "$45 अरब",
+              "$45 billion"
             ],
             [
-              "न्यायपूर्ण विश्व और सतत ग्रह का निर्माण",
-              "Building a Just World and a Sustainable Planet"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "भारत चौथी बार (2012, 2016, 2021, 2026) ब्रिक्स की मेजबानी कर रहा है, जिसका थीम 'Building for Resilience, Innovation, Cooperation & Sustainability' है।",
-            "India is hosting BRICS for the 4th time with the theme 'Building for Resilience, Innovation, Cooperation & Sustainability'."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "विश्व स्वास्थ्य संगठन (WHO) ने हाल ही में अफ्रीका के किन दो देशों में इबोला वायरस के बढ़ते प्रकोप को सार्वजनिक स्वास्थ्य आपातकाल (PHEIC) घोषित किया है (जिसके कारण भारत-अफ्रीका फोरम शिखर सम्मेलन स्थगित हुआ)?",
-            "WHO recently declared a Public Health Emergency of International Concern (PHEIC) over an Ebola outbreak in which two African nations (leading to postponement of the India-Africa Forum Summit)?"
-          ],
-          "o": [
-            [
-              "नाइजीरिया और घाना",
-              "Nigeria and Ghana"
-            ],
-            [
-              "कांगो और युगांडा",
-              "Congo and Uganda"
-            ],
-            [
-              "केन्या और तंजानिया",
-              "Kenya and Tanzania"
-            ],
-            [
-              "सूडान और इथियोपिया",
-              "Sudan and Ethiopia"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "कांगो और युगांडा में इबोला प्रकोप के कारण WHO ने सार्वजनिक स्वास्थ्य आपातकाल घोषित किया, जिससे नई दिल्ली में प्रस्तावित चौथा भारत-अफ्रीका फोरम शिखर सम्मेलन व पहला IBCA शिखर सम्मेलन स्थगित हो गया।",
-            "Due to Ebola outbreaks in Congo and Uganda, WHO declared a PHEIC, postponing the 4th India-Africa Forum Summit and 1st IBCA Summit."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "हाल ही में किस खाड़ी देश ने 1 मई 2026 से पेट्रोलियम निर्यातक देशों के संगठन (OPEC) से अलग होने की घोषणा की है?",
-            "Which Gulf country recently announced its withdrawal from the Organization of the Petroleum Exporting Countries (OPEC) effective 1 May 2026?"
-          ],
-          "o": [
-            [
-              "कतर (Qatar)",
-              "Qatar"
-            ],
-            [
-              "संयुक्त अरब अमीरात (UAE)",
-              "United Arab Emirates"
-            ],
-            [
-              "कुवैत (Kuwait)",
-              "Kuwait"
-            ],
-            [
-              "इराक (Iraq)",
-              "Iraq"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "UAE ने 1 मई 2026 से ओपेक (स्थापना 1960 बगदाद, मुख्यालय वियना) से अलग होने की घोषणा की है। इससे पूर्व अंगोला ने 2024 में ओपेक छोड़ा था।",
-            "UAE announced exiting OPEC (founded 1960, HQ Vienna) effective 1 May 2026; Angola had left earlier in 2024."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "वर्ष 2025-26 में पिछले 4 वर्षों से शीर्ष पर रहे अमेरिका को पीछे छोड़कर भारत का सबसे बड़ा द्विपक्षीय व्यापारिक साझेदार देश कौन बन गया है?",
-            "Surpassing the USA (which held the top spot for the past 4 years), which country became India’s largest bilateral trading partner in FY 2025-26?"
-          ],
-          "o": [
-            [
-              "संयुक्त अरब अमीरात (UAE)",
-              "United Arab Emirates"
-            ],
-            [
-              "चीन (China)",
-              "China"
-            ],
-            [
-              "रूस (Russia)",
-              "Russia"
-            ],
-            [
-              "सऊदी अरब (Saudi Arabia)",
-              "Saudi Arabia"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "2025-26 में चीन ($151.1 अरब द्विपक्षीय व्यापार, $112.16 अरब व्यापार घाटा) भारत का सबसे बड़ा व्यापारिक साझेदार बना, जबकि अमेरिका ($140.2 अरब व्यापार, +$34.4 अरब व्यापार अधिशेष) दूसरे स्थान पर रहा।",
-            "China ($151.1B trade, $112.16B deficit) became India’s top trade partner in 2025-26, ahead of the USA ($140.2B trade, +$34.4B surplus)."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "खरीफ विपणन सत्र के लिए घोषित न्यूनतम समर्थन मूल्य (MSP) में किस फसल के MSP में सर्वाधिक वृद्धि (₹622/क्विंटल) की गई है तथा धान का वर्तमान MSP कितना हो गया है?",
-            "In the newly announced Kharif MSP, which crop received the highest increase (₹622/quintal), and what is the current MSP of Paddy?"
-          ],
-          "o": [
-            [
-              "मूंगफली · ₹2,350/क्विंटल",
-              "Groundnut · ₹2,350/quintal"
-            ],
-            [
-              "सूरजमुखी · ₹2,441/क्विंटल",
-              "Sunflower · ₹2,441/quintal"
-            ],
-            [
-              "सोयाबीन · ₹2,500/क्विंटल",
-              "Soybean · ₹2,500/quintal"
-            ],
-            [
-              "कपास · ₹2,410/क्विंटल",
-              "Cotton · ₹2,410/quintal"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "सूरजमुखी के MSP में सर्वाधिक ₹622/क्विंटल वृद्धि हुई। धान के MSP में ₹72 वृद्धि के साथ वर्तमान मूल्य ₹2,441/क्विंटल तथा गन्ने का FRP ₹10 वृद्धि के साथ ₹365/क्विंटल हो गया है।",
-            "Sunflower saw the highest MSP hike (₹622/quintal). Paddy MSP rose by ₹72 to ₹2,441/quintal, and Sugarcane FRP rose by ₹10 to ₹365/quintal."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "भारतीय रेलवे द्वारा गठित 18वें रेलवे जोन 'दक्षिण तटीय रेलवे' (South Coast Railway) का मुख्यालय कहाँ स्थित है?",
-            "Where is the headquarters of Indian Railways’ newly operationalised 18th zone, 'South Coast Railway', located?"
-          ],
-          "o": [
-            [
-              "विजयवाड़ा",
-              "Vijayawada"
-            ],
-            [
-              "विशाखापत्तनम",
-              "Visakhapatnam"
-            ],
-            [
-              "भुवनेश्वर",
-              "Bhubaneswar"
-            ],
-            [
-              "तिरुपति",
-              "Tirupati"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "ईस्ट कोस्ट रेलवे और साउथ सेंट्रल रेलवे के कुछ हिस्सों को मिलाकर बनाए गए 18वें जोन 'दक्षिण तटीय रेलवे' का मुख्यालय विशाखापत्तनम में है।",
-            "Carved out of East Coast and South Central Railways, the 18th zone South Coast Railway is headquartered at Visakhapatnam."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "2025-26 के कृषि उत्पादन के अग्रिम अनुमान के अनुसार भारत में कुल खाद्यान्न उत्पादन 376.56 MMT (चावल 154.02 MMT, गेहूँ 120.65 MMT) रहा। कुल खाद्यान्न, चावल और गेहूँ तीनों में अग्रणी राज्य कौन-सा है?",
-            "According to 2025-26 advance estimates (total foodgrains 376.56 MMT), which state ranks 1st in total foodgrains, rice, and wheat production?"
-          ],
-          "o": [
-            [
-              "मध्य प्रदेश",
-              "Madhya Pradesh"
-            ],
-            [
-              "उत्तर प्रदेश",
-              "Uttar Pradesh"
-            ],
-            [
-              "पंजाब",
-              "Punjab"
-            ],
-            [
-              "पश्चिम बंगाल",
-              "West Bengal"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "उत्तर प्रदेश कुल खाद्यान्न, चावल, गेहूँ और गन्ना चारों में प्रथम है। मक्का में मध्य प्रदेश, दाल व तिलहन में राजस्थान, मूँगफली में गुजरात, कपास में महाराष्ट्र तथा जूट में पश्चिम बंगाल प्रथम है।",
-            "Uttar Pradesh leads in total foodgrains, rice, wheat, and sugarcane. MP leads in maize, Rajasthan in pulses/oilseeds, Gujarat in groundnut, Maharashtra in cotton, and WB in jute."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "भारतीय फार्मा कंपनी 'सन फार्मास्युटिकल्स' ने हाल ही में किस अमेरिकी स्वास्थ्य कंपनी का बड़ा विदेशी अधिग्रहण किया है?",
-            "Indian pharma major 'Sun Pharmaceuticals' recently acquired which major US healthcare company?"
-          ],
-          "o": [
-            [
-              "मॉडर्ना (Moderna)",
-              "Moderna"
-            ],
-            [
-              "ऑर्गनॉन (Organon)",
-              "Organon"
-            ],
-            [
-              "मायलन (Mylan)",
-              "Mylan"
-            ],
-            [
-              "एबॉट (Abbott)",
-              "Abbott"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "टाटा स्टील द्वारा 2007 में एंग्लो-डच कंपनी कोरस के अधिग्रहण के बाद सन फार्मास्युटिकल्स ने अमेरिकी स्वास्थ्य कंपनी 'ऑर्गनॉन' (Organon) का बड़ा अधिग्रहण किया है।",
-            "Sun Pharmaceuticals acquired US healthcare firm 'Organon', marking one of India’s largest overseas acquisitions."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "हाल ही में संपन्न प्रमुख नियुक्तियों के संदर्भ में निम्नलिखित में से कौन-सा युग्म सही सुमेलित नहीं है?",
-            "Which of the following pairs regarding recent major appointments is NOT correctly matched?"
-          ],
-          "o": [
-            [
-              "नैस्कॉम (NASSCOM) चेयरमैन — श्रीकांत वेलामकन्नी",
-              "NASSCOM Chairman — Srikanth Velamakanni"
-            ],
-            [
-              "प्रसार भारती अध्यक्ष — प्रसून जोशी",
-              "Prasar Bharati Chairman — Prasoon Joshi"
-            ],
-            [
-              "सेंसर बोर्ड (CBFC) अध्यक्ष — शशि शेखर वेम्पत्ति",
-              "CBFC Chairman — Shashi Shekhar Vempati"
-            ],
-            [
-              "लोक लेखा समिति (PAC) अध्यक्ष — संजय जायसवाल",
-              "Public Accounts Committee Chairman — Sanjay Jaiswal"
+              "$50 अरब",
+              "$50 billion"
             ]
           ],
           "a": 3,
           "x": [
-            "लोक लेखा समिति (PAC) के अध्यक्ष के. सी. वेणुगोपाल (अलाप्पुझा, केरल) हैं, जबकि संजय जायसवाल (प. चंपारण, बिहार) प्राक्कलन समिति (Estimates Committee) के अध्यक्ष और वैजयंत पांडा लोक उपक्रम समिति के अध्यक्ष हैं।",
-            "K. C. Venugopal chairs the Public Accounts Committee (PAC), whereas Sanjay Jaiswal chairs the Estimates Committee and Baijayant Panda chairs the Committee on Public Undertakings."
+            "भारत और दक्षिण कोरिया ने 2009 के CEPA की समीक्षा करते हुए 2030 तक द्विपक्षीय व्यापार $27 अरब से बढ़ाकर $50 अरब करने का लक्ष्य रखा है।",
+            "India and South Korea targeted raising bilateral trade from $27 billion to $50 billion by 2030."
           ]
         },
         {
-          "t": "c",
+          "t": "i",
           "q": [
-            "अंतर्राष्ट्रीय बुकर पुरस्कार 2026 (International Booker Prize) मंदारिन चीनी भाषा के उपन्यास 'ताइवान ट्रैवलॉग' (Taiwan Travelogue) के लिए किस ताइवानी लेखिका को प्रदान किया गया है?",
-            "The International Booker Prize 2026 was awarded to which Taiwanese author for her Mandarin novel 'Taiwan Travelogue' (translated by Lin King)?"
+            "1 जनवरी 2027 से पदभार संभालने वाले 10वें संयुक्त राष्ट्र महासचिव के चुनाव में शामिल 4 उम्मीदवारों में कौन-सा युग्म सही सुमेलित नहीं है?",
+            "Which candidate pair is NOT correctly matched among the 4 contenders for the 10th UN Secretary-General taking office on 1 January 2027?"
           ],
           "o": [
             [
-              "हान कांग",
-              "Han Kang"
+              "रेबेका ग्रिन्सपैन — UNCTAD की महासचिव (कोस्टारिका)",
+              "Rebeca Grynspan — Secretary-General of UNCTAD (Costa Rica)"
             ],
             [
-              "यांग शुआंग-जी",
-              "Yang Shuang-zi"
+              "मैकी साल — केन्या के पूर्व राष्ट्रपति",
+              "Macky Sall — Former President of Kenya"
             ],
             [
-              "बानू मुश्ताक",
-              "Banu Mushtaq"
+              "राफेल ग्रॉसी — IAEA प्रमुख",
+              "Rafael Grossi — Head of IAEA"
             ],
             [
-              "जेनी एर्पेनबेक",
-              "Jenny Erpenbeck"
+              "मिशेल बैचलेट — चिली की पूर्व राष्ट्रपति",
+              "Michelle Bachelet — Former President of Chile"
             ]
           ],
           "a": 1,
           "x": [
-            "ताइवानी लेखिका यांग शुआंग-जी को 'ताइवान ट्रैवलॉग' (अंग्रेजी अनुवाद: लिन किंग) के लिए 2026 का अंतर्राष्ट्रीय बुकर पुरस्कार मिला। 2025 में यह पुरस्कार बानू मुश्ताक को कन्नड़ कृति 'हार्ट लैंप' के लिए मिला था।",
-            "Taiwanese writer Yang Shuang-zi won the 2026 International Booker Prize for 'Taiwan Travelogue' (translated by Lin King)."
+            "मैकी साल सेनेगल (Senegal) के पूर्व राष्ट्रपति एवं अफ्रीकी संघ के पूर्व चेयरमैन हैं, न कि केन्या के।",
+            "Macky Sall is the former President of Senegal and ex-AU Chairperson, not Kenya."
           ]
         },
         {
-          "t": "c",
+          "t": "i",
           "q": [
-            "पुलित्जर पुरस्कार 2026 (Pulitzer Prize) में 'इलस्ट्रेटेड रिपोर्टिंग एंड कमेंट्री' श्रेणी में किन दो भारतीय खोजी पत्रकारों ने पुरस्कार जीता है?",
-            "Which two Indian investigative journalists won the 2026 Pulitzer Prize in the 'Illustrated Reporting and Commentary' category?"
+            "10–12 अप्रैल 2026 को पोर्ट लुइस (मॉरिशस) में आयोजित 9वें हिंद महासागर सम्मेलन (IOC-2026) का मुख्य विषय (Theme) क्या था?",
+            "What was the theme of the 9th Indian Ocean Conference (IOC-2026) held in Port Louis, Mauritius from 10–12 April 2026?"
           ],
           "o": [
             [
-              "रवीश कुमार और बरखा दत्त",
-              "Ravish Kumar and Barkha Dutt"
+              "हिंद महासागर शासन के लिए सामूहिक प्रबंधन",
+              "Collective Stewardship for Indian Ocean Governance"
             ],
             [
-              "आनंद आर. के. और सुपर्ण शर्मा",
-              "Anand R. K. and Suparna Sharma"
+              "स्थिर एवं समृद्ध हिंद महासागर की ओर",
+              "Towards a Stable and Prosperous Indian Ocean"
             ],
             [
-              "दानिश सिद्दीकी और अदनान आबिदी",
-              "Danish Siddiqui and Adnan Abidi"
+              "नीली अर्थव्यवस्था और समुद्री सुरक्षा",
+              "Blue Economy and Maritime Security"
             ],
             [
-              "सिद्धार्थ वरदराजन और करण थापर",
-              "Siddharth Varadarajan and Karan Thapar"
+              "हिंद-प्रशांत में क्षेत्रीय सहयोग",
+              "Regional Cooperation in the Indo-Pacific"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "पोर्ट लुइस (मॉरिशस) में आयोजित 9वें IOC-2026 का विषय 'हिंद महासागर शासन के लिए सामूहिक प्रबंधन' था, जिसमें भारत का प्रतिनिधित्व डॉ. एस. जयशंकर ने किया।",
+            "The theme of the 9th IOC-2026 in Port Louis was 'Collective Stewardship for Indian Ocean Governance', where India was represented by EAM S. Jaishankar."
+          ]
+        },
+        {
+          "t": "i",
+          "q": [
+            "विश्व बैंक समूह के अध्यक्ष अजय बंगा द्वारा प्रारंभ की गई 'वॉटर फॉरवर्ड' (Water Forward) पहल का लक्ष्य वर्ष 2030 तक कितने लोगों की जल सुरक्षा में सुधार लाना है?",
+            "What is the target population for improving water security by 2030 under the 'Water Forward' initiative launched by World Bank President Ajay Banga?"
+          ],
+          "o": [
+            [
+              "60 करोड़ लोग",
+              "600 million people"
+            ],
+            [
+              "1.5 अरब लोग",
+              "1.5 billion people"
+            ],
+            [
+              "40 करोड़ लोग",
+              "400 million people"
+            ],
+            [
+              "1 अरब (100 करोड़) लोग",
+              "1 billion people"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "वॉटर फॉरवर्ड पहल का लक्ष्य 2030 तक 1 अरब लोगों को जल सुरक्षा प्रदान करना है (40 करोड़ विश्व बैंक द्वारा तथा 60 करोड़ साझेदार संस्थानों द्वारा)।",
+            "Water Forward aims to provide water security to 1 billion people by 2030 (400 million by the World Bank and 600 million via partner institutions)."
+          ]
+        },
+        {
+          "t": "i",
+          "q": [
+            "दक्षिण चीन सागर में विवादित किस प्रवाल द्वीप (एटोल) पर संप्रभुता को लेकर चीन और फिलीपींस के बीच हाल ही में पुनः तनाव सुर्खियों में रहा?",
+            "Over which disputed atoll in the South China Sea did sovereignty tensions between China and the Philippines recently make headlines?"
+          ],
+          "o": [
+            [
+              "केशम द्वीप",
+              "Qeshm Island"
+            ],
+            [
+              "स्कारबोरो शोल",
+              "Scarborough Shoal"
+            ],
+            [
+              "कुरील द्वीप",
+              "Kuril Islands"
+            ],
+            [
+              "सेनकाकू द्वीप",
+              "Senkaku Islands"
             ]
           ],
           "a": 1,
           "x": [
-            "भारतीय खोजी पत्रकार आनंद आर. के. और सुपर्ण शर्मा ने पुलित्जर पुरस्कार 2026 जीता। वहीं यूनेस्को का 'गिलर्मो कैनो विश्व प्रेस स्वतंत्रता पुरस्कार 2026' सूडानी पत्रकार संघ को मिला।",
-            "Indian investigative journalists Anand R. K. and Suparna Sharma won the 2026 Pulitzer Prize; UNESCO’s Guillermo Cano Prize went to the Sudanese Journalists Syndicate."
+            "स्कारबोरो शोल दक्षिण चीन सागर का विवादित एटोल है जिस पर चीन और फिलीपींस दोनों दावा करते हैं। केशम द्वीप फारस की खाड़ी (ईरान) का सबसे बड़ा द्वीप है।",
+            "Scarborough Shoal is a disputed atoll in the South China Sea claimed by both China and the Philippines. Qeshm Island belongs to Iran."
           ]
         },
         {
-          "t": "c",
+          "t": "i",
           "q": [
-            "पुस्तक 'घोस्ट आई' (Ghost Eye) तथा 'फोर स्टार्स ऑफ डेस्टिनी' (Four Stars of Destiny) के लेखक क्रमशः कौन हैं?",
-            "Who are the authors of the books 'Ghost Eye' and 'Four Stars of Destiny' respectively?"
+            "10 अप्रैल 2026 को म्यांमार की राजधानी नेप्यीडॉ में म्यांमार के 11वें राष्ट्रपति के रूप में किसने शपथ ली?",
+            "Who was sworn in as the 11th President of Myanmar in Naypyidaw on 10 April 2026?"
           ],
           "o": [
             [
-              "शशि थरूर और जनरल बिपिन रावत",
-              "Shashi Tharoor and Gen. Bipin Rawat"
+              "यू विन मिंट",
+              "U Win Myint"
             ],
             [
-              "अमिताव घोष और जनरल मनोज मुकुंद नरवणे",
-              "Amitav Ghosh and Gen. Manoj Mukund Naravane"
+              "सो विन",
+              "Soe Win"
             ],
             [
-              "विक्रम सेठ और जनरल वी. के. सिंह",
-              "Vikram Seth and Gen. V. K. Singh"
+              "मिन आंग ह्लाइंग",
+              "Min Aung Hlaing"
             ],
             [
-              "रस्किन बॉन्ड और जनरल उपेंद्र द्विवेदी",
-              "Ruskin Bond and Gen. Upendra Dwivedi"
+              "माइंट स्वे",
+              "Myint Swe"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "म्यांमार के सैन्य शासक रहे मिन आंग ह्लाइंग ने 10 अप्रैल 2026 को नेप्यीडॉ में म्यांमार के 11वें राष्ट्रपति के रूप में शपथ ली।",
+            "Former military ruler Min Aung Hlaing took oath as the 11th President of Myanmar in Naypyidaw on 10 April 2026."
+          ]
+        },
+        {
+          "t": "i",
+          "q": [
+            "हाल ही में किस देश ने अपनी रक्षा नीति में ऐतिहासिक बदलाव करते हुए घातक हथियारों के निर्यात पर लागू प्रतिबंध को हटा दिया है?",
+            "Which country recently amended its defence policy to lift its longstanding ban on the export of lethal weapons?"
+          ],
+          "o": [
+            [
+              "दक्षिण कोरिया",
+              "South Korea"
+            ],
+            [
+              "जर्मनी",
+              "Germany"
+            ],
+            [
+              "जापान",
+              "Japan"
+            ],
+            [
+              "स्विट्जरलैंड",
+              "Switzerland"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "जापान ने अपनी रक्षा नीति में परिवर्तन करते हुए घातक हथियारों के निर्यात पर लागू प्रतिबंध हटा दिया है। साथ ही जापान ने AZEC प्लस शिखर सम्मेलन की मेजबानी भी की।",
+            "Japan revised its defence policy to lift the ban on exporting lethal weapons. Japan also hosted the AZEC Plus Summit."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "वित्त वर्ष 2025-26 में भारत के कुल आयात-निर्यात के आँकड़ों के अनुसार वस्तुगत व्यापार घाटा और सेवा व्यापार आधिक्य क्रमशः कितना रहा?",
+            "According to India's trade data for FY 2025-26, what were the merchandise trade deficit and services trade surplus respectively?"
+          ],
+          "o": [
+            [
+              "$310.50 अरब और $198.40 अरब",
+              "$310.50 billion and $198.40 billion"
+            ],
+            [
+              "$330.20 अरब और $213.89 अरब",
+              "$330.20 billion and $213.89 billion"
+            ],
+            [
+              "$441.78 अरब और $418.31 अरब",
+              "$441.78 billion and $418.31 billion"
+            ],
+            [
+              "$213.89 अरब और $330.20 अरब",
+              "$213.89 billion and $330.20 billion"
             ]
           ],
           "a": 1,
           "x": [
-            "'घोस्ट आई' अमिताव घोष ने और 'फोर स्टार्स ऑफ डेस्टिनी' पूर्व सेनाध्यक्ष जनरल मनोज मुकुंद नरवणे ने लिखी है। 'अपनापन: नरेंद्र मोदी संग मेरे अनुभव' शिवराज सिंह चौहान की पुस्तक है।",
-            "Amitav Ghosh authored 'Ghost Eye', Gen. M. M. Naravane wrote 'Four Stars of Destiny', and Shivraj Singh Chouhan wrote 'Apnapan'."
+            "2025-26 में कुल निर्यात $860.09 अरब और कुल आयात $979.40 अरब रहा। इसमें वस्तुगत व्यापार घाटा $330.20 अरब तथा सेवा व्यापार आधिक्य $213.89 अरब रहा।",
+            "In FY 2025-26, total exports were $860.09B and imports $979.40B, with a merchandise trade deficit of $330.20B and services trade surplus of $213.89B."
           ]
         },
         {
-          "t": "c",
+          "t": "e",
           "q": [
-            "हिंद महासागर के 12 मित्र देशों का संयुक्त युद्धाभ्यास 'प्रगति-2026' कहाँ संपन्न हुआ (तथा भारत व कंबोडिया के बीच 'सिनबैक्स' अभ्यास कहाँ हुआ)?",
-            "Where was the 12-nation Indian Ocean joint military exercise 'Pragati-2026' held (and where was the India-Cambodia exercise 'CINBAX' conducted)?"
+            "वित्त वर्ष 2025-26 में भारत का कुल रक्षा निर्यात 62.66% बढ़कर ₹38,424 करोड़ हो गया। इसमें सार्वजनिक क्षेत्र और निजी क्षेत्र की हिस्सेदारी क्रमशः कितनी रही?",
+            "In FY 2025-26, India's defence exports surged 62.66% to ₹38,424 crore. What were the respective shares of the public and private sectors?"
           ],
           "o": [
             [
-              "रानीखेत (उत्तराखंड) और नई दिल्ली",
-              "Ranikhet (Uttarakhand) and New Delhi"
+              "50.00% और 50.00%",
+              "50.00% and 50.00%"
             ],
             [
-              "उमरोई (मेघालय) और कंबोडिया",
-              "Umroi (Meghalaya) and Cambodia"
+              "60.10% और 39.90%",
+              "60.10% and 39.90%"
             ],
             [
-              "जैसलमेर (राजस्थान) और पुणे",
-              "Jaisalmer (Rajasthan) and Pune"
+              "54.84% और 45.16%",
+              "54.84% and 45.16%"
             ],
             [
-              "बकलोह (हिमाचल) और विशाखापत्तनम",
-              "Bakloh (Himachal) and Visakhapatnam"
+              "45.16% और 54.84%",
+              "45.16% and 54.84%"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "₹38,424 करोड़ के कुल रक्षा निर्यात में सार्वजनिक क्षेत्र की हिस्सेदारी 54.84% तथा निजी क्षेत्र की हिस्सेदारी 45.16% रही।",
+            "Out of ₹38,424 crore defence exports, the public sector accounted for 54.84% and the private sector 45.16%."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "RBI की द्विमासिक मौद्रिक नीति समीक्षा में रेपो दर (5.25%) के साथ स्थायी जमा सुविधा (SDF) दर और बैंक दर क्रमशः कितनी निर्धारित है?",
+            "In the RBI's bi-monthly Monetary Policy review, alongside the 5.25% Repo Rate, what are the Standing Deposit Facility (SDF) rate and Bank Rate respectively?"
+          ],
+          "o": [
+            [
+              "4.75% और 5.25%",
+              "4.75% and 5.25%"
+            ],
+            [
+              "5.00% और 5.50%",
+              "5.00% and 5.50%"
+            ],
+            [
+              "3.35% और 5.50%",
+              "3.35% and 5.50%"
+            ],
+            [
+              "5.50% और 5.00%",
+              "5.50% and 5.00%"
             ]
           ],
           "a": 1,
           "x": [
-            "सैन्याभ्यास 'प्रगति-2026' मेघालय के उमरोई में तथा भारत-कंबोडिया का 'सिनबैक्स' (CINBAX) अभ्यास कंबोडिया में संपन्न हुआ। वहीं नेपाल के कामी रीता शेरपा ने 32वीं बार माउंट एवरेस्ट फतह कर विश्व रिकॉर्ड बनाया।",
-            "Exercise Pragati-2026 took place at Umroi (Meghalaya) and CINBAX in Cambodia; Kami Rita Sherpa scaled Mt. Everest for a record 32nd time."
+            "मौद्रिक नीति समीक्षा में रेपो दर 5.25%, SDF दर 5.00%, बैंक दर 5.50% तथा रिवर्स रेपो दर 3.35% रखी गई है। 2026-27 के लिए GDP वृद्धि अनुमान 6.9% है।",
+            "Repo rate is 5.25%, SDF rate 5.00%, Bank rate 5.50%, and Reverse Repo 3.35%, with FY 2026-27 GDP growth projected at 6.9%."
           ]
         },
         {
-          "t": "c",
+          "t": "e",
           "q": [
-            "डेनमार्क में संपन्न बैडमिंटन की प्रतिष्ठित पुरुष टीम चैंपियनशिप 'थॉमस कप 2026' और महिला टीम चैंपियनशिप 'उबेर कप 2026' की विजेता टीमें क्रमशः कौन बनीं?",
-            "Which teams won the men’s 'Thomas Cup 2026' and women’s 'Uber Cup 2026' badminton championships held in Denmark respectively?"
+            "8 अप्रैल 2026 को 11 वर्ष पूर्ण करने वाली 'प्रधानमंत्री मुद्रा योजना' (PMMY) में 2024-25 में जोड़ी गई चौथी श्रेणी 'तरुण प्लस' के तहत कितनी ऋण सीमा निर्धारित है?",
+            "Under 'Tarun Plus', the fourth loan category added in 2024-25 to the 'Pradhan Mantri MUDRA Yojana' (which completed 11 years on 8 April 2026), what is the loan limit?"
           ],
           "o": [
             [
-              "इंडोनेशिया और जापान",
-              "Indonesia and Japan"
+              "₹5 लाख से ₹10 लाख तक",
+              "₹5 lakh to ₹10 lakh"
             ],
             [
-              "चीन और दक्षिण कोरिया",
-              "China and South Korea"
+              "₹15 लाख से ₹25 लाख तक",
+              "₹15 lakh to ₹25 lakh"
             ],
             [
-              "भारत और चीन",
-              "India and China"
+              "₹10 लाख से ₹20 लाख तक",
+              "₹10 lakh to ₹20 lakh"
             ],
             [
-              "डेनमार्क और थाईलैंड",
-              "Denmark and Thailand"
+              "₹10 लाख से ₹15 लाख तक",
+              "₹10 lakh to ₹15 lakh"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "मुद्रा योजना (प्रारंभ 8 अप्रैल 2015) में शिशु (₹50,000 तक), किशोर (₹50,000–₹5 लाख), तरुण (₹5–₹10 लाख) के बाद 'तरुण प्लस' (₹10–₹20 लाख) जोड़ी गई है।",
+            "MUDRA categories are Shishu (up to ₹50k), Kishore (₹50k–₹5L), Tarun (₹5L–₹10L), and Tarun Plus (₹10L–₹20L)."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "पुनर्गठित नीति आयोग में नए उपाध्यक्ष के रूप में किसे नियुक्त किया गया है तथा वर्तमान में इसमें कुल कितने पूर्णकालिक सदस्य हैं?",
+            "Who has been appointed as the new Vice-Chairman of the reconstituted NITI Aayog, and how many full-time members does it currently have?"
+          ],
+          "o": [
+            [
+              "अशोक लाहिड़ी · 4 पूर्णकालिक सदस्य",
+              "Ashok Lahiri · 4 full-time members"
+            ],
+            [
+              "राजीव गौबा · 4 पूर्णकालिक सदस्य",
+              "Rajiv Gauba · 4 full-time members"
+            ],
+            [
+              "सुमन बेरी · 5 पूर्णकालिक सदस्य",
+              "Suman Bery · 5 full-time members"
+            ],
+            [
+              "अशोक लाहिड़ी · 5 पूर्णकालिक सदस्य",
+              "Ashok Lahiri · 5 full-time members"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "अशोक लाहिड़ी को नीति आयोग का नया उपाध्यक्ष बनाया गया है। 4 नए सदस्यों (डॉ. एम. श्रीनिवास, प्रो. अभय करंदिकर, डॉ. के.वी. राजू, प्रो. गोबरधन दास) और राजीव गौबा सहित कुल 5 पूर्णकालिक सदस्य हैं।",
+            "Ashok Lahiri is the new Vice-Chairman, and there are 5 full-time members (Dr. M. Srinivas, Prof. Abhay Karandikar, Dr. K.V. Raju, Prof. Gobardhan Das, and Rajiv Gauba)."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "अंतर्राष्ट्रीय मुद्रा कोष (IMF) की 'वर्ल्ड इकोनॉमिक आउटलुक (WEO) रिपोर्ट 2026' के अनुसार भारत किस देश से पिछड़कर विश्व की छठी सबसे बड़ी अर्थव्यवस्था बन गया है?",
+            "According to the IMF's 'World Economic Outlook (WEO) Report 2026', India slipped behind which country to become the world's 6th largest economy?"
+          ],
+          "o": [
+            [
+              "यूनाइटेड किंगडम (यूके)",
+              "United Kingdom (UK)"
+            ],
+            [
+              "जर्मनी",
+              "Germany"
+            ],
+            [
+              "जापान",
+              "Japan"
+            ],
+            [
+              "फ्रांस",
+              "France"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "WEO 2026 के अनुसार भारत ($4.15 ट्रिलियन) यूके ($4.26 ट्रिलियन) से पिछड़कर छठे स्थान पर आ गया है। शीर्ष 5: अमेरिका, चीन, जर्मनी, जापान और यूके।",
+            "Per WEO 2026, India ($4.15T) slipped behind the UK ($4.26T) to 6th place, behind USA, China, Germany, Japan, and UK."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "27 अप्रैल 2026 को हस्ताक्षरित भारत–न्यूजीलैंड मुक्त व्यापार समझौते (FTA) के संबंध में कौन-सा कथन सही है?",
+            "Which statement is correct regarding the India–New Zealand Free Trade Agreement (FTA) signed on 27 April 2026?"
+          ],
+          "o": [
+            [
+              "भारत के केवल कृषि उत्पादों को न्यूजीलैंड में निःशुल्क प्रवेश मिलेगा",
+              "Only India's agricultural products will get duty-free access to New Zealand"
+            ],
+            [
+              "न्यूजीलैंड अगले 15 वर्षों में भारत में $20 अरब का निवेश करेगा",
+              "New Zealand will invest $20 billion in India over the next 15 years"
+            ],
+            [
+              "भारत ने न्यूजीलैंड को सभी 100% शुल्क श्रेणियों पर टैरिफ में छूट दी है",
+              "India granted tariff concessions to New Zealand across 100% of tariff lines"
+            ],
+            [
+              "यह भारत का 10वाँ मुक्त व्यापार समझौता है",
+              "It is India's 10th Free Trade Agreement"
             ]
           ],
           "a": 1,
           "x": [
-            "थॉमस कप 2026 में चीन ने फ्रांस को हराकर 12वीं बार खिताब जीता, जबकि उबेर कप 2026 में दक्षिण कोरिया ने चीन को हराकर खिताब जीता।",
-            "China defeated France to win its 12th Thomas Cup, while South Korea beat China to claim the Uber Cup 2026."
+            "इस FTA के तहत भारत के सभी उत्पाद न्यूजीलैंड में निःशुल्क निर्यात होंगे, न्यूजीलैंड 15 वर्षों में भारत में $20 अरब निवेश करेगा तथा भारत ने 70.03% शुल्क श्रेणियों पर रियायत दी है।",
+            "Under this FTA, all Indian products get duty-free access to NZ, NZ will invest $20B in 15 years, and India offered concessions on 70.03% tariff lines."
           ]
         },
         {
-          "t": "c",
+          "t": "e",
           "q": [
-            "लेवल-1000 टेनिस टूर्नामेंट में लगातार 5 खिताब जीतने वाले विश्व के पहले पुरुष खिलाड़ी कौन बने हैं, जिन्होंने मई 2026 में मैड्रिड ओपन और इटैलियन ओपन दोनों जीते?",
-            "Who became the first male tennis player in history to win 5 consecutive ATP Masters 1000 titles after clinching both the Madrid Open and Italian Open in May 2026?"
+            "31 मार्च 2026 तक भारत में कुल गैर-जीवाश्म (Non-Fossil) ऊर्जा स्थापित क्षमता 283.46 GW हो गई है। इसमें सौर ऊर्जा और पवन ऊर्जा की हिस्सेदारी क्रमशः कितनी है?",
+            "As of 31 March 2026, India's total non-fossil fuel installed capacity reached 283.46 GW. What are the respective shares of Solar and Wind energy?"
           ],
           "o": [
             [
-              "कार्लोस अल्काराज",
-              "Carlos Alcaraz"
+              "140.50 GW और 62.10 GW",
+              "140.50 GW and 62.10 GW"
             ],
             [
-              "यानिक सिनर",
-              "Jannik Sinner"
+              "150.26 GW और 56.09 GW",
+              "150.26 GW and 56.09 GW"
             ],
             [
-              "अलेक्जेंडर ज्वेरेव",
-              "Alexander Zverev"
+              "155.80 GW और 51.41 GW",
+              "155.80 GW and 51.41 GW"
             ],
             [
-              "नोवाक जोकोविच",
-              "Novak Djokovic"
+              "148.20 GW और 58.30 GW",
+              "148.20 GW and 58.30 GW"
             ]
           ],
           "a": 1,
           "x": [
-            "इटली के यानिक सिनर ने मैड्रिड ओपन और इटैलियन ओपन 2026 जीतकर लगातार 5 मास्टर्स-1000 खिताब जीतने वाले पहले पुरुष खिलाड़ी बनने का रिकॉर्ड बनाया।",
-            "Italy’s Jannik Sinner won both the Madrid Open and Italian Open 2026, becoming the first man to win 5 straight Masters 1000 crowns."
+            "283.46 GW कुल गैर-जीवाश्म क्षमता में सौर ऊर्जा 150.26 GW, पवन ऊर्जा 56.09 GW, वृहद जलविद्युत 51.41 GW, जैव ऊर्जा 11.75 GW, परमाणु 8.78 GW और लघु जलविद्युत 5.17 GW है।",
+            "Out of 283.46 GW, Solar is 150.26 GW, Wind 56.09 GW, Large Hydro 51.41 GW, Bio-power 11.75 GW, Nuclear 8.78 GW, and Small Hydro 5.17 GW."
           ]
         },
         {
-          "t": "c",
+          "t": "e",
           "q": [
-            "किस राज्य सरकार ने ओलंपिक खेलों में स्वर्ण पदक जीतने वाले राज्य के खिलाड़ियों को ₹8 करोड़ की पुरस्कार राशि देने की घोषणा की है?",
-            "Which state government announced a cash reward of ₹8 crore for athletes from the state winning a Gold medal at the Olympic Games?"
+            "कृषि मंत्रालय के अग्रिम अनुमान के अनुसार 2025-26 में भारत का कुल बागवानी उत्पादन (Horticulture Production) कितना अनुमानित है?",
+            "According to the Agriculture Ministry's advance estimates, what is India's estimated total Horticulture Production in 2025-26?"
           ],
           "o": [
             [
-              "हरियाणा",
-              "Haryana"
+              "370.85 मिलियन टन",
+              "370.85 million tonnes"
             ],
             [
-              "पश्चिम बंगाल",
-              "West Bengal"
+              "355.40 मिलियन टन",
+              "355.40 million tonnes"
             ],
             [
-              "ओडिशा",
-              "Odisha"
+              "381.20 मिलियन टन",
+              "381.20 million tonnes"
             ],
             [
-              "महाराष्ट्र",
-              "Maharashtra"
+              "362.15 मिलियन टन",
+              "362.15 million tonnes"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "30.13 मिलियन हेक्टेयर क्षेत्र में कुल बागवानी उत्पादन 370.85 मिलियन टन (फल: 118.68 MT, सब्जी: 217.80 MT) अनुमानित है।",
+            "Total horticulture production is estimated at 370.85 MT over 30.13 million hectares (Fruits: 118.68 MT, Vegetables: 217.80 MT)."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "हाल ही में भारतीय रिजर्व बैंक (RBI) ने किस पेमेंट्स बैंक का बैंकिंग लाइसेंस रद्द कर दिया है?",
+            "Which payments bank's banking licence was recently cancelled by the Reserve Bank of India (RBI)?"
+          ],
+          "o": [
+            [
+              "फिनो पेमेंट्स बैंक",
+              "Fino Payments Bank"
+            ],
+            [
+              "जियो पेमेंट्स बैंक",
+              "Jio Payments Bank"
+            ],
+            [
+              "एयरटेल पेमेंट्स बैंक",
+              "Airtel Payments Bank"
+            ],
+            [
+              "पेटीएम पेमेंट्स बैंक",
+              "Paytm Payments Bank"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "RBI ने पेटीएम पेमेंट्स बैंक (Paytm Payments Bank) का बैंकिंग लाइसेंस रद्द कर दिया है।",
+            "The Reserve Bank of India cancelled the banking licence of Paytm Payments Bank."
+          ]
+        },
+        {
+          "t": "a",
+          "q": [
+            "निम्नलिखित प्रमुख नियुक्तियों और सम्मानों में से कौन-सा युग्म सही सुमेलित नहीं है?",
+            "Which of the following pairs of major appointments and honours is NOT correctly matched?"
+          ],
+          "o": [
+            [
+              "लता दीनानाथ मंगेशकर पुरस्कार (2026) — कैलाश सत्यार्थी",
+              "Lata Deenanath Mangeshkar Award (2026) — Kailash Satyarthi"
+            ],
+            [
+              "संजय खन्ना — BPCL के नए प्रबंध निदेशक (MD)",
+              "Sanjay Khanna — New MD of BPCL"
+            ],
+            [
+              "अनंत स्वरूप — फिक्की (FICCI) के नए महासचिव",
+              "Anant Swarup — New Secretary General of FICCI"
+            ],
+            [
+              "एबेल पुरस्कार 2026 (गणित) — स्मिलजान रेडिक",
+              "Abel Prize 2026 (Mathematics) — Smiljan Radic"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "गणित का एबेल पुरस्कार 2026 गर्ड फॉल्टिंग्स (Gerd Faltings) को मिला है, जबकि चिली के स्मिलजान रेडिक को वास्तुकला का प्रिट्ज़कर पुरस्कार 2026 मिला है।",
+            "Gerd Faltings won the 2026 Abel Prize in Mathematics, whereas Chilean architect Smiljan Radic won the 2026 Pritzker Architecture Prize."
+          ]
+        },
+        {
+          "t": "a",
+          "q": [
+            "विजडन क्रिकेट सम्मान (2026) के तहत विश्व की सर्वश्रेष्ठ महिला क्रिकेटर और विश्व के अग्रणी टी-20 क्रिकेटर (Leading T20 Cricketer) क्रमशः किसे चुना गया है?",
+            "Under the Wisden Cricketers' Almanack honours (2026), who were named Leading Woman Cricketer in the World and Leading T20 Cricketer respectively?"
+          ],
+          "o": [
+            [
+              "हरमनप्रीत कौर और शुभमन गिल",
+              "Harmanpreet Kaur and Shubman Gill"
+            ],
+            [
+              "दीप्ति शर्मा और शुभमन गिल",
+              "Deepti Sharma and Shubman Gill"
+            ],
+            [
+              "स्मृति मंधाना और सूर्यकुमार यादव",
+              "Smriti Mandhana and Suryakumar Yadav"
+            ],
+            [
+              "दीप्ति शर्मा और अभिषेक शर्मा",
+              "Deepti Sharma and Abhishek Sharma"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "विजडन 2026 में दीप्ति शर्मा सर्वश्रेष्ठ महिला क्रिकेटर, अभिषेक शर्मा लीडिंग टी-20 क्रिकेटर, मिशेल स्टार्क सर्वश्रेष्ठ पुरुष क्रिकेटर तथा शुभमन गिल विजडन ट्रॉफी विजेता बने।",
+            "Wisden 2026 named Deepti Sharma (Leading Woman), Abhishek Sharma (Leading T20), Mitchell Starc (Leading Man), and Shubman Gill (Wisden Trophy)."
+          ]
+        },
+        {
+          "t": "a",
+          "q": [
+            "साहित्य अकादमी द्वारा साहित्य के क्षेत्र में उत्कृष्ट योगदान के लिए महत्तर सदस्यता (Fellowship) से सम्मानित 3 साहित्यकारों में कौन शामिल नहीं है?",
+            "Who among the following is NOT one of the 3 writers conferred with the Sahitya Akademi Fellowship?"
+          ],
+          "o": [
+            [
+              "प्रतिभा राय (ओडिया)",
+              "Pratibha Ray (Odia)"
+            ],
+            [
+              "लक्ष्मी खिलानी (सिंधी)",
+              "Lachhman Khilani (Sindhi)"
+            ],
+            [
+              "सुधा मूर्ति (कन्नड़)",
+              "Sudha Murty (Kannada)"
+            ],
+            [
+              "अब्दुल समद (उर्दू)",
+              "Abdul Samad (Urdu)"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "साहित्य अकादमी ने प्रतिभा राय (ओडिया), लक्ष्मी खिलानी (सिंधी) और अब्दुल समद (उर्दू) को महत्तर सदस्यता दी है। सुधा मूर्ति की पुस्तक 'Tides of Time' चर्चा में रही।",
+            "Sahitya Akademi conferred Fellowship on Pratibha Ray, Lachhman Khilani, and Abdul Samad. Sudha Murty authored 'Tides of Time'."
+          ]
+        },
+        {
+          "t": "a",
+          "q": [
+            "हाल ही में 92 वर्ष की आयु में निधन हुईं महान पार्श्व गायिका आशा भोंसले को दादा साहब फाल्के पुरस्कार और पद्म विभूषण क्रमशः किस वर्ष प्रदान किया गया था?",
+            "In which years was legendary playback singer Asha Bhosle, who recently passed away at age 92, awarded the Dadasaheb Phalke Award and Padma Vibhushan respectively?"
+          ],
+          "o": [
+            [
+              "2002 और 2010",
+              "2002 and 2010"
+            ],
+            [
+              "2001 और 2008",
+              "2001 and 2008"
+            ],
+            [
+              "2000 और 2008",
+              "2000 and 2008"
+            ],
+            [
+              "2008 और 2001",
+              "2008 and 2001"
             ]
           ],
           "a": 1,
           "x": [
-            "पश्चिम बंगाल सरकार ने ओलंपिक स्वर्ण पदक विजेताओं को ₹8 करोड़ देने की घोषणा की है। वहीं इंग्लैंड की पूर्व विकेटकीपर सारा टेलर पुरुषों के अंतर्राष्ट्रीय टेस्ट मैच में फील्डिंग कोच बनने वाली पहली महिला बनी हैं।",
-            "West Bengal announced ₹8 crore for Olympic gold medallists; former England keeper Sarah Taylor became the first woman fielding coach in men’s Test cricket."
+            "आशा भोंसले को वर्ष 2001 में दादा साहब फाल्के पुरस्कार तथा वर्ष 2008 में पद्म विभूषण से सम्मानित किया गया था।",
+            "Asha Bhosle received the Dadasaheb Phalke Award in 2001 and the Padma Vibhushan in 2008."
           ]
         },
         {
-          "t": "c",
+          "t": "a",
           "q": [
-            "भारत में मंत्रिमंडल स्तर पर समर्पित आर्टिफिशियल इंटेलिजेंस (AI) पोर्टफोलियो बनाने वाला देश का पहला राज्य कौन बना है?",
-            "Which state has become the first in India to create a dedicated cabinet-level Artificial Intelligence (AI) portfolio?"
+            "नीलामी में ₹167.20 करोड़ में बिकी आधुनिक भारतीय कला की अब तक की सबसे महंगी कृति 'यशोदा और कृष्ण' किस प्रख्यात चित्रकार की ऑयल पेंटिंग है?",
+            "'Yashoda and Krishna', which sold for ₹167.20 crore at auction to become the most expensive work of modern Indian art, is an oil painting by which renowned artist?"
           ],
           "o": [
             [
-              "कर्नाटक",
-              "Karnataka"
+              "राजा रवि वर्मा",
+              "Raja Ravi Varma"
             ],
+            [
+              "अवनींद्रनाथ टैगोर",
+              "Abanindranath Tagore"
+            ],
+            [
+              "अमृता शेरगिल",
+              "Amrita Sher-Gil"
+            ],
+            [
+              "एम.एफ. हुसैन",
+              "M.F. Husain"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "मुंबई में हुई नीलामी में राजा रवि वर्मा की ऑयल पेंटिंग 'यशोदा और कृष्ण' ₹167.20 करोड़ में बिकी।",
+            "Raja Ravi Varma's oil painting 'Yashoda and Krishna' sold for ₹167.20 crore at an auction in Mumbai."
+          ]
+        },
+        {
+          "t": "s",
+          "q": [
+            "छत्तीसगढ़ में आयोजित पहले 'खेलो इंडिया ट्राइबल गेम्स' (शुभंकर: मौखीर) में पदक तालिका में शीर्ष स्थान किस राज्य ने प्राप्त किया?",
+            "Which state topped the medal tally at the inaugural 'Khelo India Tribal Games' (Mascot: Maukhir) held in Chhattisgarh?"
+          ],
+          "o": [
+            [
+              "झारखंड (35 पदक — 16 स्वर्ण)",
+              "Jharkhand (35 medals — 16 Gold)"
+            ],
+            [
+              "छत्तीसगढ़ (42 पदक — 15 स्वर्ण)",
+              "Chhattisgarh (42 medals — 15 Gold)"
+            ],
+            [
+              "ओडिशा (57 पदक)",
+              "Odisha (57 medals)"
+            ],
+            [
+              "कर्नाटक (38 पदक — 23 स्वर्ण)",
+              "Karnataka (38 medals — 23 Gold)"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "सर्वाधिक 23 स्वर्ण (कुल 38 पदक: 23+8+7) जीतकर कर्नाटक प्रथम स्थान पर रहा, जबकि ओडिशा 57 पदकों (21+15+21) के साथ दूसरे और झारखंड (35 पदक) तीसरे स्थान पर रहा।",
+            "Karnataka topped the table with 23 Gold (38 total: 23+8+7), ahead of Odisha (57 total: 21+15+21) and Jharkhand (35 total)."
+          ]
+        },
+        {
+          "t": "s",
+          "q": [
+            "साइप्रस में आयोजित फिडे (FIDE) कैंडिडेट्स टूर्नामेंट जीतने वाली भारत की पहली महिला खिलाड़ी कौन बनी हैं?",
+            "Who became the first Indian woman player to win the FIDE Candidates Tournament held in Cyprus?"
+          ],
+          "o": [
+            [
+              "हरिका द्रोणावल्ली",
+              "Harika Dronavalli"
+            ],
+            [
+              "कोनेरू हम्पी",
+              "Koneru Humpy"
+            ],
+            [
+              "वैशाली रमेशबाबू",
+              "Vaishali Rameshbabu"
+            ],
+            [
+              "दिव्या देशमुख",
+              "Divya Deshmukh"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "चेन्नई की 25 वर्षीय ग्रैंडमास्टर वैशाली रमेशबाबू साइप्रस में आयोजित फिडे कैंडिडेट्स टूर्नामेंट जीतने वाली भारत की पहली खिलाड़ी बनीं।",
+            "Chennai's 25-year-old GM Vaishali Rameshbabu became the first Indian to win the FIDE Candidates Tournament in Cyprus."
+          ]
+        },
+        {
+          "t": "s",
+          "q": [
+            "बैंकॉक में संपन्न विश्व पैरा तीरंदाजी चैंपियनशिप (2026) में भारत ने कुल कितने पदक जीतकर पहला स्थान प्राप्त किया?",
+            "How many total medals did India win to finish 1st at the World Para Archery Championships (2026) held in Bangkok?"
+          ],
+          "o": [
+            [
+              "14 पदक (6 स्वर्ण, 5 रजत, 3 कांस्य)",
+              "14 medals (6 Gold, 5 Silver, 3 Bronze)"
+            ],
+            [
+              "18 पदक (8 स्वर्ण, 6 रजत, 4 कांस्य)",
+              "18 medals (8 Gold, 6 Silver, 4 Bronze)"
+            ],
+            [
+              "12 पदक (5 स्वर्ण, 4 रजत, 3 कांस्य)",
+              "12 medals (5 Gold, 4 Silver, 3 Bronze)"
+            ],
+            [
+              "16 पदक (7 स्वर्ण, 5 रजत, 4 कांस्य)",
+              "16 medals (7 Gold, 5 Silver, 4 Bronze)"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "भारत ने 7 स्वर्ण, 5 रजत और 4 कांस्य सहित कुल 16 पदक जीतकर शीर्ष स्थान हासिल किया (दक्षिण कोरिया 7 पदकों के साथ दूसरे स्थान पर रहा)।",
+            "India topped the tally with 16 medals (7 Gold, 5 Silver, 4 Bronze), ahead of South Korea (7 medals)."
+          ]
+        },
+        {
+          "t": "s",
+          "q": [
+            "हाल ही में चीन में आयोजित हाफ मैराथन दौड़ में किस मानवाकार (Humanoid) रोबोट ने 21 किमी की दूरी 50.26 मिनट में पूरी कर मानव विश्व रिकॉर्ड को तोड़ा?",
+            "Which humanoid robot recently broke the human world record in a half marathon in China by completing 21 km in 50.26 minutes?"
+          ],
+          "o": [
+            [
+              "एटलस (Atlas)",
+              "Atlas"
+            ],
+            [
+              "ऑप्टिमस (Optimus)",
+              "Optimus"
+            ],
+            [
+              "तिएनगोंग (Tiangong)",
+              "Tiangong"
+            ],
+            [
+              "लाइटनिंग (Lightning)",
+              "Lightning"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "चीन में आयोजित हाफ मैराथन में 'लाइटनिंग' नामक मानवाकार रोबोट ने 21 किमी की दौड़ 50.26 मिनट में पूरी कर मानव विश्व रिकॉर्ड तोड़ दिया।",
+            "A humanoid robot named 'Lightning' completed the 21 km half marathon in China in 50.26 minutes, breaking the human world record."
+          ]
+        },
+        {
+          "t": "s",
+          "q": [
+            "मियामी ओपन टेनिस 2026 के पुरुष एकल और महिला एकल खिताब क्रमशः किन खिलाड़ियों ने जीते?",
+            "Which players won the Men's Singles and Women's Singles titles respectively at the Miami Open Tennis 2026?"
+          ],
+          "o": [
+            [
+              "यानिक सिनर और आर्यना सबालेंका",
+              "Jannik Sinner and Aryna Sabalenka"
+            ],
+            [
+              "कार्लोस अल्काराज और इगा स्वियातेक",
+              "Carlos Alcaraz and Iga Świątek"
+            ],
+            [
+              "यानिक सिनर और कोको गॉफ",
+              "Jannik Sinner and Coco Gauff"
+            ],
+            [
+              "अलेक्जेंडर ज्वेरेव और कोको गॉफ",
+              "Alexander Zverev and Coco Gauff"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "मियामी ओपन 2026 में इटली के यानिक सिनर ने पुरुष एकल और बेलारूस की आर्यना सबालेंका ने महिला एकल का खिताब जीता।",
+            "Jannik Sinner (Italy) won Men's Singles and Aryna Sabalenka (Belarus) won Women's Singles at Miami Open 2026."
+          ]
+        },
+        {
+          "t": "t",
+          "q": [
+            "कलपक्कम स्थित फास्ट ब्रीडर रिएक्टर (PFBR) द्वारा 'क्रिटिकैलिटी' हासिल करना भारत के तीन-चरणीय परमाणु कार्यक्रम के किस चरण की शुरुआत है, तथा इस रिएक्टर में मुख्य ईंधन क्या है?",
+            "Achieving 'criticality' by Kalpakkam's Fast Breeder Reactor marks the start of which stage of India's three-stage nuclear programme, and what fuel does it use?"
+          ],
+          "o": [
+            [
+              "तृतीय चरण · थोरियम",
+              "Third Stage · Thorium"
+            ],
+            [
+              "द्वितीय चरण · समृद्ध यूरेनियम",
+              "Second Stage · Enriched Uranium"
+            ],
+            [
+              "द्वितीय चरण · प्लूटोनियम",
+              "Second Stage · Plutonium"
+            ],
+            [
+              "प्रथम चरण · प्राकृतिक यूरेनियम",
+              "First Stage · Natural Uranium"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "यह भारत के तीन-चरणीय परमाणु कार्यक्रम के द्वितीय चरण (प्लूटोनियम आधारित) की शुरुआत है। रूस के बाद भारत यह सफलता पाने वाला दूसरा देश बना।",
+            "It marks the beginning of the Second Stage (Plutonium-based) of India's three-stage nuclear programme; India is the second country after Russia to achieve this."
+          ]
+        },
+        {
+          "t": "t",
+          "q": [
+            "भारत की पहली स्वदेशी क्वांटम कंप्यूटिंग परीक्षण सुविधा का शुभारंभ कहाँ किया गया है, तथा राष्ट्रीय क्वांटम मिशन की कुल बजट राशि कितनी है?",
+            "Where has India's first indigenous quantum computing testbed facility been launched, and what is the total outlay of the National Quantum Mission?"
+          ],
+          "o": [
+            [
+              "IIT मद्रास · ₹5,000 करोड़",
+              "IIT Madras · ₹5,000 crore"
+            ],
+            [
+              "IISc बेंगलुरु · ₹6,003.65 करोड़",
+              "IISc Bengaluru · ₹6,003.65 crore"
+            ],
+            [
+              "IIIT हैदराबाद · ₹8,000 करोड़",
+              "IIIT Hyderabad · ₹8,000 crore"
+            ],
+            [
+              "SRM विश्वविद्यालय, अमरावती · ₹6,003.65 करोड़",
+              "SRM University, Amaravati · ₹6,003.65 crore"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "आंध्र प्रदेश के अमरावती स्थित SRM विश्वविद्यालय में पहली स्वदेशी क्वांटम कंप्यूटिंग परीक्षण सुविधा शुरू हुई। राष्ट्रीय क्वांटम मिशन (2023-24 से 2030-31) का बजट ₹6,003.65 करोड़ है।",
+            "Launched at SRM University, Amaravati (AP). The National Quantum Mission (2023-24 to 2030-31) has an outlay of ₹6,003.65 crore."
+          ]
+        },
+        {
+          "t": "t",
+          "q": [
+            "मॉन्ट्रियल प्रोटोकॉल के किगाली संशोधन के प्रति अपनी प्रतिबद्धता के तहत भारत सरकार ने राज्यों को किस तिथि के बाद HFC उत्पादन संयंत्रों को पर्यावरणीय मंजूरी न देने का आदेश दिया है?",
+            "Under its commitment to the Kigali Amendment to the Montreal Protocol, after which date has the Government of India ordered states not to grant environmental clearance to new HFC production plants?"
+          ],
+          "o": [
+            [
+              "31 दिसंबर 2030",
+              "31 December 2030"
+            ],
+            [
+              "31 दिसंबर 2027",
+              "31 December 2027"
+            ],
+            [
+              "31 मार्च 2027",
+              "31 March 2027"
+            ],
+            [
+              "1 जनवरी 2028",
+              "1 January 2028"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "भारत सरकार ने 31 दिसंबर 2027 के बाद HFC (हाइड्रोफ्लोरोकार्बन) उत्पादन संयंत्रों को पर्यावरणीय मंजूरी न देने का आदेश दिया है। किगाली संशोधन का लक्ष्य 2040 के दशक के अंत तक HFC उपयोग 80-85% कम करना है।",
+            "The Government barred environmental clearances for HFC plants after 31 December 2027, aligning with the Kigali Amendment target of 80–85% HFC reduction by the late 2040s."
+          ]
+        },
+        {
+          "t": "t",
+          "q": [
+            "स्कॉटलैंड के एडिनबर्ग विश्वविद्यालय के शोधकर्ताओं ने किस जीवाणु का उपयोग कर प्लास्टिक कचरे को पार्किंसंस रोग की दवा 'एल-डोपा' (L-DOPA) में परिवर्तित किया है?",
+            "Researchers at the University of Edinburgh (Scotland) used which bacterium to convert plastic waste into the Parkinson's disease drug 'L-DOPA'?"
+          ],
+          "o": [
+            [
+              "स्यूडोमोनास पुटिडा",
+              "Pseudomonas putida"
+            ],
+            [
+              "बैसिलस सबटिलिस",
+              "Bacillus subtilis"
+            ],
+            [
+              "ई. कोलाई (E. coli)",
+              "E. coli"
+            ],
+            [
+              "लैक्टोबैसिलस",
+              "Lactobacillus"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "एडिनबर्ग विश्वविद्यालय के वैज्ञानिकों ने ई. कोलाई (E. coli) बैक्टीरिया का उपयोग करके प्लास्टिक कचरे को पार्किंसंस रोग की दवा L-DOPA में बदला है।",
+            "Researchers at the University of Edinburgh used E. coli bacteria to convert plastic waste into L-DOPA."
+          ]
+        },
+        {
+          "t": "t",
+          "q": [
+            "हाल ही में चर्चा में रहे नैनो डिवाइस 'मेमरिस्टर' (Memristor) तथा अमेरिकी रक्षा विभाग के 'प्रोजेक्ट मेवेन' के संदर्भ में कौन-सा युग्म सही है?",
+            "Which pair is correct regarding the nano-device 'Memristor' and the US Defense Department's 'Project Maven'?"
+          ],
+          "o": [
+            [
+              "मेमरिस्टर: सामान्य उपकरणों से 10 लाख गुना कम विद्युत प्रवाह पर कार्य · प्रोजेक्ट मेवेन: ड्रोन तस्वीरों/वीडियो के विश्लेषण हेतु AI प्रोग्राम",
+              "Memristor: Operates at 1 million times less current than standard devices · Project Maven: AI programme for analysing drone imagery/video"
+            ],
+            [
+              "मेमरिस्टर: क्वांटम सेंसर · प्रोजेक्ट मेवेन: परमाणु पनडुब्बी कार्यक्रम",
+              "Memristor: Quantum sensor · Project Maven: Nuclear submarine programme"
+            ],
+            [
+              "मेमरिस्टर: सुपरकंप्यूटर चिप · प्रोजेक्ट मेवेन: मंगल ग्रह का रोवर मिशन",
+              "Memristor: Supercomputer chip · Project Maven: Mars rover mission"
+            ],
+            [
+              "मेमरिस्टर: सौर सेल · प्रोजेक्ट मेवेन: हाइपरसोनिक मिसाइल प्रणाली",
+              "Memristor: Solar cell · Project Maven: Hypersonic missile system"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "मेमरिस्टर (Memory + Resistor) सामान्य उपकरणों से लगभग 10 लाख गुना कम विद्युत प्रवाह पर काम करता है, जबकि प्रोजेक्ट मेवेन ड्रोन फुटेज विश्लेषण का अमेरिकी AI कार्यक्रम है।",
+            "Memristor operates at ~1 million times lower current than standard devices, while Project Maven is a US AI programme analysing drone imagery."
+          ]
+        },
+        {
+          "t": "t",
+          "q": [
+            "गगनयान मिशन के अंतर्गत अंतरिक्ष यात्रियों की टीम के व्यवहार और मानसिक-शारीरिक प्रतिक्रिया के आकलन हेतु ISRO और वायुसेना द्वारा लेह में शुरू किए गए अध्ययन का नाम क्या है?",
+            "What is the name of the team-behaviour and psychophysiological study launched by ISRO and IAF in Leh for Gaganyaan astronauts?"
+          ],
+          "o": [
+            [
+              "मिशन संवेदना (SAMVEDNA)",
+              "Mission SAMVEDNA"
+            ],
+            [
+              "मिशन मित्रा (MITRA)",
+              "Mission MITRA"
+            ],
+            [
+              "मिशन सक्षम (SAKSHAM)",
+              "Mission SAKSHAM"
+            ],
+            [
+              "मिशन अंतरा (ANTARA)",
+              "Mission ANTARA"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "ISRO और भारतीय वायुसेना के एयरोस्पेस मेडिसिन संस्थान (IAM) ने लेह में 'मिशन मित्रा' (MITRA - Mapping of Interoperable Traits Response Assessment) शुरू किया है।",
+            "ISRO and IAF's Institute of Aerospace Medicine (IAM) initiated Mission MITRA in Leh to assess astronaut team performance."
+          ]
+        },
+        {
+          "t": "v",
+          "q": [
+            "भारत-नॉर्वे एकीकृत महासागर पहल के अंतर्गत 'समुद्री स्थानिक योजना' (Marine Spatial Planning) लागू करने वाला भारत का पहला राज्य कौन बना है?",
+            "Which became the first state in India to implement 'Marine Spatial Planning' under the India–Norway Integrated Ocean Initiative?"
+          ],
+          "o": [
             [
               "केरल",
               "Kerala"
@@ -13058,374 +13324,108 @@
               "Tamil Nadu"
             ],
             [
-              "तेलंगाना",
-              "Telangana"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "केरल उद्योग एवं वाणिज्य विभाग के अंतर्गत मंत्रिमंडल स्तर पर समर्पित AI पोर्टफोलियो बनाने वाला देश का पहला राज्य बना है। वहीं दक्षिण कोरिया के जोग्येसा मंदिर में मानवरूपी रोबोट भिक्षु 'गाबी' का अनावरण हुआ।",
-            "Kerala became the first state with a dedicated cabinet-level AI portfolio; South Korea unveiled humanoid robot monk 'Gabi' at Jogyesa Temple."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "हैदराबाद स्थित किस स्टार्टअप ने भारत की रक्षा आपूर्ति श्रृंखला को आत्मनिर्भर बनाने हेतु ड्रोन के लिए भारत का पहला जर्मेनियम-मुक्त थर्मल इमेजिंग पेलोड विकसित किया है?",
-            "Which Hyderabad-based startup developed India’s first Germanium-free thermal imaging payload for drones to boost defence self-reliance?"
-          ],
-          "o": [
-            [
-              "स्काईरूट एयरोस्पेस",
-              "Skyroot Aerospace"
-            ],
-            [
-              "इऑनस्पेस लैब्स",
-              "EonSpace Labs"
-            ],
-            [
-              "गरुड़ एयरोस्पेस",
-              "Garuda Aerospace"
-            ],
-            [
-              "आइडियाफोर्ज",
-              "ideaForge"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "हैदराबाद के स्टार्टअप 'इऑनस्पेस लैब्स' ने भारत का पहला जर्मेनियम-मुक्त थर्मल इमेजिंग पेलोड विकसित किया है। वहीं सामाजिक न्याय मंत्रालय ने वरिष्ठ नागरिकों हेतु 'जीवन ऐप' और 'शतायु डैशबोर्ड' जारी किया।",
-            "Hyderabad startup EonSpace Labs built India’s first Germanium-free thermal imaging payload; Ministry of Social Justice launched 'Jeevan App' and 'Shatayu Dashboard'."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "संयुक्त राष्ट्र की 'ग्लोबल फॉरेस्ट गोल्स रिपोर्ट 2026' के अनुसार 2015 से 2025 के बीच वैश्विक वन क्षेत्र 4.18 अरब हेक्टेयर से घटकर कितना रह गया है (तथा COP-31 नवंबर 2026 में कहाँ होगा)?",
-            "According to the UN 'Global Forest Goals Report 2026', global forest area declined from 4.18 billion hectares to what figure during 2015–2025 (and where will COP-31 be held in Nov 2026)?"
-          ],
-          "o": [
-            [
-              "4.10 अरब हेक्टेयर · बाकू (अजरबैजान)",
-              "4.10 billion ha · Baku (Azerbaijan)"
-            ],
-            [
-              "4.14 अरब हेक्टेयर · अंताल्या (तुर्किये)",
-              "4.14 billion ha · Antalya (Türkiye)"
-            ],
-            [
-              "4.05 अरब हेक्टेयर · बेलेम (ब्राजील)",
-              "4.05 billion ha · Belém (Brazil)"
-            ],
-            [
-              "4.16 अरब हेक्टेयर · दुबई (यूएई)",
-              "4.16 billion ha · Dubai (UAE)"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "2015–25 के दशक में वैश्विक वन क्षेत्र 4.18 से घटकर 4.14 अरब हेक्टेयर (कुल भूभाग का 32%) रह गया, जिसमें सर्वाधिक गिरावट दक्षिण अमेरिका में हुई। COP-31 (9–20 नवंबर 2026) अंताल्या (तुर्किये) में आयोजित होगा।",
-            "Global forest cover fell from 4.18B to 4.14B hectares (32% of land area), with steepest loss in South America; COP-31 will be held in Antalya, Türkiye."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "ग्राम स्तर पर जलवायु कार्य योजना (Village-level Climate Action Plan) लाने वाला भारत का पहला राज्य कौन बना है (तथा 'कीवी मिशन' किस राज्य में शुरू हुआ)?",
-            "Which state became the first in India to introduce a village-level climate action plan (and in which state was the 'Kiwi Mission' launched)?"
-          ],
-          "o": [
-            [
-              "केरल और सिक्किम",
-              "Kerala and Sikkim"
-            ],
-            [
-              "कर्नाटक और अरुणाचल प्रदेश",
-              "Karnataka and Arunachal Pradesh"
-            ],
-            [
-              "हिमाचल प्रदेश और उत्तराखंड",
-              "Himachal Pradesh and Uttarakhand"
-            ],
-            [
-              "महाराष्ट्र और असम",
-              "Maharashtra and Assam"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "कर्नाटक ग्राम स्तर पर जलवायु कार्य योजना लाने वाला पहला राज्य बना है, जबकि केंद्रीय मंत्री ज्योतिरादित्य सिंधिया ने अरुणाचल प्रदेश में क्लस्टर-आधारित 'कीवी मिशन' प्रारंभ किया।",
-            "Karnataka became the first state with a village-level climate action plan, while Union Minister Jyotiraditya Scindia launched the Kiwi Mission in Arunachal Pradesh."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "उच्चतम न्यायालय ने झारखंड सरकार को एशिया के सबसे बड़े साल/वर्षा वन क्षेत्र 'सारंडा वन' को वन्यजीव अभयारण्य अधिसूचित करने का निर्देश दिया है। इसके अलावा हाल ही में चर्चा में रहा 'बरडा वन्यजीव अभयारण्य' किस राज्य में है?",
-            "The Supreme Court directed Jharkhand to notify 'Saranda Forest' as a wildlife sanctuary. In which state is 'Barda Wildlife Sanctuary', also recently in the news, located?"
-          ],
-          "o": [
-            [
-              "महाराष्ट्र",
-              "Maharashtra"
-            ],
-            [
               "गुजरात",
               "Gujarat"
+            ],
+            [
+              "ओडिशा",
+              "Odisha"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "पुडुचेरी और लक्षद्वीप में पायलट प्रोजेक्ट के बाद ओडिशा समुद्री स्थानिक योजना लागू करने वाला भारत का पहला राज्य बना है।",
+            "Following pilot projects in Puducherry and Lakshadweep, Odisha became the first state in India to implement Marine Spatial Planning."
+          ]
+        },
+        {
+          "t": "v",
+          "q": [
+            "भारत के नए जलवायु लक्ष्यों (2031–35) के अंतर्गत कुल विद्युत उत्पादन में गैर-जीवाश्म विद्युत क्षमता और कार्बन उत्सर्जन तीव्रता में कमी का लक्ष्य क्रमशः कितना है?",
+            "Under India's new climate targets (2031–35), what are the targets for non-fossil electricity capacity share and reduction in carbon emission intensity respectively?"
+          ],
+          "o": [
+            [
+              "65% और 50%",
+              "65% and 50%"
+            ],
+            [
+              "50% और 45%",
+              "50% and 45%"
+            ],
+            [
+              "60% और 47%",
+              "60% and 47%"
+            ],
+            [
+              "55% और 40%",
+              "55% and 40%"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "भारत के नए जलवायु लक्ष्यों (2031–35) के तहत गैर-जीवाश्म विद्युत क्षमता बढ़ाकर 60% करने तथा 2035 तक कार्बन उत्सर्जन तीव्रता में 47% कमी का लक्ष्य रखा गया है।",
+            "India's 2031–35 climate goals target increasing non-fossil power capacity to 60% and cutting carbon emission intensity by 47% by 2035."
+          ]
+        },
+        {
+          "t": "v",
+          "q": [
+            "'स्टेट ऑफ इंडियाज़ बैट्स (SoIBats) 2024–25' रिपोर्ट के अनुसार भारत के किस राज्य में चमगादड़ों की प्रजातियों की विविधता सर्वाधिक (68 प्रजातियाँ) दर्ज की गई है?",
+            "According to the 'State of India's Bats (SoIBats) 2024–25' report, which Indian state recorded the highest diversity of bat species (68 species)?"
+          ],
+          "o": [
+            [
+              "पश्चिम बंगाल",
+              "West Bengal"
+            ],
+            [
+              "केरल",
+              "Kerala"
             ],
             [
               "उत्तराखंड",
               "Uttarakhand"
             ],
             [
-              "केरल",
-              "Kerala"
+              "मेघालय",
+              "Meghalaya"
             ]
           ],
-          "a": 1,
+          "a": 0,
           "x": [
-            "बरडा वन्यजीव अभयारण्य गुजरात में है। अन्य प्रमुख अभयारण्य: चपराला व ताडोबा-अंधारी (महाराष्ट्र), बिनसर (उत्तराखंड), टोलपेटी (केरल), डी'एरिंग मेमोरियल (अरुणाचल प्रदेश) और ग्रेट हिमालयन (हिमाचल प्रदेश)।",
-            "Barda WLS is in Gujarat; Chaprala & Tadoba-Andhari (Maharashtra), Binsar (Uttarakhand), Tholpetty (Kerala), D'Ering Memorial (Arunachal), Great Himalayan (HP)."
+            "भारत में कुल 135 चमगादड़ प्रजातियों में से सर्वाधिक 68 प्रजातियाँ पश्चिम बंगाल में और दूसरे स्थान पर 66 प्रजातियाँ मेघालय में पाई जाती हैं।",
+            "Out of 135 bat species in India, West Bengal recorded the highest at 68 species, followed by Meghalaya with 66 species."
           ]
         },
         {
-          "t": "c",
+          "t": "v",
           "q": [
-            "भारतीय प्राणी सर्वेक्षण (ZSI) के वैज्ञानिकों ने बिहार के किस वन्यजीव अभयारण्य में छिपकली की एक नई प्रजाति 'यूब्लेफेरिस झूमा' (Eublepharis jhuma — ZSI की पहली महिला निदेशक डॉ. धृति बनर्जी के नाम पर) की खोज की है?",
-            "Scientists of the Zoological Survey of India (ZSI) discovered a new gecko species 'Eublepharis jhuma' (named after ZSI’s first woman director Dr. Dhriti Banerjee) in which wildlife sanctuary of Bihar?"
+            "असम के किस राष्ट्रीय उद्यान में मुड़े हुए पैर वाली छिपकली (Bent-toed Gecko) की एक नई प्रजाति 'साइटोडेक्टाइलस रायमोनाएन्सिस' की खोज की गई है?",
+            "In which National Park of Assam was a new species of bent-toed gecko named 'Cyrtodactylus raimonaensis' discovered?"
           ],
           "o": [
             [
-              "वाल्मीकि वन्यजीव अभयारण्य",
-              "Valmiki Wildlife Sanctuary"
+              "देहिंग पटकाई राष्ट्रीय उद्यान",
+              "Dehing Patkai National Park"
             ],
             [
-              "कैमूर वन्यजीव अभयारण्य",
-              "Kaimur Wildlife Sanctuary"
+              "मानस राष्ट्रीय उद्यान",
+              "Manas National Park"
             ],
             [
-              "भीमबांध वन्यजीव अभयारण्य",
-              "Bhimbandh Wildlife Sanctuary"
+              "रायमोना राष्ट्रीय उद्यान",
+              "Raimona National Park"
             ],
             [
-              "गौतम बुद्ध वन्यजीव अभयारण्य",
-              "Gautam Budha Wildlife Sanctuary"
+              "काजीरंगा राष्ट्रीय उद्यान",
+              "Kaziranga National Park"
             ]
           ],
-          "a": 1,
+          "a": 2,
           "x": [
-            "बिहार के कैमूर वन्यजीव अभयारण्य के बाहरी इलाकों में छिपकली की नई प्रजाति 'यूब्लेफेरिस झूमा' की खोज की गई है।",
-            "The new gecko species 'Eublepharis jhuma' was discovered on the outskirts of Kaimur Wildlife Sanctuary in Bihar."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "कृषि क्षेत्र की प्रगति को ठोस स्वास्थ्य परिणामों में बदलने हेतु ICMR और ICAR द्वारा संयुक्त रूप से शुरू किए गए राष्ट्रीय मिशन-मोड कार्यक्रम का नाम क्या है?",
-            "What is the name of the joint national mission-mode programme launched by ICMR and ICAR to translate agricultural advancements into tangible health outcomes?"
-          ],
-          "o": [
-            [
-              "पोषण-2026",
-              "POSHAN-2026"
-            ],
-            [
-              "सेहत कार्यक्रम",
-              "SEHAT Programme"
-            ],
-            [
-              "आयुष्मान कृषि मिशन",
-              "Ayushman Krishi Mission"
-            ],
-            [
-              "स्वस्थ भारत अभियान",
-              "Swasth Bharat Abhiyan"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "ICMR और ICAR ने संयुक्त रूप से 'सेहत' (SEHAT — कृषि परिवर्तन के माध्यम से स्वास्थ्य के लिए विज्ञान उत्कृष्टता) कार्यक्रम प्रारंभ किया है।",
-            "ICMR and ICAR jointly launched the 'SEHAT' (Science Excellence for Health through Agricultural Transformation) programme."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "9 मई 2026 को DRDO ने हैदराबाद स्थित किस परीक्षण केंद्र में सक्रिय रूप से ठंडा किए गए स्क्रैमजेट फुल-स्केल कम्बस्टर का 1,200 सेकंड का सफल रनटाइम हासिल किया?",
-            "On 9 May 2026, at which test facility in Hyderabad did DRDO achieve a 1,200-second successful runtime of its actively cooled scramjet full-scale combustor?"
-          ],
-          "o": [
-            [
-              "चांदीपुर परीक्षण रेंज",
-              "Chandipur Test Range"
-            ],
-            [
-              "स्क्रैमजेट कनेक्ट पाइप टेस्ट सुविधा केंद्र, हैदराबाद",
-              "Scramjet Connect Pipe Test Facility, Hyderabad"
-            ],
-            [
-              "पोखरण परीक्षण रेंज",
-              "Pokhran Test Range"
-            ],
-            [
-              "महेंद्रगिरि प्रणोदन परिसर",
-              "Mahendragiri Propulsion Complex"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "DRDO ने हैदराबाद के SCPT सुविधा केंद्र में स्क्रैमजेट कम्बस्टर का 1,200 सेकंड का सफल परीक्षण कर हाइपरसोनिक क्रूज मिसाइल (मैक 5+, >6,100 किमी/घंटा) विकास में बड़ी सफलता पाई।",
-            "DRDO achieved a 1,200-second runtime at the SCPT facility in Hyderabad, advancing hypersonic cruise missile (Mach 5+) technology."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "राष्ट्रीय अपराध अभिलेख ब्यूरो (NCRB) के नवीनतम आँकड़ों के अनुसार वर्ष 2023 की तुलना में वर्ष 2024 में भारत में कुल दर्ज अपराधों में कितने प्रतिशत की गिरावट आई है?",
-            "According to the latest NCRB data, total registered crimes in India declined by what percentage in 2024 compared to 2023?"
-          ],
-          "o": [
-            [
-              "3.5%",
-              "3.5%"
-            ],
-            [
-              "6%",
-              "6%"
-            ],
-            [
-              "8.5%",
-              "8.5%"
-            ],
-            [
-              "10%",
-              "10%"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "वर्ष 2023 में 62.41 लाख मामले दर्ज हुए थे, जो 2024 में 6% घटकर 58.85 लाख रह गए (अपराध दर 448.3 से घटकर 418.9 प्रति लाख आबादी हुई)।",
-            "Registered crimes fell by 6% from 62.41 lakh in 2023 to 58.85 lakh in 2024 (crime rate dropped from 448.3 to 418.9 per lakh population)."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "केंद्र सरकार ने 5 वर्षों (2026-27 से 2030-31) की अवधि के लिए 'कपास उत्पादकता मिशन' हेतु कितने करोड़ रुपये के वित्तीय परिव्यय को मंजूरी दी है?",
-            "The Central Government approved a financial outlay of how many crore rupees for the 'Cotton Productivity Mission' for 5 years (2026-27 to 2030-31)?"
-          ],
-          "o": [
-            [
-              "₹3,500 करोड़",
-              "₹3,500 crore"
-            ],
-            [
-              "₹5,659.22 करोड़",
-              "₹5,659.22 crore"
-            ],
-            [
-              "₹7,250 करोड़",
-              "₹7,250 crore"
-            ],
-            [
-              "₹10,000 करोड़",
-              "₹10,000 crore"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "5 मई 2026 को 'कपास उत्पादकता मिशन' (सफेद सोना) के लिए 5 वर्षों हेतु ₹5,659.22 करोड़ का बजट स्वीकृत किया गया।",
-            "On 5 May 2026, ₹5,659.22 crore was approved for the 5-year Cotton Productivity Mission."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "भारत का पहला कृत्रिम बुद्धिमत्ता (AI) संचालित 'मानव-हाथी संघर्ष अनुसंधान केंद्र' किस राज्य के ऐतिहासिक पलामू टाइगर रिजर्व (PTR) में स्थापित किया जा रहा है?",
-            "India’s first AI-powered 'Human-Elephant Conflict Research Centre' is being established inside the historic Palamau Tiger Reserve (PTR) of which state?"
-          ],
-          "o": [
-            [
-              "ओडिशा",
-              "Odisha"
-            ],
-            [
-              "झारखंड",
-              "Jharkhand"
-            ],
-            [
-              "छत्तीसगढ़",
-              "Chhattisgarh"
-            ],
-            [
-              "असम",
-              "Assam"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "झारखंड के छोटानागपुर पठार में स्थित पलामू टाइगर रिजर्व में देश का पहला AI-संचालित मानव-हाथी संघर्ष अनुसंधान केंद्र स्थापित किया जा रहा है। वहीं दिल्ली के अरावली में दुनिया की सबसे छोटी जंगली बिल्लियों में से एक 'रस्टी-स्पॉटेड कैट' की पुष्टि हुई।",
-            "India’s first AI-powered Human-Elephant Conflict Research Centre is being set up in Jharkhand’s Palamau Tiger Reserve."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "विश्व स्तर पर महिलाओं के स्वास्थ्य से जुड़ी आम अंतःस्रावी बीमारी 'पॉलीसिस्टिक ओवरी सिंड्रोम' (PCOS) का आधिकारिक नाम बदलकर अब क्या कर दिया गया है?",
-            "The common multi-systemic endocrine disorder in women formerly called 'Polycystic Ovary Syndrome' (PCOS) has now been officially renamed to:"
-          ],
-          "o": [
-            [
-              "मेटाबोलिक ओवेरियन डिसऑर्डर (MOD)",
-              "Metabolic Ovarian Disorder (MOD)"
-            ],
-            [
-              "पॉलीएंडोक्राइन मेटाबोलिक ओवेरियन सिंड्रोम (PMOS)",
-              "Polyendocrine Metabolic Ovarian Syndrome (PMOS)"
-            ],
-            [
-              "एंडोक्राइन ओवेरियन सिंड्रोम (EOS)",
-              "Endocrine Ovarian Syndrome (EOS)"
-            ],
-            [
-              "सिस्टमिक हार्मोनल ओवेरियन सिंड्रोम (SHOS)",
-              "Systemic Hormonal Ovarian Syndrome (SHOS)"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "इसकी चयापचय व हार्मोनल जटिलताओं को वैज्ञानिक रूप से दर्शाने के लिए PCOS का नाम बदलकर 'पॉलीएंडोक्राइन मेटाबोलिक ओवेरियन सिंड्रोम' (PMOS) कर दिया गया है।",
-            "PCOS has been renamed 'Polyendocrine Metabolic Ovarian Syndrome' (PMOS) to reflect its systemic metabolic and hormonal nature."
-          ]
-        },
-        {
-          "t": "c",
-          "q": [
-            "रिपोर्टर्स विदाउट बॉर्डर्स द्वारा जारी 'विश्व प्रेस स्वतंत्रता सूचकांक 2026' में भारत का स्थान क्या है (जबकि नॉर्वे लगातार 10वें वर्ष शीर्ष पर रहा)?",
-            "What is India’s rank in the 'World Press Freedom Index 2026' released by Reporters Without Borders (while Norway topped for the 10th straight year)?"
-          ],
-          "o": [
-            [
-              "151वाँ",
-              "151st"
-            ],
-            [
-              "157वाँ",
-              "157th"
-            ],
-            [
-              "161वाँ",
-              "161st"
-            ],
-            [
-              "165वाँ",
-              "165th"
-            ]
-          ],
-          "a": 1,
-          "x": [
-            "विश्व प्रेस स्वतंत्रता सूचकांक 2026 में भारत 31.96 स्कोर के साथ 157वें स्थान पर आ गया है (2025 में 151वाँ था)। नॉर्वे प्रथम और इरिट्रिया अंतिम स्थान पर रहा। वहीं भारत अप्रैल 2026–2028 तक 'कॉमन क्राइटेरिया डेवलपमेंट बोर्ड' (CCDB) का अध्यक्ष बना है।",
-            "India ranked 157th (score 31.96, down from 151st in 2025). Norway topped and Eritrea ranked last. India also became Chair of CCDB (2026–28)."
+            "असम के रायमोना राष्ट्रीय उद्यान में इस नई छिपकली प्रजाति की खोज की गई। साथ ही अहमदाबाद का कांकरिया कोचिंग डिपो फाइटोरिमेडिएशन तकनीक से भारत की पहली जल-तटस्थ रेलवे सुविधा बना।",
+            "Discovered in Assam's Raimona National Park. Meanwhile, Ahmedabad's Kankaria Coaching Depot became India's first water-neutral railway facility."
           ]
         }
       ]
