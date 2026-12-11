@@ -31699,6 +31699,1816 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sci_optics",
+      "hi": "NCERT विज्ञान · प्रकाशिकी (Optics)",
+      "en": "NCERT Science · Optics (Class 6–12)",
+      "subHi": "परावर्तन, अपवर्तन, लेंस, मानव नेत्र, व्यतिकरण, विवर्तन व ध्रुवण",
+      "subEn": "Reflection, Refraction, Lenses, Human Eye, Interference, Diffraction & Polarisation",
+      "mins": 48,
+      "qs": [
+        {
+          "t": "r",
+          "q": [
+            "समतल दर्पण (Plane Mirror) द्वारा बनने वाले प्रतिबिंब के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्रतिबिंब सदैव आभासी, सीधा तथा वस्तु के आकार के बराबर होता है।\n2. यदि कोई व्यक्ति दर्पण की ओर v चाल से दौड़ता है, तो उसे अपना प्रतिबिंब 2v सापेक्ष चाल से अपनी ओर आता प्रतीत होता है।\n3. यदि दर्पण को आपतित किरण को स्थिर रखते हुए θ कोण से घुमाया जाए, तो परावर्तित किरण भी θ कोण से घूम जाती है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+            "Consider the following statements regarding the image formed by a plane mirror:\n1. The image is always virtual, erect, and of the same size as the object.\n2. If a person runs towards the mirror with speed v, their image appears to approach them with relative speed 2v.\n3. If the mirror is rotated by an angle θ keeping the incident ray fixed, the reflected ray also rotates by angle θ.\nWhich of the statements given above is/are correct?"
+          ],
+          "o": [
+            [
+              "केवल 1 और 2",
+              "1 and 2 only"
+            ],
+            [
+              "केवल 2 और 3",
+              "2 and 3 only"
+            ],
+            [
+              "केवल 1",
+              "1 only"
+            ],
+            [
+              "1, 2 और 3",
+              "1, 2 and 3"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "कथन 1 और 2 सही हैं। कथन 3 गलत है क्योंकि आपतित किरण को स्थिर रखकर दर्पण को θ कोण से घुमाने पर परावर्तित किरण 2θ कोण से घूम जाती है।",
+            "Statements 1 and 2 are correct. Statement 3 is incorrect because rotating a plane mirror by angle θ rotates the reflected ray by 2θ."
+          ]
+        },
+        {
+          "t": "r",
+          "q": [
+            "दो समतल दर्पणों को परस्पर 60° के कोण पर झुकाकर रखा गया है। यदि उनके मध्य एक वस्तु को सममित रूप से (Symmetrically) रखा जाए, तो बनने वाले कुल प्रतिबिंबों की संख्या कितनी होगी?",
+            "Two plane mirrors are inclined to each other at an angle of 60°. If an object is placed symmetrically between them, what will be the total number of images formed?"
+          ],
+          "o": [
+            [
+              "6 प्रतिबिंब",
+              "6 images"
+            ],
+            [
+              "5 प्रतिबिंब",
+              "5 images"
+            ],
+            [
+              "4 प्रतिबिंब",
+              "4 images"
+            ],
+            [
+              "अनंत प्रतिबिंब",
+              "Infinite images"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "यहाँ n = 360°/60° = 6 (एक सम संख्या)। सम संख्या होने पर प्रतिबिंबों की संख्या सदैव (n - 1) = 6 - 1 = 5 होती है।",
+            "Here n = 360°/60° = 6 (an even integer). When n is even, the number of images formed is always (n - 1) = 6 - 1 = 5."
+          ]
+        },
+        {
+          "t": "r",
+          "q": [
+            "अवतल दर्पण (Concave Mirror) के सामने वस्तु की विभिन्न स्थितियों और उनसे बनने वाले प्रतिबिंबों के निम्नलिखित युग्मों में से कौन-सा सही सुमेलित नहीं है?",
+            "Which of the following pairs of object positions in front of a concave mirror and the nature of the resulting image is NOT correctly matched?"
+          ],
+          "o": [
+            [
+              "वक्रता केंद्र (C) पर — वास्तविक, उल्टा तथा समान आकार का",
+              "At Centre of Curvature (C) — Real, inverted and same size"
+            ],
+            [
+              "फोकस (F) और C के बीच — वास्तविक, उल्टा तथा आवर्धित",
+              "Between Focus (F) and C — Real, inverted and magnified"
+            ],
+            [
+              "ध्रुव (P) और F के बीच — वास्तविक, सीधा तथा छोटा",
+              "Between Pole (P) and F — Real, erect and diminished"
+            ],
+            [
+              "अनंत पर — वास्तविक, उल्टा तथा अत्यधिक छोटा (बिंदु आकार)",
+              "At Infinity — Real, inverted and highly diminished (point-sized)"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "जब वस्तु अवतल दर्पण के ध्रुव (P) और फोकस (F) के बीच होती है, तो प्रतिबिंब दर्पण के पीछे आभासी, सीधा तथा वस्तु से बड़ा (आवर्धित) बनता है। इसी गुण का उपयोग शेविंग दर्पण और दंत चिकित्सक करते हैं।",
+            "When an object is placed between Pole (P) and Focus (F) of a concave mirror, a virtual, erect, and magnified image is formed behind the mirror."
+          ]
+        },
+        {
+          "t": "r",
+          "q": [
+            "नीचे दो कथन दिए गए हैं, एक को अभिकथन (A) तथा दूसरे को कारण (R) कहा गया है:\nअभिकथन (A): वाहनों में पश्च-दृश्य (Rear-view) दर्पण के रूप में उत्तल दर्पण को प्राथमिकता दी जाती है।\nकारण (R): उत्तल दर्पण सदैव वस्तु का सीधा तथा छोटा प्रतिबिंब बनाता है और इसका दृष्टि-क्षेत्र (Field of view) बाहर की ओर वक्रित होने के कारण बहुत विस्तृत होता है।\nनीचे दिए गए कूट से सही उत्तर चुनिए:",
+            "Given below are two statements, one labelled as Assertion (A) and the other as Reason (R):\nAssertion (A): Convex mirrors are preferred as rear-view mirrors in vehicles.\nReason (R): A convex mirror always forms an erect and diminished image, and its outward curve provides a much wider field of view.\nSelect the correct answer from the codes given below:"
+          ],
+          "o": [
+            [
+              "(A) सत्य है, परंतु (R) असत्य है",
+              "(A) is true, but (R) is false"
+            ],
+            [
+              "(A) असत्य है, परंतु (R) सत्य है",
+              "(A) is false, but (R) is true"
+            ],
+            [
+              "(A) और (R) दोनों सत्य हैं, परंतु (R), (A) की सही व्याख्या नहीं करता है",
+              "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)"
+            ],
+            [
+              "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या करता है",
+              "Both (A) and (R) are true, and (R) is the correct explanation of (A)"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "उत्तल दर्पण (Convex mirror) किसी भी दूरी पर स्थित वस्तु का सदैव सीधा, आभासी और छोटा प्रतिबिंब बनाता है तथा बाहर की ओर उभरा होने के कारण चालक को पीछे के बड़े क्षेत्र को देखने में सक्षम बनाता है। अतः (A) और (R) दोनों सत्य हैं और (R) सही व्याख्या है।",
+            "A convex mirror always produces an erect, virtual, and diminished image and offers a wide field of view due to its outward curvature. Thus both (A) and (R) are true and (R) explains (A)."
+          ]
+        },
+        {
+          "t": "r",
+          "q": [
+            "एक अवतल दर्पण की वक्रता त्रिज्या 30 सेमी है। यदि 4 सेमी ऊँची एक वस्तु को दर्पण के सामने 20 सेमी की दूरी पर रखा जाए, तो प्रतिबिंब की स्थिति और आकार क्या होगा?",
+            "The radius of curvature of a concave mirror is 30 cm. If an object 4 cm high is placed at a distance of 20 cm in front of the mirror, what will be the position and size of the image?"
+          ],
+          "o": [
+            [
+              "दर्पण के सामने 60 सेमी पर, 12 सेमी ऊँचा (वास्तविक व उल्टा)",
+              "60 cm in front of mirror, 12 cm high (real and inverted)"
+            ],
+            [
+              "दर्पण के पीछे 60 सेमी पर, 12 सेमी ऊँचा (आभासी व सीधा)",
+              "60 cm behind mirror, 12 cm high (virtual and erect)"
+            ],
+            [
+              "दर्पण के सामने 12 सेमी पर, 2.4 सेमी ऊँचा (वास्तविक व उल्टा)",
+              "12 cm in front of mirror, 2.4 cm high (real and inverted)"
+            ],
+            [
+              "दर्पण के सामने 30 सेमी पर, 4 सेमी ऊँचा (वास्तविक व उल्टा)",
+              "30 cm in front of mirror, 4 cm high (real and inverted)"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "अवतल दर्पण के लिए R = -30 सेमी ⇒ f = R/2 = -15 सेमी, u = -20 सेमी। दर्पण सूत्र 1/v + 1/u = 1/f से: 1/v = -1/15 - (-1/20) = -1/60 ⇒ v = -60 सेमी (दर्पण के सामने)। आवर्धन m = -v/u = -(-60)/(-20) = -3 ⇒ h' = m × h = -3 × 4 = -12 सेमी (12 सेमी ऊँचा, उल्टा)।",
+            "For concave mirror: f = R/2 = -15 cm, u = -20 cm. Using 1/v + 1/u = 1/f => v = -60 cm (in front). Magnification m = -v/u = -3, so image height = 12 cm (real and inverted)."
+          ]
+        },
+        {
+          "t": "r",
+          "q": [
+            "सर्चलाइट, टॉर्च तथा वाहनों की हेडलाइट में बड़े द्वारक वाले अवतल गोलीय दर्पण के स्थान पर परवलयाकार (Parabolic) अवतल दर्पण का उपयोग क्यों किया जाता है?",
+            "Why are parabolic concave mirrors preferred over large-aperture spherical concave mirrors in searchlights, torches, and vehicle headlights?"
+          ],
+          "o": [
+            [
+              "वर्ण विपथन को समाप्त करने के लिए",
+              "To eliminate chromatic aberration"
+            ],
+            [
+              "गोलीय विपथन को समाप्त कर समानांतर प्रकाश पुंज प्राप्त करने के लिए",
+              "To eliminate spherical aberration and obtain a parallel beam of light"
+            ],
+            [
+              "प्रकाश का पूर्ण आंतरिक परावर्तन कराने के लिए",
+              "To cause total internal reflection of light"
+            ],
+            [
+              "प्रकाश की तरंगदैर्ध्य को बढ़ाने के लिए",
+              "To increase the wavelength of light"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "बड़े द्वारक वाले गोलीय दर्पण में उपाक्षीय (paraxial) और सीमांत (marginal) किरणें एक ही बिंदु पर फोकस नहीं होतीं, जिसे गोलीय विपथन (Spherical Aberration) कहते हैं। परवलयाकार दर्पण इस दोष को दूर कर शक्तिशाली समानांतर किरण पुंज उत्पन्न करता है।",
+            "Large-aperture spherical mirrors suffer from spherical aberration where marginal and paraxial rays do not focus at a single point. Parabolic mirrors eliminate this defect to produce a sharp parallel beam."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "जल तथा काँच के निरपेक्ष अपवर्तनांक (Absolute Refractive Indices) क्रमशः 4/3 तथा 3/2 हैं। यदि काँच में प्रकाश की चाल 2 × 10⁸ मी/से है, तो जल में प्रकाश की चाल कितनी होगी?",
+            "The absolute refractive indices of water and glass are 4/3 and 3/2 respectively. If the speed of light in glass is 2 × 10⁸ m/s, what will be the speed of light in water?"
+          ],
+          "o": [
+            [
+              "2.00 × 10⁸ मी/से",
+              "2.00 × 10⁸ m/s"
+            ],
+            [
+              "2.50 × 10⁸ मी/से",
+              "2.50 × 10⁸ m/s"
+            ],
+            [
+              "2.25 × 10⁸ मी/से",
+              "2.25 × 10⁸ m/s"
+            ],
+            [
+              "1.75 × 10⁸ मी/से",
+              "1.75 × 10⁸ m/s"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "काँच का अपवर्तनांक n_g = c / v_g ⇒ c = (3/2) × 2 × 10⁸ = 3 × 10⁸ मी/से। अब जल में प्रकाश की चाल v_w = c / n_w = (3 × 10⁸) / (4/3) = (9/4) × 10⁸ = 2.25 × 10⁸ मी/से।",
+            "Speed in vacuum c = n_g × v_g = (3/2) × 2 × 10⁸ = 3 × 10⁸ m/s. Speed in water v_w = c / n_w = (3 × 10⁸) / (4/3) = 2.25 × 10⁸ m/s."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "निम्नलिखित में से कौन-सी प्रकाशीय परिघटनाएँ प्रकाश के वायुमंडलीय या माध्यमगत अपवर्तन (Refraction) के कारण घटित होती हैं?\n1. वास्तविक सूर्योदय से लगभग 2 मिनट पूर्व सूर्य का दिखाई देना तथा सूर्यास्त के 2 मिनट बाद तक दिखाई देते रहना।\n2. रात्रि में तारों का टिमटिमाना, जबकि ग्रहों का न टिमटिमाना।\n3. जल से भरे बीकर की तली में रखे सिक्के का ऊपर उठा हुआ दिखाई देना।\n4. स्वच्छ आकाश का नीला दिखाई देना।\nनीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:",
+            "Which of the following optical phenomena occur due to refraction of light?\n1. Visibility of the Sun about 2 minutes before actual sunrise and 2 minutes after actual sunset.\n2. Twinkling of stars at night, whereas planets do not twinkle.\n3. Apparent raising of a coin placed at the bottom of a water-filled beaker.\n4. Blue colour of the clear sky.\nSelect the correct answer using the code given below:"
+          ],
+          "o": [
+            [
+              "केवल 1 और 2",
+              "1 and 2 only"
+            ],
+            [
+              "केवल 2, 3 और 4",
+              "2, 3 and 4 only"
+            ],
+            [
+              "1, 2, 3 और 4",
+              "1, 2, 3 and 4"
+            ],
+            [
+              "केवल 1, 2 और 3",
+              "1, 2 and 3 only"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "कथन 1, 2 और 3 प्रकाश के अपवर्तन के उदाहरण हैं। स्वच्छ आकाश का नीला दिखाई देना प्रकाश के प्रकीर्णन (Rayleigh Scattering) के कारण होता है, न कि अपवर्तन के कारण।",
+            "Phenomena 1, 2, and 3 are caused by refraction of light, whereas the blue colour of the clear sky is due to Rayleigh scattering."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "एक टैंक में 12.5 सेमी ऊँचाई तक जल भरा है। एक सूक्ष्मदर्शी द्वारा टैंक की तली में पड़ी सुई की आभासी गहराई 9.4 सेमी मापी जाती है। यदि जल को 1.63 अपवर्तनांक वाले किसी अन्य पारदर्शी द्रव से प्रतिस्थापित कर दिया जाए, तो सुई को पुनः फोकस करने के लिए सूक्ष्मदर्शी को कितना विस्थापित करना होगा?",
+            "A tank is filled with water to a height of 12.5 cm. The apparent depth of a needle lying at the bottom is measured by a microscope to be 9.4 cm. If water is replaced by a liquid of refractive index 1.63 up to the same height, by what distance would the microscope have to be moved to focus on the needle again?"
+          ],
+          "o": [
+            [
+              "1.73 सेमी ऊपर की ओर",
+              "1.73 cm upwards"
+            ],
+            [
+              "1.73 सेमी नीचे की ओर",
+              "1.73 cm downwards"
+            ],
+            [
+              "2.45 सेमी ऊपर की ओर",
+              "2.45 cm upwards"
+            ],
+            [
+              "0.95 सेमी नीचे की ओर",
+              "0.95 cm downwards"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "नए द्रव के लिए आभासी गहराई = वास्तविक गहराई / अपवर्तनांक = 12.5 / 1.63 ≈ 7.67 सेमी। चूँकि आभासी गहराई 9.4 सेमी से घटकर 7.67 सेमी हो गई है, इसलिए सूक्ष्मदर्शी को 9.4 - 7.67 = 1.73 सेमी ऊपर की ओर खिसकाना होगा।",
+            "New apparent depth = 12.5 / 1.63 ≈ 7.67 cm. Since apparent depth decreases from 9.4 cm to 7.67 cm, the microscope must be moved upwards by 9.4 - 7.67 = 1.73 cm."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "पूर्ण आंतरिक परावर्तन (Total Internal Reflection - TIR) के घटित होने के लिए निम्नलिखित में से कौन-सी शर्तें अनिवार्य हैं?\n1. प्रकाश किरण का विरल माध्यम से सघन माध्यम में गमन करना आवश्यक है।\n2. प्रकाश किरण का सघन माध्यम से विरल माध्यम में गमन करना आवश्यक है।\n3. सघन माध्यम में आपतन कोण का मान क्रांतिक कोण (Critical Angle) से अधिक होना चाहिए।\n4. सघन माध्यम में आपतन कोण का मान क्रांतिक कोण के बराबर होना चाहिए।\nसही कूट का चयन कीजिए:",
+            "Which of the following conditions are essential for Total Internal Reflection (TIR) to take place?\n1. Light must travel from an optically rarer medium to an optically denser medium.\n2. Light must travel from an optically denser medium to an optically rarer medium.\n3. The angle of incidence in the denser medium must be greater than the critical angle.\n4. The angle of incidence in the denser medium must be equal to the critical angle.\nSelect the correct code:"
+          ],
+          "o": [
+            [
+              "1 और 3",
+              "1 and 3"
+            ],
+            [
+              "2 और 3",
+              "2 and 3"
+            ],
+            [
+              "2 और 4",
+              "2 and 4"
+            ],
+            [
+              "1 और 4",
+              "1 and 4"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "पूर्ण आंतरिक परावर्तन के लिए दो अनिवार्य शर्तें हैं: (i) प्रकाश किरण सघन माध्यम से विरल माध्यम की ओर जाए, तथा (ii) सघन माध्यम में आपतन कोण (i) क्रांतिक कोण (i_c) से अधिक हो। क्रांतिक कोण के बराबर होने पर अपवर्तन कोण 90° होता है।",
+            "Two necessary conditions for TIR are: (1) light must travel from a denser to a rarer medium, and (2) the angle of incidence must exceed the critical angle."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "हीरे (अपवर्तनांक ≈ 2.42) की असाधारण चमक के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. हीरे-वायु अंतरापृष्ठ के लिए क्रांतिक कोण अत्यंत छोटा (लगभग 24.4°) होता है।\n2. जब प्रकाश हीरे में प्रवेश करता है, तो उपयुक्त तराश (Cutting) के कारण उसके भीतर अनेक बार पूर्ण आंतरिक परावर्तन होता है।\n3. हीरे की चमक का एकमात्र कारण उसका उच्च परावर्तन गुणांक है, इसमें अपवर्तन की कोई भूमिका नहीं होती।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+            "Consider the following statements regarding the extraordinary brilliance of a diamond (refractive index ≈ 2.42):\n1. The critical angle for the diamond-air interface is very small (about 24.4°).\n2. Once light enters a diamond, suitable cutting ensures it undergoes multiple total internal reflections inside.\n3. The sole reason for a diamond's sparkle is its high reflectance; refraction plays no role.\nWhich of the statements given above is/are correct?"
+          ],
+          "o": [
+            [
+              "केवल 1",
+              "1 only"
+            ],
+            [
+              "केवल 2 और 3",
+              "2 and 3 only"
+            ],
+            [
+              "केवल 1 और 2",
+              "1 and 2 only"
+            ],
+            [
+              "1, 2 और 3",
+              "1, 2 and 3"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "हीरे का अपवर्तनांक 2.42 होने के कारण क्रांतिक कोण sin⁻¹(1/2.42) ≈ 24.4° बहुत कम होता है। कुशल कारीगर इसे ऐसे कोणों पर तराशते हैं कि प्रवेश करने वाला प्रकाश अंदर कई बार पूर्ण आंतरिक परावर्तित होकर चुनिंदा फलकों से बाहर निकले। कथन 3 गलत है।",
+            "Diamond has a high refractive index (2.42), giving a very small critical angle (~24.4°). Proper cutting traps light via multiple total internal reflections. Statement 3 is incorrect."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "प्रकाशिक तंतु (Optical Fibre) की संरचना और कार्यप्रणाली के संदर्भ में कौन-सा कथन असत्य है?",
+            "Which of the following statements is INCORRECT regarding the structure and working of an Optical Fibre?"
+          ],
+          "o": [
+            [
+              "यह पूर्ण आंतरिक परावर्तन के सिद्धांत पर कार्य करता है",
+              "It works on the principle of total internal reflection"
+            ],
+            [
+              "इसमें क्रोड (Core) का अपवर्तनांक अधिपट्टन (Cladding) के अपवर्तनांक से अधिक होता है",
+              "The refractive index of the core is higher than that of the cladding"
+            ],
+            [
+              "इसका उपयोग चिकित्सा क्षेत्र में एंडोस्कोपी तथा दूरसंचार में किया जाता है",
+              "It is used in medical endoscopy and telecommunications"
+            ],
+            [
+              "इसमें अधिपट्टन (Cladding) का अपवर्तनांक क्रोड (Core) के अपवर्तनांक से अधिक रखा जाता है",
+              "The refractive index of the cladding is kept higher than that of the core"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "पूर्ण आंतरिक परावर्तन के लिए प्रकाश को सघन से विरल माध्यम में जाना होता है। अतः प्रकाशिक तंतु में आंतरिक क्रोड (Core) का अपवर्तनांक बाहरी आवरण या अधिपट्टन (Cladding) की तुलना में अधिक रखा जाता है।",
+            "For TIR to occur, light must travel from a denser to a rarer medium; therefore, the core of an optical fibre has a higher refractive index than the cladding."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "मरीचिका (Mirage) और लूमिंग (Looming) नामक प्रकाशीय भ्रमों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. गर्म रेगिस्तानों में मरीचिका तब बनती है जब पृथ्वी की सतह के निकट की वायु गर्म होकर विरल हो जाती है और ऊपर की ओर जाने पर अपवर्तनांक बढ़ता है।\n2. ठंडे ध्रुवीय क्षेत्रों में लूमिंग तब बनती है जब सतह के निकट की वायु अधिक ठंडी व सघन होती है और ऊँचाई के साथ अपवर्तनांक घटता है।\n3. दोनों परिघटनाओं में अपवर्तन के साथ-साथ पूर्ण आंतरिक परावर्तन भी शामिल होता है।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+            "Consider the following statements regarding the optical illusions Mirage and Looming:\n1. In hot deserts, a mirage occurs when air near the ground is hotter and rarer, and the refractive index increases with height.\n2. In cold polar regions, looming occurs when air near the surface is colder and denser, and the refractive index decreases with height.\n3. Both phenomena involve refraction followed by total internal reflection.\nWhich of the statements given above are correct?"
+          ],
+          "o": [
+            [
+              "1, 2 और 3",
+              "1, 2 and 3"
+            ],
+            [
+              "केवल 1 और 2",
+              "1 and 2 only"
+            ],
+            [
+              "केवल 2 और 3",
+              "2 and 3 only"
+            ],
+            [
+              "केवल 1 और 3",
+              "1 and 3 only"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "मरीचिका (अधोमुखी मरीचिका) गर्म सतह पर वायु के विरल होने से बनती है जिससे वस्तु का उल्टा प्रतिबिंब नीचे दिखता है, जबकि लूमिंग (ऊर्ध्वमुखी मरीचिका) ठंडी सतह पर वायु के सघन होने से बनती है जिससे दूर के जहाज आकाश में लटके दिखते हैं। दोनों में अपवर्तन व पूर्ण आंतरिक परावर्तन होता है।",
+            "Mirage occurs over hot surfaces (refractive index increases with height) while looming occurs over cold surfaces (refractive index decreases with height). Both involve refraction and TIR."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "1.5 अपवर्तनांक वाले काँच से बने एक उभयोत्तल लेंस (Biconvex Lens) की वायु में फोकस दूरी 20 सेमी है। यदि इस लेंस को 1.65 अपवर्तनांक वाले कार्बन डाइसल्फाइड द्रव में पूर्णतः डुबो दिया जाए, तो इसकी प्रकृति और फोकस दूरी पर क्या प्रभाव पड़ेगा?",
+            "A biconvex lens made of glass of refractive index 1.5 has a focal length of 20 cm in air. If this lens is completely immersed in carbon disulphide liquid of refractive index 1.65, how will its nature and focal length change?"
+          ],
+          "o": [
+            [
+              "यह अभिसारी लेंस ही बना रहेगा और फोकस दूरी घट जाएगी",
+              "It will remain a converging lens and its focal length will decrease"
+            ],
+            [
+              "यह अपसारी (अवतल) लेंस की भाँति व्यवहार करेगा और फोकस दूरी का परिमाण बढ़ जाएगा",
+              "It will behave like a diverging (concave) lens and the magnitude of focal length will increase"
+            ],
+            [
+              "यह एक समतल काँच की प्लेट की तरह व्यवहार करेगा (अनंत फोकस दूरी)",
+              "It will behave like a plane glass plate (infinite focal length)"
+            ],
+            [
+              "इसकी प्रकृति और फोकस दूरी अपरिवर्तित रहेगी",
+              "Its nature and focal length will remain unchanged"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "लेंस मेकर सूत्र 1/f = (n_g/n_m - 1)(1/R₁ - 1/R₂) के अनुसार, जब माध्यम का अपवर्तनांक (n_m = 1.65) लेंस के पदार्थ (n_g = 1.5) से अधिक होता है, तो (n_g/n_m - 1) ऋणात्मक हो जाता है। अतः उत्तल लेंस अपसारी (अवतल) लेंस बन जाता है और |f| का मान बढ़ जाता है।",
+            "By the Lens Maker's formula, when the surrounding medium has a higher refractive index (1.65) than the lens material (1.5), (n_g/n_m - 1) becomes negative, turning the convex lens into a diverging lens with increased magnitude of focal length."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "एक सम-उत्तल लेंस (Equiconvex Lens), जिसकी फोकस दूरी f है, को मुख्य अक्ष के लंबवत (ऊर्ध्वाधर तल के अनुदिश) दो बराबर समतलोत्तल भागों में काटा जाता है। प्रत्येक आधे भाग की नई फोकस दूरी कितनी होगी?",
+            "An equiconvex lens of focal length f is cut into two equal plano-convex halves along a plane perpendicular to its principal axis. What will be the new focal length of each half?"
+          ],
+          "o": [
+            [
+              "f / 2",
+              "f / 2"
+            ],
+            [
+              "f",
+              "f"
+            ],
+            [
+              "2f",
+              "2f"
+            ],
+            [
+              "अनंत (∞)",
+              "Infinity (∞)"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "सम-उत्तल लेंस के लिए 1/f = (n - 1)(2/R)। मुख्य अक्ष के लंबवत काटने पर प्रत्येक भाग समतलोत्तल (Plano-convex) बन जाता है, जिसके एक पृष्ठ की वक्रता त्रिज्या R और दूसरे की ∞ होती है। अतः 1/f' = (n - 1)(1/R - 0) = 1/(2f) ⇒ f' = 2f। (यदि मुख्य अक्ष के अनुदिश क्षैतिज काटते, तो फोकस दूरी f ही रहती, केवल प्रतिबिंब की तीव्रता घटती)।",
+            "For an equiconvex lens, 1/f = (n-1)(2/R). Cutting perpendicular to the principal axis yields two plano-convex lenses where 1/f' = (n-1)(1/R) = 1/(2f), hence f' = 2f."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "25 सेमी फोकस दूरी वाले एक उत्तल लेंस को 20 सेमी फोकस दूरी वाले एक अवतल लेंस के साथ संपर्क में रखा गया है। इस संयुक्त लेंस निकाय की क्षमता (Power) और प्रकृति क्या होगी?",
+            "A convex lens of focal length 25 cm is placed in contact with a concave lens of focal length 20 cm. What will be the power and nature of this combined lens system?"
+          ],
+          "o": [
+            [
+              "+1 D (अभिसारी)",
+              "+1 D (Converging)"
+            ],
+            [
+              "+9 D (अभिसारी)",
+              "+9 D (Converging)"
+            ],
+            [
+              "-9 D (अपसारी)",
+              "-9 D (Diverging)"
+            ],
+            [
+              "-1 D (अपसारी)",
+              "-1 D (Diverging)"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "उत्तल लेंस की क्षमता P₁ = +100/25 = +4 D तथा अवतल लेंस की क्षमता P₂ = -100/20 = -5 D। संपर्क में रखे लेंसों की कुल क्षमता P = P₁ + P₂ = +4 + (-5) = -1 D। ऋणात्मक चिह्न दर्शाता है कि संयोजन अपसारी (अवतल) लेंस की भाँति कार्य करेगा।",
+            "Power of convex lens P₁ = +100/25 = +4 D; concave lens P₂ = -100/20 = -5 D. Combined power P = P₁ + P₂ = -1 D (diverging)."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "अभिकथन (A): जल के भीतर स्थित वायु का बुलबुला एक अपसारी (अवतल) लेंस की भाँति व्यवहार करता है।\nकारण (R): वायु का अपवर्तनांक (≈ 1.00) चारों ओर स्थित जल के अपवर्तनांक (≈ 1.33) से कम होता है।\nसही उत्तर चुनिए:",
+            "Assertion (A): An air bubble inside water behaves like a diverging (concave) lens.\nReason (R): The refractive index of air (≈ 1.00) is less than that of the surrounding water (≈ 1.33).\nSelect the correct answer:"
+          ],
+          "o": [
+            [
+              "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या करता है",
+              "Both (A) and (R) are true, and (R) is the correct explanation of (A)"
+            ],
+            [
+              "(A) और (R) दोनों सत्य हैं, परंतु (R), (A) की सही व्याख्या नहीं करता है",
+              "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)"
+            ],
+            [
+              "(A) सत्य है, परंतु (R) असत्य है",
+              "(A) is true, but (R) is false"
+            ],
+            [
+              "(A) असत्य है, परंतु (R) सत्य है",
+              "(A) is false, but (R) is true"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "यद्यपि वायु का बुलबुला आकार में उत्तल (गोलाकार) होता है, परंतु इसका अपवर्तनांक (1.00) आसपास के माध्यम जल (1.33) से कम होने के कारण यह प्रकाश किरणों को अभिलंब से दूर मोड़ता है अर्थात् अपसारी लेंस की तरह कार्य करता है।",
+            "Although geometrically spherical (convex), the air bubble has a lower refractive index than water, causing light rays to diverge away from the principal axis like a concave lens."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "किसी काँच के प्रिज्म में न्यूनतम विचलन (Minimum Deviation, δ_m) की स्थिति में निम्नलिखित में से कौन-सा संबंध सदैव सत्य होता है?",
+            "In the position of minimum deviation (δ_m) for a glass prism, which of the following relations is ALWAYS true?"
+          ],
+          "o": [
+            [
+              "आपतन कोण (i) = अपवर्तन कोण (r₁)",
+              "Angle of incidence (i) = Angle of refraction (r₁)"
+            ],
+            [
+              "आपतन कोण (i) = निर्गत कोण (e), तथा प्रिज्म के भीतर अपवर्तित किरण आधार के समानांतर होती है",
+              "Angle of incidence (i) = Angle of emergence (e), and the refracted ray inside is parallel to the base"
+            ],
+            [
+              "प्रिज्म कोण (A) = न्यूनतम विचलन कोण (δ_m)",
+              "Angle of prism (A) = Angle of minimum deviation (δ_m)"
+            ],
+            [
+              "निर्गत कोण (e) = 90°",
+              "Angle of emergence (e) = 90°"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "न्यूनतम विचलन की स्थिति में प्रकाश किरण प्रिज्म से सममित रूप से गुजरती है, जिससे आपतन कोण और निर्गत कोण बराबर (i = e) होते हैं, r₁ = r₂ = A/2 होता है तथा समबाहु प्रिज्म में आंतरिक अपवर्तित किरण आधार के समानांतर होती है।",
+            "At minimum deviation, the ray passes symmetrically through the prism: i = e, r₁ = r₂ = A/2, and the internal ray runs parallel to the prism's base."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "यदि किसी समतलोत्तल लेंस (Plano-convex Lens) के समतल पृष्ठ पर चाँदी की कलई (Silvering) कर दी जाए, तो वह किस प्रकाशीय युक्ति की भाँति कार्य करेगा?",
+            "If the plane surface of a plano-convex lens is silvered, which optical device will it behave like?"
+          ],
+          "o": [
+            [
+              "उत्तल दर्पण (Convex mirror)",
+              "Convex mirror"
+            ],
+            [
+              "समतल दर्पण (Plane mirror)",
+              "Plane mirror"
+            ],
+            [
+              "अवतल दर्पण (Concave mirror)",
+              "Concave mirror"
+            ],
+            [
+              "अपसारी लेंस (Diverging lens)",
+              "Diverging lens"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "जब समतलोत्तल लेंस के समतल पृष्ठ पर कलई की जाती है, तो प्रकाश पहले उत्तल पृष्ठ से अपवर्तित होता है, समतल दर्पण से परावर्तित होता है और पुनः उत्तल पृष्ठ से अपवर्तित होकर अभिसरित होता है। अतः कुल क्षमता P = 2P_L + P_M = 2/f_L + 0 = +2/f_L, जो f_L/2 फोकस दूरी वाले अवतल दर्पण के समतुल्य है।",
+            "Silvering the plane face of a plano-convex lens creates a converging mirror system with equivalent focal length f_eq = f_lens / 2, acting as a concave mirror."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "मानव नेत्र की समंजन क्षमता (Power of Accommodation) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. जब पक्ष्माभी पेशियाँ (Ciliary muscles) शिथिल होती हैं, तो नेत्र लेंस पतला हो जाता है और उसकी फोकस दूरी बढ़ जाती है।\n2. जब नेत्र निकट की वस्तुओं को देखता है, तो पक्ष्माभी पेशियाँ सिकुड़ती हैं जिससे लेंस की वक्रता बढ़ जाती है और फोकस दूरी घट जाती है।\n3. एक सामान्य वयस्क नेत्र के लिए निकट बिंदु 25 सेमी तथा दूर बिंदु अनंत पर होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+            "Consider the following statements regarding the Power of Accommodation of the human eye:\n1. When ciliary muscles relax, the eye lens becomes thin and its focal length increases.\n2. When viewing nearby objects, ciliary muscles contract, increasing the lens curvature and decreasing its focal length.\n3. For a normal adult eye, the near point is at 25 cm and the far point is at infinity.\nWhich of the statements given above are correct?"
+          ],
+          "o": [
+            [
+              "केवल 1 और 2",
+              "1 and 2 only"
+            ],
+            [
+              "केवल 2 और 3",
+              "2 and 3 only"
+            ],
+            [
+              "केवल 1 और 3",
+              "1 and 3 only"
+            ],
+            [
+              "1, 2 और 3",
+              "1, 2 and 3"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "तीनों कथन पूर्णतः सत्य हैं। पक्ष्माभी पेशियों के शिथिल होने से लेंस पतला (फोकस दूरी अधिकतम) होता है ताकि दूर की वस्तुएँ स्पष्ट दिखें, और सिकुड़ने से लेंस मोटा (फोकस दूरी न्यूनतम) होता है ताकि निकट की वस्तुएँ रेटिना पर फोकस हो सकें।",
+            "All three statements are correct. Relaxed ciliary muscles thin the lens (increasing focal length) for distant vision, while contracted muscles thicken it (decreasing focal length) for near vision."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "मानव नेत्र की संरचना और विभिन्न भागों के कार्यों के संबंध में निम्नलिखित युग्मों पर विचार कीजिए:\n1. कॉर्निया (स्वच्छमंडल) — नेत्र में प्रवेश करने वाली प्रकाश किरणों का अधिकांश अपवर्तन करता है।\n2. परितारिका (Iris) — पुतली (Pupil) के आकार को नियंत्रित करती है।\n3. दृष्टिपटल (Retina) — प्रकाश-सुग्राही कोशिकाएँ (शलाकाएँ व शंकु) धारण करता है तथा विद्युत सिग्नल उत्पन्न करता है।\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+            "Consider the following pairs regarding the structure and functions of parts of the human eye:\n1. Cornea — Causes most of the refraction of light rays entering the eye.\n2. Iris — Controls the size of the pupil.\n3. Retina — Contains light-sensitive cells (rods and cones) and generates electrical signals.\nHow many of the pairs given above are correctly matched?"
+          ],
+          "o": [
+            [
+              "सभी तीन युग्म",
+              "All three pairs"
+            ],
+            [
+              "केवल दो युग्म",
+              "Only two pairs"
+            ],
+            [
+              "केवल एक युग्म",
+              "Only one pair"
+            ],
+            [
+              "कोई भी नहीं",
+              "None"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "तीनों युग्म सही सुमेलित हैं। नेत्र में प्रवेश करने वाले प्रकाश का सर्वाधिक अपवर्तन कॉर्निया के बाहरी पृष्ठ पर होता है; परितारिका एक गहरा पेशीय डायफ्राम है जो पुतली के आकार को नियंत्रित करता है; और रेटिना पर वास्तविक व उल्टा प्रतिबिंब बनता है।",
+            "All three pairs are correctly matched: the cornea performs most of the refraction, the iris regulates pupil size, and the retina houses rods and cones."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "एक निकट-दृष्टि दोष (Myopia) से पीड़ित व्यक्ति 80 सेमी से अधिक दूर रखी वस्तुओं को स्पष्ट नहीं देख सकता। इस दोष के संशोधन के लिए आवश्यक लेंस की प्रकृति और क्षमता क्या होगी?",
+            "A person with myopia cannot see objects distinctly beyond 80 cm. What is the nature and power of the corrective lens required to restore proper vision?"
+          ],
+          "o": [
+            [
+              "उत्तल लेंस, +1.25 D",
+              "Convex lens, +1.25 D"
+            ],
+            [
+              "अवतल लेंस, -1.25 D",
+              "Concave lens, -1.25 D"
+            ],
+            [
+              "अवतल लेंस, -0.80 D",
+              "Concave lens, -0.80 D"
+            ],
+            [
+              "उत्तल लेंस, +0.80 D",
+              "Convex lens, +0.80 D"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "निकट-दृष्टि दोष में दूर बिंदु अनंत से घटकर x = 80 सेमी (0.8 मी) हो जाता है। इसके निवारण के लिए f = -x = -80 सेमी = -0.8 मी फोकस दूरी का अवतल लेंस चाहिए। क्षमता P = 1 / (-0.8) = -1.25 D।",
+            "For myopia with far point at 80 cm (0.8 m), the corrective concave lens must have focal length f = -0.8 m. Power P = 1 / (-0.8) = -1.25 D."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "एक दीर्घ-दृष्टि दोष (Hypermetropia) युक्त नेत्र का निकट बिंदु 1 मीटर है। इस दोष को संशोधित करने के लिए आवश्यक लेंस की क्षमता क्या होगी (सामान्य नेत्र का निकट बिंदु 25 सेमी मानें)?",
+            "The near point of a hypermetropic eye is 1 m. What is the power of the lens required to correct this defect (assuming the near point of the normal eye is 25 cm)?"
+          ],
+          "o": [
+            [
+              "-3.0 D",
+              "-3.0 D"
+            ],
+            [
+              "+4.0 D",
+              "+4.0 D"
+            ],
+            [
+              "+3.0 D",
+              "+3.0 D"
+            ],
+            [
+              "+1.0 D",
+              "+1.0 D"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "यहाँ वस्तु की दूरी u = -25 सेमी और प्रतिबिंब की दूरी v = -1 मी = -100 सेमी। लेंस सूत्र 1/f = 1/v - 1/u = 1/(-100) - 1/(-25) = -1/100 + 4/100 = +3/100 सेमी⁻¹। अतः क्षमता P = 100/f = +3.0 D (उत्तल लेंस)।",
+            "Here u = -25 cm and v = -100 cm. Using 1/f = 1/v - 1/u = -1/100 + 1/25 = +3/100 cm⁻¹. Thus, Power P = +3.0 D (convex lens)."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "आयु बढ़ने के साथ पक्ष्माभी पेशियों के दुर्बल होने तथा क्रिस्टलीय लेंस के लचीलेपन में कमी आने के कारण उत्पन्न होने वाले दोष और उसके निवारण के लिए प्रयुक्त लेंस क्रमशः कौन-से हैं?",
+            "What is the vision defect caused by gradual weakening of ciliary muscles and diminishing flexibility of the eye lens with age, and the lens used to correct it respectively?"
+          ],
+          "o": [
+            [
+              "अबिंदुकता (Astigmatism) — बेलनाकार लेंस",
+              "Astigmatism — Cylindrical lens"
+            ],
+            [
+              "मोतियाबिंद (Cataract) — अवतल लेंस",
+              "Cataract — Concave lens"
+            ],
+            [
+              "निकट-दृष्टि दोष — उत्तल लेंस",
+              "Myopia — Convex lens"
+            ],
+            [
+              "जरा-दूरदृष्टिता (Presbyopia) — द्विफोकसी लेंस (Bifocal lens)",
+              "Presbyopia — Bifocal lens"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "जरा-दूरदृष्टिता (Presbyopia) में व्यक्ति को निकट और दूर दोनों वस्तुओं को देखने में कठिनाई होती है। इसके निवारण के लिए द्विफोकसी (Bifocal) लेंस का उपयोग होता है, जिसके ऊपरी भाग में अवतल लेंस और निचले भाग में उत्तल लेंस होता है।",
+            "Presbyopia results from weakened ciliary muscles and reduced lens flexibility with age, and is corrected using bifocal lenses (upper concave, lower convex)."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "5 सेमी फोकस दूरी वाले एक सरल सूक्ष्मदर्शी (Simple Microscope) की आवर्धन क्षमता (Magnifying Power) क्या होगी जब अंतिम प्रतिबिंब स्पष्ट दृष्टि की न्यूनतम दूरी (D = 25 सेमी) पर बनता है?",
+            "What is the magnifying power of a simple microscope of focal length 5 cm when the final image is formed at the least distance of distinct vision (D = 25 cm)?"
+          ],
+          "o": [
+            [
+              "6",
+              "6"
+            ],
+            [
+              "5",
+              "5"
+            ],
+            [
+              "4",
+              "4"
+            ],
+            [
+              "25",
+              "25"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "जब प्रतिबिंब स्पष्ट दृष्टि की न्यूनतम दूरी D पर बनता है, तो सरल सूक्ष्मदर्शी की आवर्धन क्षमता m = 1 + (D/f) = 1 + (25/5) = 1 + 5 = 6 होती है। (जब अंतिम प्रतिबिंब अनंत पर बनता है, तब m = D/f = 5 होता है)।",
+            "When the final image is formed at D = 25 cm, magnifying power m = 1 + D/f = 1 + 25/5 = 6. (At infinity, m = D/f = 5)."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "संयुक्त सूक्ष्मदर्शी (Compound Microscope) की आवर्धन क्षमता बढ़ाने के लिए अभिदृश्यक लेंस (Objective) तथा नेत्रिका लेंस (Eyepiece) की फोकस दूरियाँ किस प्रकार रखी जाती हैं?",
+            "To achieve high magnification in a compound microscope, how should the focal lengths of the objective lens and eyepiece be chosen?"
+          ],
+          "o": [
+            [
+              "अभिदृश्यक और नेत्रिका दोनों की फोकस दूरी बहुत अधिक होनी चाहिए",
+              "Both objective and eyepiece should have very large focal lengths"
+            ],
+            [
+              "अभिदृश्यक और नेत्रिका दोनों की फोकस दूरी छोटी होनी चाहिए (f_o < f_e)",
+              "Both objective and eyepiece should have small focal lengths (f_o < f_e)"
+            ],
+            [
+              "अभिदृश्यक की फोकस दूरी बहुत अधिक और नेत्रिका की बहुत कम होनी चाहिए",
+              "Objective should have a very large focal length and eyepiece a very small one"
+            ],
+            [
+              "अभिदृश्यक की फोकस दूरी कम और नेत्रिका की बहुत अधिक होनी चाहिए",
+              "Objective should have a small focal length and eyepiece a very large one"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "संयुक्त सूक्ष्मदर्शी की आवर्धन क्षमता m ≈ (L/f_o) × (D/f_e) होती है। उच्च आवर्धन के लिए f_o और f_e दोनों छोटे होने चाहिए तथा अभिदृश्यक का द्वारक नेत्रिका से छोटा होता है (f_o < f_e)।",
+            "Magnification of a compound microscope is m ≈ (L/f_o)(D/f_e). For high magnification, both f_o and f_e must be small with f_o < f_e."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "एक खगोलीय दूरदर्शक (Astronomical Telescope) सामान्य समायोजन (Normal Adjustment - अंतिम प्रतिबिंब अनंत पर) में है। यदि इसके अभिदृश्यक लेंस की फोकस दूरी 100 सेमी तथा नेत्रिका की फोकस दूरी 5 सेमी है, तो दूरदर्शक की आवर्धन क्षमता और नली की लंबाई क्रमशः कितनी होगी?",
+            "An astronomical telescope is in normal adjustment (final image at infinity). If the focal lengths of its objective and eyepiece are 100 cm and 5 cm respectively, what are its magnifying power and tube length respectively?"
+          ],
+          "o": [
+            [
+              "20 और 95 सेमी",
+              "20 and 95 cm"
+            ],
+            [
+              "500 और 105 सेमी",
+              "500 and 105 cm"
+            ],
+            [
+              "20 और 105 सेमी",
+              "20 and 105 cm"
+            ],
+            [
+              "25 और 100 सेमी",
+              "25 and 100 cm"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "सामान्य समायोजन (अनंत पर प्रतिबिंब) के लिए खगोलीय दूरदर्शक की आवर्धन क्षमता m = f_o / f_e = 100 / 5 = 20 तथा नली की लंबाई L = f_o + f_e = 100 + 5 = 105 सेमी होती है।",
+            "In normal adjustment, magnifying power m = f_o / f_e = 100 / 5 = 20, and tube length L = f_o + f_e = 100 + 5 = 105 cm."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "आधुनिक वेधशालाओं में अपवर्ती दूरदर्शकों (Refracting Telescopes) की तुलना में परावर्ती दूरदर्शकों (Reflecting Telescopes, जैसे कैसग्रेन दूरदर्शक) को वरीयता क्यों दी जाती है?\n1. दर्पणों में वर्ण विपथन (Chromatic Aberration) नहीं होता।\n2. परवलयाकार दर्पण का उपयोग कर गोलीय विपथन को समाप्त किया जा सकता है।\n3. बड़े द्वारक वाले दर्पण का निर्माण व यांत्रिक सहारा बड़े लेंस की तुलना में हल्का व सुगम होता है।\nसही कूट का चयन कीजिए:",
+            "Why are reflecting telescopes (such as Cassegrain telescopes) preferred over refracting telescopes in modern observatories?\n1. Mirrors are free from chromatic aberration.\n2. Spherical aberration can be eliminated by using a parabolic mirror.\n3. Large-aperture mirrors are lighter and easier to support mechanically than large lenses.\nSelect the correct code:"
+          ],
+          "o": [
+            [
+              "केवल 1",
+              "1 only"
+            ],
+            [
+              "केवल 1 और 2",
+              "1 and 2 only"
+            ],
+            [
+              "केवल 2 और 3",
+              "2 and 3 only"
+            ],
+            [
+              "1, 2 और 3",
+              "1, 2 and 3"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "परावर्ती दूरदर्शक में लेंस के स्थान पर परवलयाकार अवतल दर्पण प्रयुक्त होता है, जिससे वर्ण विपथन शून्य होता है, गोलीय विपथन भी दूर हो जाता है, और बड़े व्यास के दर्पण को पीछे से सहारा देना आसान होता है।",
+            "Reflecting telescopes use mirrors instead of lenses, eliminating chromatic aberration, minimizing spherical aberration via parabolic shapes, and allowing easier mechanical support for large apertures."
+          ]
+        },
+        {
+          "t": "w",
+          "q": [
+            "जब श्वेत प्रकाश काँच के प्रिज्म से गुजरता है, तो उसका सात अवयवी रंगों में विक्षेपण (Dispersion) हो जाता है। इस परिघटना का मूल भौतिक कारण क्या है?",
+            "When white light passes through a glass prism, it disperses into seven constituent colours. What is the fundamental physical cause of this phenomenon?"
+          ],
+          "o": [
+            [
+              "काँच में विभिन्न रंगों (तरंगदैर्ध्य) के प्रकाश की चाल का भिन्न-भिन्न होना",
+              "Different colours (wavelengths) of light travel with different speeds inside glass"
+            ],
+            [
+              "प्रिज्म के पदार्थ द्वारा श्वेत प्रकाश का अवशोषण",
+              "Absorption of white light by the prism material"
+            ],
+            [
+              "प्रिज्म की सतह पर प्रकाश का विवर्तन",
+              "Diffraction of light at the prism surface"
+            ],
+            [
+              "विभिन्न रंगों के फोटॉनों का प्रिज्म में पूर्ण आंतरिक परावर्तन",
+              "Total internal reflection of photons of different colours inside the prism"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "निर्वात में सभी रंगों की चाल समान (c) होती है, किंतु काँच जैसे परिक्षेपी माध्यम में लाल प्रकाश (अधिक तरंगदैर्ध्य) की चाल सर्वाधिक और बैंगनी प्रकाश (कम तरंगदैर्ध्य) की चाल न्यूनतम होती है। अतः बैंगनी रंग सर्वाधिक और लाल रंग सबसे कम विचलित होता है।",
+            "In a dispersive medium like glass, different wavelengths travel at different speeds (red fastest, violet slowest), resulting in different refractive indices and angles of deviation."
+          ]
+        },
+        {
+          "t": "w",
+          "q": [
+            "वर्षा की बूँदों द्वारा प्राथमिक इंद्रधनुष (Primary Rainbow) और द्वितीयक इंद्रधनुष (Secondary Rainbow) के निर्माण के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्राथमिक इंद्रधनुष सूर्य के प्रकाश के दो अपवर्तन तथा एक आंतरिक परावर्तन से बनता है, जिसमें लाल रंग बाहर की ओर तथा बैंगनी रंग अंदर की ओर होता है।\n2. द्वितीयक इंद्रधनुष दो अपवर्तन तथा दो आंतरिक परावर्तनों से बनता है, जिसमें रंगों का क्रम उलट जाता है।\n3. इंद्रधनुष सदैव सूर्य की दिशा में दिखाई देता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+            "Consider the following statements regarding the formation of Primary and Secondary Rainbows by raindrops:\n1. A primary rainbow is formed by two refractions and one internal reflection of sunlight, with red on the outside and violet on the inside.\n2. A secondary rainbow is formed by two refractions and two internal reflections, reversing the order of colours.\n3. A rainbow is always visible in the direction towards the Sun.\nWhich of the statements given above is/are correct?"
+          ],
+          "o": [
+            [
+              "केवल 1",
+              "1 only"
+            ],
+            [
+              "केवल 1 और 2",
+              "1 and 2 only"
+            ],
+            [
+              "केवल 2 और 3",
+              "2 and 3 only"
+            ],
+            [
+              "1, 2 और 3",
+              "1, 2 and 3"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "कथन 1 और 2 सही हैं। प्राथमिक इंद्रधनुष में 2 अपवर्तन + 1 आंतरिक परावर्तन होता है (बाहर लाल, अंदर बैंगनी) और द्वितीयक इंद्रधनुष में 2 अपवर्तन + 2 आंतरिक परावर्तन होते हैं (बाहर बैंगनी, अंदर लाल)। कथन 3 असत्य है क्योंकि इंद्रधनुष सदैव सूर्य के विपरीत दिशा में बनता है।",
+            "Statements 1 and 2 are correct. Statement 3 is false because a rainbow is always formed in the direction opposite to the Sun."
+          ]
+        },
+        {
+          "t": "w",
+          "q": [
+            "रैले प्रकीर्णन नियम (Rayleigh Scattering Law) के अनुसार, यदि प्रकीर्णक कणों का आकार प्रकाश की तरंगदैर्ध्य (λ) की तुलना में बहुत छोटा हो, तो प्रकीर्णित प्रकाश की तीव्रता (I) किस प्रकार निर्भर करती है?",
+            "According to Rayleigh’s scattering law, when the size of scatterer particles is much smaller than the wavelength of light (λ), how does the intensity of scattered light (I) depend on λ?"
+          ],
+          "o": [
+            [
+              "I ∝ 1 / λ",
+              "I ∝ 1 / λ"
+            ],
+            [
+              "I ∝ 1 / λ²",
+              "I ∝ 1 / λ²"
+            ],
+            [
+              "I ∝ 1 / λ⁴",
+              "I ∝ 1 / λ⁴"
+            ],
+            [
+              "I ∝ λ⁴",
+              "I ∝ λ⁴"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "रैले नियम के अनुसार प्रकीर्णित प्रकाश की तीव्रता तरंगदैर्ध्य की चतुर्थ घात के व्युत्क्रमानुपाती (I ∝ 1/λ⁴) होती है। चूँकि नीले प्रकाश की तरंगदैर्ध्य लाल से कम होती है, इसका प्रकीर्णन कई गुना अधिक होता है।",
+            "By Rayleigh's law, scattered intensity I ∝ 1/λ⁴. Shorter wavelengths (blue) scatter much more strongly than longer wavelengths (red)."
+          ]
+        },
+        {
+          "t": "w",
+          "q": [
+            "अभिकथन (A): अत्यधिक ऊँचाई पर उड़ने वाले अंतरिक्ष यात्रियों को आकाश नीले रंग के स्थान पर काला प्रतीत होता है।\nकारण (R): अंतरिक्ष में कोई वायुमंडल नहीं होता, जिससे वहाँ सूर्य के प्रकाश का प्रकीर्णन (Scattering) नहीं हो पाता।\nसही उत्तर चुनिए:",
+            "Assertion (A): To astronauts flying at very high altitudes in space, the sky appears dark instead of blue.\nReason (R): There is no atmosphere in outer space, so scattering of sunlight does not take place there.\nSelect the correct answer:"
+          ],
+          "o": [
+            [
+              "(A) सत्य है, परंतु (R) असत्य है",
+              "(A) is true, but (R) is false"
+            ],
+            [
+              "(A) असत्य है, परंतु (R) सत्य है",
+              "(A) is false, but (R) is true"
+            ],
+            [
+              "(A) और (R) दोनों सत्य हैं, परंतु (R), (A) की सही व्याख्या नहीं करता है",
+              "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)"
+            ],
+            [
+              "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या करता है",
+              "Both (A) and (R) are true, and (R) is the correct explanation of (A)"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "वायुमंडल की अनुपस्थिति में सूर्य के प्रकाश को प्रकीर्णित करने वाले सूक्ष्म कण नहीं होते, जिसके कारण अंतरिक्ष यात्रियों की आँखों तक प्रकीर्णित प्रकाश नहीं पहुँचता और आकाश काला दिखाई देता है।",
+            "Due to the absence of an atmosphere in space, no scattering of sunlight occurs, making the sky appear dark to astronauts."
+          ]
+        },
+        {
+          "t": "w",
+          "q": [
+            "हाइगेंस के तरंग सिद्धांत (Huygens' Wave Theory) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. किसी बिंदु स्रोत से सीमित दूरी पर उत्पन्न तरंगाग्र (Wavefront) गोलीय (Spherical) होता है।\n2. अत्यधिक दूर स्थित स्रोत (जैसे सूर्य) से पृथ्वी पर पहुँचने वाले तरंगाग्र का छोटा भाग समतल तरंगाग्र (Plane Wavefront) होता है।\n3. प्रकाश किरणें सदैव तरंगाग्र के समानांतर गमन करती हैं।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+            "Consider the following statements regarding Huygens' Wave Theory:\n1. The wavefront originating from a point source at a finite distance is spherical.\n2. A small portion of a wavefront reaching Earth from a very distant source (like the Sun) is a plane wavefront.\n3. Light rays always travel parallel to the wavefront.\nWhich of the statements given above is/are correct?"
+          ],
+          "o": [
+            [
+              "केवल 1 और 2",
+              "1 and 2 only"
+            ],
+            [
+              "केवल 2 और 3",
+              "2 and 3 only"
+            ],
+            [
+              "केवल 1",
+              "1 only"
+            ],
+            [
+              "1, 2 और 3",
+              "1, 2 and 3"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "कथन 1 और 2 सत्य हैं। कथन 3 गलत है क्योंकि ऊर्जा संचरण की दिशा अर्थात् प्रकाश किरणें सदैव तरंगाग्र के अभिलंबवत (Perpendicular) होती हैं।",
+            "Statements 1 and 2 are true. Statement 3 is incorrect because light rays are always perpendicular (normal) to the wavefront."
+          ]
+        },
+        {
+          "t": "w",
+          "q": [
+            "यंग के द्वि-झिरी प्रयोग (Young's Double Slit Experiment - YDSE) में यदि दोनों झिरियों के बीच की दूरी (d) आधी कर दी जाए तथा झिरियों व पर्दे के बीच की दूरी (D) दोगुनी कर दी जाए, तो व्यतिकरण फ्रिंज की चौड़ाई (Fringe Width, β) पर क्या प्रभाव पड़ेगा?",
+            "In Young’s Double Slit Experiment (YDSE), if the distance between the two slits (d) is halved and the distance between the slits and the screen (D) is doubled, how will the fringe width (β) change?"
+          ],
+          "o": [
+            [
+              "अपरिवर्तित रहेगी",
+              "Remains unchanged"
+            ],
+            [
+              "चार गुनी हो जाएगी",
+              "Becomes four times"
+            ],
+            [
+              "दोगुनी हो जाएगी",
+              "Becomes doubled"
+            ],
+            [
+              "एक-चौथाई रह जाएगी",
+              "Becomes one-fourth"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "फ्रिंज चौड़ाई β = (λD) / d। प्रश्नानुसार D' = 2D और d' = d/2 रखने पर, नई फ्रिंज चौड़ाई β' = λ(2D) / (d/2) = 4(λD/d) = 4β अर्थात् चार गुनी हो जाएगी।",
+            "Fringe width β = λD/d. With D' = 2D and d' = d/2, β' = λ(2D)/(d/2) = 4β (four times)."
+          ]
+        },
+        {
+          "t": "w",
+          "q": [
+            "सूर्य के प्रकाश में साबुन के बुलबुले या जल की सतह पर फैली तेल की पतली परत का रंगीन दिखाई देना किस प्रकाशीय परिघटना का परिणाम है?",
+            "The brilliant colours seen on soap bubbles or a thin film of oil floating on water in sunlight are a result of which optical phenomenon?"
+          ],
+          "o": [
+            [
+              "प्रकाश का ध्रुवण (Polarisation)",
+              "Polarisation of light"
+            ],
+            [
+              "पूर्ण आंतरिक परावर्तन (TIR)",
+              "Total internal reflection"
+            ],
+            [
+              "प्रकाश का व्यतिकरण (Interference)",
+              "Interference of light"
+            ],
+            [
+              "रैले प्रकीर्णन (Rayleigh Scattering)",
+              "Rayleigh scattering"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "पतली फिल्म के ऊपरी और निचले पृष्ठों से परावर्तित प्रकाश तरंगों के अध्यारोपण से होने वाले संपोषी व विनाशी व्यतिकरण (Interference) के कारण विभिन्न तरंगदैर्ध्य के रंग दिखाई देते हैं।",
+            "Light waves reflected from the top and bottom surfaces of a thin film interfere constructively and destructively for different wavelengths, producing colours."
+          ]
+        },
+        {
+          "t": "w",
+          "q": [
+            "एकल झिरी विवर्तन (Single-slit Diffraction) प्रयोग में यदि झिरी की चौड़ाई (a) को कम किया जाए, तो केंद्रीय उच्चिष्ठ (Central Maximum) की चौड़ाई पर क्या प्रभाव पड़ेगा?",
+            "In a single-slit diffraction experiment, if the width of the slit (a) is decreased, what happens to the width of the central maximum?"
+          ],
+          "o": [
+            [
+              "केंद्रीय उच्चिष्ठ की चौड़ाई घट जाएगी",
+              "The width of the central maximum decreases"
+            ],
+            [
+              "केंद्रीय उच्चिष्ठ की चौड़ाई अपरिवर्तित रहेगी",
+              "The width of the central maximum remains unchanged"
+            ],
+            [
+              "विवर्तन प्रतिरूप पूर्णतः लुप्त हो जाएगा",
+              "The diffraction pattern disappears completely"
+            ],
+            [
+              "केंद्रीय उच्चिष्ठ की चौड़ाई बढ़ जाएगी",
+              "The width of the central maximum increases"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "एकल झिरी विवर्तन में केंद्रीय उच्चिष्ठ की कोणीय चौड़ाई 2θ = 2λ / a होती है। स्पष्ट है कि यह झिरी की चौड़ाई (a) के व्युत्क्रमानुपाती है; अतः झिरी संकरी करने पर प्रकाश अधिक फैलता है और केंद्रीय उच्चिष्ठ चौड़ा हो जाता है।",
+            "The angular width of the central diffraction maximum is 2θ = 2λ/a, which is inversely proportional to slit width a. Decreasing a increases the central maximum width."
+          ]
+        },
+        {
+          "t": "w",
+          "q": [
+            "निम्नलिखित में से कौन-सी परिघटना यह प्रमाणित करती है कि प्रकाश तरंगें प्रकृति में अनुप्रस्थ (Transverse) होती हैं, न कि अनुदैर्ध्य (Longitudinal)?",
+            "Which of the following phenomena proves that light waves are transverse in nature rather than longitudinal?"
+          ],
+          "o": [
+            [
+              "ध्रुवण (Polarisation)",
+              "Polarisation"
+            ],
+            [
+              "व्यतिकरण (Interference)",
+              "Interference"
+            ],
+            [
+              "विवर्तन (Diffraction)",
+              "Diffraction"
+            ],
+            [
+              "अपवर्तन (Refraction)",
+              "Refraction"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "व्यतिकरण, विवर्तन, परावर्तन व अपवर्तन अनुप्रस्थ और अनुदैर्ध्य दोनों तरंगों में होते हैं, किंतु ध्रुवण (Polarisation) केवल अनुप्रस्थ तरंगों में ही संभव है। ध्वनि तरंगें अनुदैर्ध्य होने के कारण ध्रुवित नहीं की जा सकतीं।",
+            "While interference and diffraction occur in both longitudinal and transverse waves, polarisation occurs exclusively in transverse waves."
+          ]
+        },
+        {
+          "t": "w",
+          "q": [
+            "ब्रूस्टर के नियम (Brewster's Law) के अनुसार, जब अध्रुवित प्रकाश किसी पारदर्शी माध्यम (अपवर्तनांक μ) पर ध्रुवण कोण या ब्रूस्टर कोण (i_B) पर आपतित होता है, तो परावर्तित तथा अपवर्तित किरणों के बीच का कोण कितना होता है?",
+            "According to Brewster's Law, when unpolarised light is incident on a transparent medium (refractive index μ) at the polarising or Brewster angle (i_B), what is the angle between the reflected and refracted rays?"
+          ],
+          "o": [
+            [
+              "0°",
+              "0°"
+            ],
+            [
+              "90°",
+              "90°"
+            ],
+            [
+              "45°",
+              "45°"
+            ],
+            [
+              "180°",
+              "180°"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "ब्रूस्टर कोण पर μ = tan(i_B) होता है और परावर्तित प्रकाश पूर्णतः समतल ध्रुवित होता है। इस स्थिति में परावर्तित किरण और अपवर्तित किरण परस्पर लंबवत (90° के कोण पर) होती हैं।",
+            "At Brewster's angle (μ = tan i_B), the reflected light is completely plane polarised and is perpendicular (90°) to the refracted ray."
+          ]
+        },
+        {
+          "t": "w",
+          "q": [
+            "तीव्रता I₀ का अध्रुवित प्रकाश (Unpolarised light) दो पोलेरॉइडों P₁ तथा P₂ से गुजरता है, जिनकी पास-अक्षें (Pass-axes) परस्पर 60° के कोण पर झुकी हैं। दूसरे पोलेरॉइड P₂ से निर्गत प्रकाश की तीव्रता कितनी होगी?",
+            "Unpolarised light of intensity I₀ passes through two polaroids P₁ and P₂ whose pass-axes are inclined at 60° to each other. What will be the intensity of light emerging from the second polaroid P₂?"
+          ],
+          "o": [
+            [
+              "I₀ / 2",
+              "I₀ / 2"
+            ],
+            [
+              "I₀ / 4",
+              "I₀ / 4"
+            ],
+            [
+              "I₀ / 8",
+              "I₀ / 8"
+            ],
+            [
+              "3I₀ / 8",
+              "3I₀ / 8"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "पहले पोलेरॉइड P₁ से गुजरने पर अध्रुवित प्रकाश की तीव्रता आधी होकर I₁ = I₀ / 2 हो जाती है। अब मैलस के नियम (Malus's Law) से P₂ से निर्गत तीव्रता I₂ = I₁ cos²(60°) = (I₀/2) × (1/2)² = (I₀/2) × (1/4) = I₀ / 8 होगी।",
+            "After passing P₁, intensity becomes I₁ = I₀/2. By Malus's law, intensity emerging from P₂ is I₂ = (I₀/2) cos²(60°) = (I₀/2)(1/4) = I₀/8."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "सूची-I (प्रकाशीय उपकरण/परिघटना) को सूची-II (संबंधित भौतिक सिद्धांत) से सुमेलित कीजिए:\nसूची-I:\nA. परिदर्शी (Periscope)\nB. मृगमरीचिका (Mirage)\nC. साबुन के बुलबुले के रंग\nD. धूप के चश्मे (Polaroids) से चकाचौंध कम करना\nसूची-II:\n1. प्रकाश का व्यतिकरण\n2. समतल दर्पण से परावर्तन / पूर्ण आंतरिक परावर्तन\n3. प्रकाश का ध्रुवण\n4. वायुमंडलीय अपवर्तन एवं पूर्ण आंतरिक परावर्तन\nकूट (A B C D):",
+            "Match List-I (Optical Device/Phenomenon) with List-II (Underlying Physical Principle):\nList-I:\nA. Periscope\nB. Mirage\nC. Colours of soap bubble\nD. Glare reduction by Polaroid sunglasses\nList-II:\n1. Interference of light\n2. Reflection by plane mirrors / TIR\n3. Polarisation of light\n4. Atmospheric refraction and TIR\nCode (A B C D):"
+          ],
+          "o": [
+            [
+              "4 2 1 3",
+              "4 2 1 3"
+            ],
+            [
+              "2 4 3 1",
+              "2 4 3 1"
+            ],
+            [
+              "3 1 4 2",
+              "3 1 4 2"
+            ],
+            [
+              "2 4 1 3",
+              "2 4 1 3"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "सही सुमेलन है: A-2 (परिदर्शी में 45° पर झुके दो समतल दर्पण या पूर्ण परावर्तक प्रिज्म प्रयुक्त होते हैं), B-4 (मरीचिका में अपवर्तन व TIR होता है), C-1 (साबुन के बुलबुले में व्यतिकरण), D-3 (पोलेरॉइड चश्मे प्रकाश का ध्रुवण कर परावर्तित चकाचौंध रोकते हैं)।",
+            "Correct matching: Periscope (2 - reflection/TIR), Mirage (4 - refraction & TIR), Soap bubble colours (1 - interference), Polaroid sunglasses (3 - polarisation)."
+          ]
+        },
+        {
+          "t": "w",
+          "q": [
+            "प्रकाश में डॉप्लर प्रभाव (Doppler Effect in Light) के संदर्भ में, जब कोई दूरस्थ आकाशगंगा पृथ्वी से तीव्र गति से दूर जा रही होती है, तो उससे आने वाले प्रकाश के स्पेक्ट्रम में क्या परिवर्तन देखा जाता है?",
+            "With reference to the Doppler effect in light, when a distant galaxy moves rapidly away from Earth, what shift is observed in its light spectrum?"
+          ],
+          "o": [
+            [
+              "अभिरक्त विस्थापन (Redshift) — आभासी तरंगदैर्ध्य बढ़ जाती है",
+              "Redshift — apparent wavelength increases"
+            ],
+            [
+              "नील विस्थापन (Blueshift) — आभासी तरंगदैर्ध्य घट जाती है",
+              "Blueshift — apparent wavelength decreases"
+            ],
+            [
+              "आवृत्ति बढ़ जाती है और तरंगदैर्ध्य अपरिवर्तित रहती है",
+              "Frequency increases while wavelength remains constant"
+            ],
+            [
+              "प्रकाश की चाल निर्वात में घट जाती है",
+              "Speed of light decreases in vacuum"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "जब प्रकाश स्रोत प्रेक्षक से दूर जाता है, तो आभासी तरंगदैर्ध्य बढ़ जाती है और स्पेक्ट्रमी रेखाएँ लाल सिरे की ओर विस्थापित होती हैं, जिसे अभिरक्त विस्थापन (Redshift) कहते हैं। यही ब्रह्मांड के विस्तार का प्रमाण है।",
+            "When a light source recedes from the observer, the observed wavelength increases, shifting spectral lines towards the red end (Redshift)—evidence of an expanding universe."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "जब एकवर्णी प्रकाश किरण (Monochromatic light ray) वायु से काँच की सिल्ली में प्रवेश करती है, तो निम्नलिखित में से कौन-सी भौतिक राशि अपरिवर्तित रहती है?",
+            "When a monochromatic light ray enters a glass slab from air, which of the following physical quantities remains UNCHANGED?"
+          ],
+          "o": [
+            [
+              "तरंगदैर्ध्य (Wavelength)",
+              "Wavelength"
+            ],
+            [
+              "आवृत्ति (Frequency)",
+              "Frequency"
+            ],
+            [
+              "प्रकाश की चाल (Speed of light)",
+              "Speed of light"
+            ],
+            [
+              "तीव्रता (Intensity)",
+              "Intensity"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "माध्यम बदलने पर प्रकाश की चाल (v = c/n) और तरंगदैर्ध्य (λ' = λ/n) घट जाती हैं, तथा आंशिक परावर्तन के कारण तीव्रता भी कम होती है, परंतु प्रकाश की आवृत्ति (Frequency) स्रोत का गुण होने के कारण अपरिवर्तित रहती है।",
+            "Upon entering a denser medium, speed and wavelength decrease while intensity drops slightly due to partial reflection, but frequency remains unchanged."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "एक आयताकार काँच की सिल्ली (Glass Slab) से गुजरने वाली प्रकाश किरण के पार्श्विक विस्थापन (Lateral Shift) के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?\n1. आपतित किरण तथा निर्गत किरण परस्पर समानांतर होती हैं।\n2. पार्श्विक विस्थापन काँच की सिल्ली की मोटाई बढ़ाने पर बढ़ता है।\n3. यदि आपतन कोण 0° हो, तो पार्श्विक विस्थापन शून्य होता है।\nसही कूट का चयन कीजिए:",
+            "Regarding the lateral shift of a light ray passing through a rectangular glass slab, which of the following statements are correct?\n1. The incident ray and the emergent ray are parallel to each other.\n2. Lateral shift increases with an increase in the thickness of the glass slab.\n3. If the angle of incidence is 0°, the lateral shift is zero.\nSelect the correct code:"
+          ],
+          "o": [
+            [
+              "केवल 1 और 2",
+              "1 and 2 only"
+            ],
+            [
+              "केवल 2 और 3",
+              "2 and 3 only"
+            ],
+            [
+              "1, 2 और 3",
+              "1, 2 and 3"
+            ],
+            [
+              "केवल 1",
+              "1 only"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "आयताकार सिल्ली के दोनों समानांतर फलकों पर बराबर एवं विपरीत अपवर्तन होने से कुल कोणीय विचलन शून्य होता है (निर्गत किरण आपतित किरण के समानांतर होती है)। पार्श्विक विस्थापन d = t sin(i - r) / cos(r), जो मोटाई t बढ़ने पर बढ़ता है तथा i = 0° पर शून्य होता है।",
+            "All three statements are correct. Emergent and incident rays are parallel, lateral shift increases with slab thickness t, and is zero for normal incidence (i = 0°)."
+          ]
+        },
+        {
+          "t": "r",
+          "q": [
+            "प्रकाश के ऋजुरेखीय संचरण (Rectilinear Propagation of Light) और ग्रहणों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. पिनहोल कैमरा (सूचीछिद्र कैमरा) द्वारा किसी वस्तु का सदैव वास्तविक और उल्टा प्रतिबिंब बनता है।\n2. सूर्य ग्रहण (Solar Eclipse) सदैव अमावस्या (New Moon) के दिन होता है जब चंद्रमा, पृथ्वी और सूर्य के बीच आ जाता है।\n3. चंद्र ग्रहण (Lunar Eclipse) सदैव पूर्णिमा (Full Moon) के दिन होता है जब पृथ्वी, सूर्य और चंद्रमा के बीच आ जाती है।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+            "Consider the following statements regarding rectilinear propagation of light and eclipses:\n1. A pinhole camera always forms a real and inverted image of an object.\n2. A solar eclipse always occurs on a New Moon day when the Moon comes between the Sun and the Earth.\n3. A lunar eclipse always occurs on a Full Moon day when the Earth comes between the Sun and the Moon.\nWhich of the statements given above are correct?"
+          ],
+          "o": [
+            [
+              "केवल 1 और 2",
+              "1 and 2 only"
+            ],
+            [
+              "केवल 2 और 3",
+              "2 and 3 only"
+            ],
+            [
+              "केवल 1",
+              "1 only"
+            ],
+            [
+              "1, 2 और 3",
+              "1, 2 and 3"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "तीनों कथन सही हैं। प्रकाश के सीधी रेखा में गमन करने के कारण पिनहोल कैमरे में वास्तविक व उल्टा प्रतिबिंब बनता है; सूर्य ग्रहण अमावस्या को तथा चंद्र ग्रहण पूर्णिमा को होता है।",
+            "All three statements are correct: a pinhole camera forms a real inverted image, solar eclipses happen on New Moon days, and lunar eclipses on Full Moon days."
+          ]
+        },
+        {
+          "t": "w",
+          "q": [
+            "अभिकथन (A): इंद्रधनुष के सात रंगों से रंगे न्यूटन की डिस्क (Newton's Disc) को तेजी से घुमाने पर वह श्वेत (White) दिखाई देती है।\nकारण (R): मानव नेत्र के रेटिना पर किसी दृश्य का प्रभाव प्रकाश स्रोत हटने के बाद भी लगभग 1/16 सेकंड तक बना रहता है (दृष्टि निर्बंध - Persistence of Vision)।\nसही उत्तर चुनिए:",
+            "Assertion (A): When Newton’s disc painted with the seven rainbow colours is rotated rapidly, it appears white.\nReason (R): The impression of an image on the human retina persists for about 1/16th of a second even after the removal of the object (Persistence of Vision).\nSelect the correct answer:"
+          ],
+          "o": [
+            [
+              "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या करता है",
+              "Both (A) and (R) are true, and (R) is the correct explanation of (A)"
+            ],
+            [
+              "(A) और (R) दोनों सत्य हैं, परंतु (R), (A) की सही व्याख्या नहीं करता है",
+              "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)"
+            ],
+            [
+              "(A) सत्य है, परंतु (R) असत्य है",
+              "(A) is true, but (R) is false"
+            ],
+            [
+              "(A) असत्य है, परंतु (R) सत्य है",
+              "(A) is false, but (R) is true"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "दृष्टि निर्बंध (1/16 सेकंड) के कारण तेजी से घूमती डिस्क के सभी सात रंगों के प्रतिबिंब रेटिना पर एक साथ अध्यारोपित हो जाते हैं, जिससे मस्तिष्क को श्वेत रंग की अनुभूति होती है।",
+            "Due to persistence of vision (~1/16 s), the seven colours blend together on the retina when spun fast, producing the sensation of white."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "समकोण समद्विबाहु काँच के प्रिज्म (45°-90°-45° प्रिज्म, क्रांतिक कोण ≈ 42°) का उपयोग प्रकाश किरण को 90° या 180° से मोड़ने के लिए किया जाता है। इन्हें सामान्य चाँदी चढ़े दर्पणों की तुलना में वरीयता क्यों दी जाती है?",
+            "Right-angled isosceles glass prisms (45°-90°-45°, critical angle ≈ 42°) are used to bend light rays by 90° or 180°. Why are they preferred over ordinary silvered mirrors?"
+          ],
+          "o": [
+            [
+              "ये प्रकाश की तरंगदैर्ध्य को दोगुना कर देते हैं",
+              "They double the wavelength of light"
+            ],
+            [
+              "पूर्ण आंतरिक परावर्तन में प्रकाश की ऊर्जा का लगभग 100% परावर्तन होता है (कोई अवशोषण नहीं), जबकि दर्पण कुछ प्रकाश अवशोषित कर लेते हैं",
+              "Total internal reflection reflects nearly 100% of light energy without absorption, whereas mirrors absorb some light"
+            ],
+            [
+              "इनका वजन दर्पणों से बहुत कम होता है",
+              "They weigh much less than mirrors"
+            ],
+            [
+              "ये केवल पराबैंगनी किरणों को ही परावर्तित करते हैं",
+              "They reflect only ultraviolet rays"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "पूर्ण आंतरिक परावर्तन में आपतित प्रकाश ऊर्जा की कोई हानि (0% अवशोषण) नहीं होती और प्रतिबिंब अत्यंत चमकदार बनता है, जबकि धातु की परत चढ़े दर्पणों में समय के साथ परत खराब होने और प्रकाश अवशोषण की समस्या होती है।",
+            "In TIR, 100% of the incident light is reflected without any absorption loss, producing brighter images than silvered mirrors whose coating also degrades over time."
+          ]
+        },
+        {
+          "t": "r",
+          "q": [
+            "नई कार्तीय चिह्न परिपाटी (New Cartesian Sign Convention) के अनुसार निम्नलिखित में से कौन-सा संयोजन सदैव ऋणात्मक (Negative) लिया जाता है?\n1. अवतल दर्पण की फोकस दूरी\n2. अवतल लेंस की फोकस दूरी\n3. उत्तल दर्पण की फोकस दूरी\n4. किसी भी दर्पण या लेंस के सामने रखी वास्तविक वस्तु की दूरी (u)\nसही कूट चुनिए:",
+            "According to the New Cartesian Sign Convention, which of the following quantities are ALWAYS taken as negative?\n1. Focal length of a concave mirror\n2. Focal length of a concave lens\n3. Focal length of a convex mirror\n4. Distance of a real object (u) placed in front of any mirror or lens\nSelect the correct code:"
+          ],
+          "o": [
+            [
+              "केवल 1 और 4",
+              "1 and 4 only"
+            ],
+            [
+              "केवल 2 और 3",
+              "2 and 3 only"
+            ],
+            [
+              "केवल 1, 2 और 4",
+              "1, 2 and 4 only"
+            ],
+            [
+              "1, 2, 3 और 4",
+              "1, 2, 3 and 4"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "नई कार्तीय चिह्न परिपाटी में अवतल दर्पण की फोकस दूरी (-ve), अवतल लेंस की फोकस दूरी (-ve) तथा वास्तविक वस्तु की दूरी u (-ve) सदैव ऋणात्मक होती है, जबकि उत्तल दर्पण और उत्तल लेंस की फोकस दूरी धनात्मक (+ve) होती है।",
+            "Under the New Cartesian Sign Convention, focal lengths of concave mirrors and concave lenses as well as real object distances (u) are negative, while convex mirrors and lenses have positive focal lengths."
+          ]
+        },
+        {
+          "t": "r",
+          "q": [
+            "किसी गोलीय दर्पण द्वारा उत्पन्न आवर्धन (Magnification) का मान m = -0.5 है। यह मान दर्पण की प्रकृति तथा प्रतिबिंब के बारे में क्या सूचित करता है?",
+            "The magnification produced by a spherical mirror is m = -0.5. What does this value indicate about the nature of the mirror and the image?"
+          ],
+          "o": [
+            [
+              "उत्तल दर्पण; आभासी, सीधा व छोटा प्रतिबिंब",
+              "Convex mirror; virtual, erect and diminished image"
+            ],
+            [
+              "अवतल दर्पण; आभासी, सीधा व छोटा प्रतिबिंब",
+              "Concave mirror; virtual, erect and diminished image"
+            ],
+            [
+              "समतल दर्पण; वास्तविक, उल्टा व समान आकार का प्रतिबिंब",
+              "Plane mirror; real, inverted and same-sized image"
+            ],
+            [
+              "अवतल दर्पण; वास्तविक, उल्टा तथा वस्तु के आकार का आधा प्रतिबिंब",
+              "Concave mirror; real, inverted and half the size of the object"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "आवर्धन m का ऋणात्मक चिह्न (-) दर्शाता है कि प्रतिबिंब वास्तविक व उल्टा है (जो केवल अवतल दर्पण द्वारा संभव है), और |m| = 0.5 (< 1) दर्शाता है कि प्रतिबिंब वस्तु के आकार का आधा है (जब वस्तु वक्रता केंद्र C से परे स्थित हो)।",
+            "The negative sign indicates a real, inverted image (formed only by a concave mirror), and |m| = 0.5 means the image is half the object's size."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "वायु में स्थित एक बिंदु प्रकाश स्रोत 20 सेमी वक्रता त्रिज्या वाले उत्तल गोलीय काँच पृष्ठ (अपवर्तनांक n = 1.5) से 100 सेमी की दूरी पर रखा है। काँच के भीतर प्रतिबिंब किस दूरी पर बनेगा?",
+            "A point light source in air is placed at a distance of 100 cm from a convex spherical glass surface (refractive index n = 1.5) of radius of curvature 20 cm. At what distance inside the glass will the image be formed?"
+          ],
+          "o": [
+            [
+              "+100 सेमी (काँच के भीतर प्रकाश संचरण की दिशा में)",
+              "+100 cm (inside the glass in the direction of incident light)"
+            ],
+            [
+              "-100 सेमी (वायु की ओर)",
+              "-100 cm (towards air)"
+            ],
+            [
+              "+50 सेमी (काँच के भीतर)",
+              "+50 cm (inside the glass)"
+            ],
+            [
+              "+40 सेमी (काँच के भीतर)",
+              "+40 cm (inside the glass)"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "गोलीय पृष्ठ पर अपवर्तन सूत्र n₂/v - n₁/u = (n₂ - n₁)/R से: 1.5/v - 1/(-100) = (1.5 - 1)/(+20) ⇒ 1.5/v + 1/100 = 0.5/20 = 1/40 ⇒ 1.5/v = 1/40 - 1/100 = 3/200 ⇒ v = (1.5 × 200)/3 = +100 सेमी।",
+            "Using n₂/v - n₁/u = (n₂ - n₁)/R: 1.5/v - 1/(-100) = (1.5 - 1)/20 => 1.5/v = 1/40 - 1/100 = 3/200 => v = +100 cm."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "मानव नेत्र के रेटिना में पाई जाने वाली प्रकाश-सुग्राही कोशिकाओं के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. शलाका कोशिकाएँ (Rods) मंद प्रकाश (Scotopic vision) के प्रति संवेदनशील होती हैं, किंतु रंगों में विभेद नहीं कर पातीं।\n2. शंकु कोशिकाएँ (Cones) तीव्र प्रकाश (Photopic vision) में सक्रिय होती हैं और लाल, हरे व नीले रंगों की पहचान कराती हैं।\n3. अंध बिंदु (Blind spot) पर शलाका और शंकु कोशिकाएँ सर्वाधिक सघन होती हैं, जिससे वहाँ सबसे स्पष्ट प्रतिबिंब बनता है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+            "Consider the following statements regarding light-sensitive cells in the retina of the human eye:\n1. Rod cells are sensitive to dim light (scotopic vision) but cannot distinguish colours.\n2. Cone cells are active in bright light (photopic vision) and enable colour perception (red, green, blue).\n3. At the blind spot, rods and cones are most densely packed, forming the sharpest image.\nWhich of the statements given above is/are correct?"
+          ],
+          "o": [
+            [
+              "केवल 1",
+              "1 only"
+            ],
+            [
+              "केवल 1 और 2",
+              "1 and 2 only"
+            ],
+            [
+              "केवल 2 और 3",
+              "2 and 3 only"
+            ],
+            [
+              "1, 2 और 3",
+              "1, 2 and 3"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "कथन 1 और 2 सही हैं। कथन 3 गलत है क्योंकि अंध बिंदु (Blind spot) पर दृक् तंत्रिका (Optic nerve) नेत्रगोलक से बाहर निकलती है और वहाँ कोई प्रकाश-सुग्राही कोशिका नहीं होती; सर्वाधिक स्पष्ट प्रतिबिंब पीत बिंदु (Yellow spot / Fovea) पर बनता है।",
+            "Statements 1 and 2 are correct. Statement 3 is incorrect because the blind spot lacks photoreceptor cells; the sharpest vision occurs at the fovea (yellow spot)."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "किसी खगोलीय दूरदर्शक की विभेदन क्षमता (Resolving Power) बढ़ाने के लिए निम्नलिखित में से कौन-सा उपाय सबसे प्रभावी है?",
+            "Which of the following measures is most effective in increasing the resolving power of an astronomical telescope?"
+          ],
+          "o": [
+            [
+              "नेत्रिका लेंस का व्यास बढ़ाना",
+              "Increasing the diameter of the eyepiece"
+            ],
+            [
+              "दूरदर्शक की नली की लंबाई घटाना",
+              "Decreasing the tube length of the telescope"
+            ],
+            [
+              "अभिदृश्यक लेंस या दर्पण का द्वारक (व्यासाकार/Aperture) बढ़ाना",
+              "Increasing the aperture (diameter) of the objective lens or mirror"
+            ],
+            [
+              "अधिक तरंगदैर्ध्य वाले प्रकाश का उपयोग करना",
+              "Using light of longer wavelength"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "दूरदर्शक की विभेदन क्षमता = D / (1.22 λ), जहाँ D अभिदृश्यक का व्यास (द्वारक) और λ प्रकाश की तरंगदैर्ध्य है। अतः बड़ा द्वारक (D) होने से विभेदन क्षमता और प्रकाश संग्रहण क्षमता दोनों बढ़ती हैं।",
+            "Resolving power of a telescope = D / (1.22 λ), where D is the objective diameter. Increasing the objective aperture directly improves resolving power."
+          ]
+        },
+        {
+          "t": "w",
+          "q": [
+            "दो स्वतंत्र प्रकाश स्रोतों (जैसे दो अलग-अलग सोडियम लैंप या बल्ब) से निकलने वाली प्रकाश तरंगें पर्दे पर स्थायी व्यतिकरण प्रतिरूप (Sustained Interference Pattern) क्यों उत्पन्न नहीं कर पातीं?",
+            "Why do light waves emitted from two independent light sources (such as two separate sodium lamps or bulbs) fail to produce a sustained interference pattern on a screen?"
+          ],
+          "o": [
+            [
+              "क्योंकि दोनों स्रोतों से निकलने वाली तरंगों की चाल भिन्न होती है",
+              "Because waves from the two sources travel with different speeds"
+            ],
+            [
+              "क्योंकि प्रकाश तरंगें अनुदैर्ध्य प्रकृति की होती हैं",
+              "Because light waves are longitudinal in nature"
+            ],
+            [
+              "क्योंकि दो स्वतंत्र स्रोतों का आयाम कभी बराबर नहीं हो सकता",
+              "Because the amplitudes of two independent sources can never be equal"
+            ],
+            [
+              "क्योंकि दोनों स्वतंत्र स्रोतों के बीच कलांतर (Phase difference) समय के साथ अनियमित रूप से बदलता रहता है (ये कला-संबद्ध नहीं होते)",
+              "Because the phase difference between two independent sources changes randomly with time (they are not coherent)"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "स्थायी व्यतिकरण के लिए दोनों स्रोतों का कला-संबद्ध (Coherent) होना आवश्यक है, अर्थात् उनके बीच का कलांतर समय के साथ नियत रहना चाहिए। दो स्वतंत्र स्रोतों में परमाणु स्वतंत्र रूप से प्रकाश उत्सर्जित करते हैं, जिससे कलांतर प्रति ~10⁻⁸ सेकंड में बदल जाता है।",
+            "Sustained interference requires coherent sources maintaining a constant phase difference over time. Two independent sources undergo random atomic emissions, causing rapid phase fluctuations."
+          ]
+        },
+        {
+          "t": "w",
+          "q": [
+            "प्रकाश के व्यतिकरण में किसी बिंदु पर विनाशी व्यतिकरण (Destructive Interference - अदीप्त फ्रिंज) प्राप्त होने के लिए दोनों कला-संबद्ध तरंगों के बीच पथांतर (Path Difference, Δx) तथा कलांतर (Phase Difference, Δφ) क्रमशः कितने होने चाहिए?",
+            "In interference of light, to obtain destructive interference (dark fringe) at a point, what should be the path difference (Δx) and phase difference (Δφ) respectively between the two coherent waves?"
+          ],
+          "o": [
+            [
+              "Δx = (2n + 1)λ/2 तथा Δφ = (2n + 1)π (जहाँ n = 0, 1, 2...)",
+              "Δx = (2n + 1)λ/2 and Δφ = (2n + 1)π (where n = 0, 1, 2...)"
+            ],
+            [
+              "Δx = nλ तथा Δφ = 2nπ (जहाँ n = 0, 1, 2...)",
+              "Δx = nλ and Δφ = 2nπ (where n = 0, 1, 2...)"
+            ],
+            [
+              "Δx = nλ/4 तथा Δφ = nπ/2 (जहाँ n = 1, 2, 3...)",
+              "Δx = nλ/4 and Δφ = nπ/2 (where n = 1, 2, 3...)"
+            ],
+            [
+              "Δx = 2nλ तथा Δφ = nπ (जहाँ n = 0, 1, 2...)",
+              "Δx = 2nλ and Δφ = nπ (where n = 0, 1, 2...)"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "संपोषी व्यतिकरण (दीप्त फ्रिंज) के लिए Δx = nλ और Δφ = 2nπ होता है, जबकि विनाशी व्यतिकरण (अदीप्त फ्रिंज) के लिए पथांतर λ/2 का विषम गुणज Δx = (2n + 1)λ/2 तथा कलांतर π का विषम गुणज Δφ = (2n + 1)π होता है।",
+            "Constructive interference requires Δx = nλ and Δφ = 2nπ, whereas destructive interference requires Δx = (2n+1)λ/2 and Δφ = (2n+1)π."
+          ]
+        },
+        {
+          "t": "w",
+          "q": [
+            "यदि यंग के द्वि-झिरी प्रयोग (YDSE) के संपूर्ण उपकरण को वायु से निकालकर जल (अपवर्तनांक μ = 4/3) में डुबो दिया जाए, तो फ्रिंज चौड़ाई (β) पर क्या प्रभाव पड़ेगा?",
+            "If the entire apparatus of Young's Double Slit Experiment (YDSE) is immersed in water (refractive index μ = 4/3) instead of air, what happens to the fringe width (β)?"
+          ],
+          "o": [
+            [
+              "4/3 गुनी बढ़ जाएगी",
+              "Increases by a factor of 4/3"
+            ],
+            [
+              "घटकर प्रारंभिक मान की 3/4 रह जाएगी",
+              "Decreases to 3/4 of its initial value"
+            ],
+            [
+              "अपरिवर्तित रहेगी",
+              "Remains unchanged"
+            ],
+            [
+              "व्यतिकरण फ्रिंजें बनना बंद हो जाएँगी",
+              "Interference fringes cease to form"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "जल में प्रकाश की तरंगदैर्ध्य घटकर λ_water = λ_air / μ हो जाती है। चूँकि β ∝ λ, इसलिए नई फ्रिंज चौड़ाई β' = β / μ = β / (4/3) = (3/4)β हो जाएगी।",
+            "In water, wavelength decreases to λ/μ. Since fringe width β ∝ λ, the new fringe width becomes β' = β/μ = (3/4)β."
+          ]
+        },
+        {
+          "t": "w",
+          "q": [
+            "किरण प्रकाशिकी (Ray Optics) किस दूरी तक एक उत्तम सन्निकटन (Good approximation) मानी जाती है, जिसके पश्चात् विवर्तन प्रभाव प्रभावी हो जाते हैं?",
+            "Up to what distance is ray optics considered a good approximation before diffraction effects become dominant?"
+          ],
+          "o": [
+            [
+              "फोकस दूरी (f = R/2)",
+              "Focal length (f = R/2)"
+            ],
+            [
+              "स्पष्ट दृष्टि की न्यूनतम दूरी (D = 25 सेमी)",
+              "Least distance of distinct vision (D = 25 cm)"
+            ],
+            [
+              "फ्रेनेल दूरी (Z_F = a² / λ)",
+              "Fresnel distance (Z_F = a² / λ)"
+            ],
+            [
+              "ब्रूस्टर दूरी (Z_B = a / λ²)",
+              "Brewster distance (Z_B = a / λ²)"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "फ्रेनेल दूरी Z_F = a² / λ (जहाँ a द्वारक का आकार और λ तरंगदैर्ध्य है) वह दूरी है जिस पर विवर्तन के कारण किरण पुंज का फैलाव द्वारक के आकार के बराबर हो जाता है। Z < Z_F के लिए किरण प्रकाशिकी वैध रहती है।",
+            "Fresnel distance Z_F = a²/λ is the distance at which diffraction spread equals the aperture size a; ray optics remains a valid approximation for distances smaller than Z_F."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "एक पतले प्रिज्म (कोण A = 6°) के पदार्थ का अपवर्तनांक 1.5 है। इस प्रिज्म द्वारा उत्पन्न न्यूनतम विचलन कोण कितना होगा?",
+            "The refractive index of the material of a thin prism (prism angle A = 6°) is 1.5. What is the angle of minimum deviation produced by this prism?"
+          ],
+          "o": [
+            [
+              "6°",
+              "6°"
+            ],
+            [
+              "9°",
+              "9°"
+            ],
+            [
+              "1.5°",
+              "1.5°"
+            ],
+            [
+              "3°",
+              "3°"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "पतले प्रिज्म के लिए न्यूनतम विचलन कोण δ_m = (n - 1)A होता है। यहाँ n = 1.5 और A = 6° रखने पर, δ_m = (1.5 - 1) × 6° = 0.5 × 6° = 3°।",
+            "For a thin prism, minimum deviation δ_m = (n - 1)A = (1.5 - 1) × 6° = 3°."
+          ]
+        },
+        {
+          "t": "f",
+          "q": [
+            "अभिकथन (A): यदि किसी उत्तल लेंस के निचले आधे भाग को काले कागज से ढक दिया जाए, तो भी पर्दे पर वस्तु का पूर्ण प्रतिबिंब प्राप्त होता है।\nकारण (R): प्रतिबिंब की चमक (तीव्रता) कम हो जाती है, क्योंकि प्रतिबिंब निर्माण में भाग लेने वाली प्रकाश किरणों की संख्या आधी रह जाती है।\nसही कूट चुनिए:",
+            "Assertion (A): If the lower half of a convex lens is covered with black paper, a complete image of the object is still formed on the screen.\nReason (R): The brightness (intensity) of the image decreases because the number of light rays contributing to image formation is reduced by half.\nSelect the correct code:"
+          ],
+          "o": [
+            [
+              "(A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या करता है",
+              "Both (A) and (R) are true, and (R) is the correct explanation of (A)"
+            ],
+            [
+              "(A) और (R) दोनों सत्य हैं, परंतु (R), (A) की सही व्याख्या नहीं करता है",
+              "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)"
+            ],
+            [
+              "(A) सत्य है, परंतु (R) असत्य है",
+              "(A) is true, but (R) is false"
+            ],
+            [
+              "(A) असत्य है, परंतु (R) सत्य है",
+              "(A) is false, but (R) is true"
+            ]
+          ],
+          "a": 0,
+          "x": [
+            "वस्तु के प्रत्येक बिंदु से चलने वाली किरणें लेंस के ऊपरी खुले आधे भाग से भी अपवर्तित होकर पूर्ण प्रतिबिंब बनाती हैं। चूँकि प्रकाश गुजरने का क्षेत्रफल आधा हो जाता है, इसलिए प्रतिबिंब की तीव्रता (चमक) आधी हो जाती है।",
+            "Rays from every point of the object still pass through the uncovered upper half of the lens to form a complete image, though its brightness drops due to reduced light transmission."
+          ]
+        },
+        {
+          "t": "w",
+          "q": [
+            "विद्युत-चुंबकीय स्पेक्ट्रम के विभिन्न विकिरणों को उनकी तरंगदैर्ध्य (Wavelength) के बढ़ते क्रम में व्यवस्थित कीजिए:\n1. पराबैंगनी किरणें (Ultraviolet)\n2. दृश्य प्रकाश (Visible light)\n3. अवरक्त विकिरण (Infrared)\n4. एक्स-किरणें (X-rays)\nसही क्रम चुनिए:",
+            "Arrange the following radiations of the electromagnetic spectrum in increasing order of their wavelength:\n1. Ultraviolet rays\n2. Visible light\n3. Infrared radiation\n4. X-rays\nSelect the correct order:"
+          ],
+          "o": [
+            [
+              "1 - 4 - 2 - 3",
+              "1 - 4 - 2 - 3"
+            ],
+            [
+              "4 - 1 - 2 - 3",
+              "4 - 1 - 2 - 3"
+            ],
+            [
+              "3 - 2 - 1 - 4",
+              "3 - 2 - 1 - 4"
+            ],
+            [
+              "4 - 2 - 1 - 3",
+              "4 - 2 - 1 - 3"
+            ]
+          ],
+          "a": 1,
+          "x": [
+            "तरंगदैर्ध्य का बढ़ता क्रम है: गामा किरणें < एक्स-किरणें (4) < पराबैंगनी (1) < दृश्य प्रकाश (2) < अवरक्त (3) < सूक्ष्म तरंगें < रेडियो तरंगें। (दृश्य प्रकाश की परास लगभग 400 nm से 700 nm होती है)।",
+            "Increasing order of wavelength: Gamma rays < X-rays (4) < Ultraviolet (1) < Visible light (2) < Infrared (3) < Microwaves < Radio waves."
+          ]
+        },
+        {
+          "t": "r",
+          "q": [
+            "1.80 मीटर लंबाई वाले एक व्यक्ति को अपना संपूर्ण प्रतिबिंब देखने के लिए एक ऊर्ध्वाधर समतल दर्पण की न्यूनतम ऊँचाई कितनी होनी चाहिए?",
+            "What should be the minimum height of a vertical plane mirror for a person of height 1.80 m to see their complete full-length image?"
+          ],
+          "o": [
+            [
+              "1.80 मीटर",
+              "1.80 m"
+            ],
+            [
+              "1.20 मीटर",
+              "1.20 m"
+            ],
+            [
+              "0.90 मीटर",
+              "0.90 m"
+            ],
+            [
+              "0.45 मीटर",
+              "0.45 m"
+            ]
+          ],
+          "a": 2,
+          "x": [
+            "किसी व्यक्ति को अपना पूर्ण प्रतिबिंब देखने के लिए समतल दर्पण की न्यूनतम ऊँचाई व्यक्ति की ऊँचाई की आधी (h/2) होनी चाहिए, चाहे वह दर्पण से कितनी भी दूरी पर खड़ा हो। यहाँ 1.80 / 2 = 0.90 मीटर।",
+            "To view one's full image, the minimum height of a plane mirror required is half the person's height (h/2 = 1.80/2 = 0.90 m), independent of distance from the mirror."
+          ]
+        },
+        {
+          "t": "e",
+          "q": [
+            "नेत्र रोगों और नेत्रदान के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. मोतियाबिंद (Cataract) में अधिक आयु के व्यक्तियों का क्रिस्टलीय नेत्र लेंस दूधिया तथा धुँधला हो जाता है, जिसे शल्य चिकित्सा द्वारा कृत्रिम अंतःनेत्र लेंस (IOL) लगाकर ठीक किया जाता है।\n2. नेत्रदान (Eye Donation) में दाता के संपूर्ण नेत्रगोलक को निकाला जाता है, किंतु प्रत्यारोपण के लिए मुख्यतः कॉर्निया का उपयोग होता है।\n3. नेत्रदान मृत्यु के 4 से 6 घंटे के भीतर कर दिया जाना चाहिए।\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+            "Consider the following statements regarding eye disorders and eye donation:\n1. In cataract, the crystalline eye lens of elderly people becomes milky and cloudy, which is corrected via surgery by implanting an intraocular lens.\n2. In eye donation, the cornea is the primary part used for transplantation to restore vision in corneal blindness.\n3. Eye donation must be performed within 4 to 6 hours after death.\nWhich of the statements given above are correct?"
+          ],
+          "o": [
+            [
+              "केवल 1 और 2",
+              "1 and 2 only"
+            ],
+            [
+              "केवल 2 और 3",
+              "2 and 3 only"
+            ],
+            [
+              "केवल 1",
+              "1 only"
+            ],
+            [
+              "1, 2 और 3",
+              "1, 2 and 3"
+            ]
+          ],
+          "a": 3,
+          "x": [
+            "तीनों कथन पूर्णतः सत्य हैं। मोतियाबिंद लेंस की पारदर्शिता समाप्त होने से होता है, जबकि कॉर्निया की खराबी से होने वाले अंधत्व को नेत्रदान (मृत्यु के 4-6 घंटे के भीतर प्राप्त कॉर्निया प्रत्यारोपण) द्वारा दूर किया जाता है।",
+            "All three statements are true. Cataract clouds the lens (treated surgically), whereas corneal blindness is cured via corneal transplant donated within 4–6 hours of death."
+          ]
+        }
+      ]
     }
   ],
   "updatedAt": "2026-12-09T14:15:00.000Z"
